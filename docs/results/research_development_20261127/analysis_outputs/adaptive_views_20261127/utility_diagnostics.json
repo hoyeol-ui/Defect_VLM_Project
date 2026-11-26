@@ -1,0 +1,38 @@
+{
+ "GC10-DET": {
+  "nonzero_utility": 10,
+  "n": 49,
+  "mean": 0.1292517006802721,
+  "constant_group_loo_mse": 0.19609638219122205,
+  "spaces": {
+   "global": {
+    "group_loo_mse": 0.17439066333950334,
+    "mse_vs_constant": -0.02170571885171871,
+    "rho": 0.22070249959806973
+   },
+   "local": {
+    "group_loo_mse": 0.20735468631033147,
+    "mse_vs_constant": 0.011258304119109414,
+    "rho": -0.15740548625830153
+   }
+  }
+ },
+ "NEU-DET": {
+  "nonzero_utility": 10,
+  "n": 28,
+  "mean": -0.04464285714285714,
+  "constant_group_loo_mse": 0.29850139165166667,
+  "spaces": {
+   "global": {
+    "group_loo_mse": 0.3422991872428231,
+    "mse_vs_constant": 0.04379779559115643,
+    "rho": -0.5295292058831426
+   },
+   "local": {
+    "group_loo_mse": 0.3340305855102755,
+    "mse_vs_constant": 0.03552919385860881,
+    "rho": -0.2877598398677391
+   }
+  }
+ }
+}

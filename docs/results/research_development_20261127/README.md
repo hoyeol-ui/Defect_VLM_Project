@@ -53,3 +53,9 @@ analysis_outputs 아래 다섯 폴더에 원래 상대 경로를 유지했다. �
 당시 환경은 RTX 3070, Torch 2.12.1+cu126, Ultralytics 8.4.90, Python 3.11이었다. 탐색은 imgsz 640, SGD, FP32, batch 8이다. 기존 200 epoch 캠페인의 batch 32와 차이가 있어 통계 반복으로 합치지 않았다.
 
 원본 실행계획과 수정본 세 파일은 [documents](documents)에 보관했다. 그 뒤 수행한 실험의 최신 수치는 결과보고서와 JSON 원장에 있다.
+
+## 전역·국소 학습 반응 적응형 통합 실험 추가
+
+[통합 실험 보고서](analysis_outputs/adaptive_views_20261127/결과보고서.html) · [수치 원장](analysis_outputs/adaptive_views_20261127/summary.json) · [실험 설계](analysis_outputs/adaptive_views_20261127/protocol.md) · [추가 선행연구](analysis_outputs/adaptive_views_20261127/prior_work.md)
+
+같은 첫 5장과 같은 업데이트량의 대조군을 사용하고, 반응 업데이트에서 제외한 기존 R0 라벨의 누락·오탐 변화로 전역·국소 비중을 정했다. 두 데이터셋에서 여섯 규칙을 15 epoch로 비교하고, 선택이 바뀐 GC10의 지역별 적응형과 고정 결합을 60 epoch로 비교했다. 같은 집합을 고른 조건은 학습을 공유해 논리 조건 14개, 물리 학습 11회다. 전체 가중치는 두 데이터셋 모두 약 0.49로 고정 결합과 같은 5장을 골랐다. 지역별 가중치는 GC10에서 한 장을 바꿨고 60 epoch에서 mAP 19.725%, 고정 결합은 19.863%였다. 누락과 오탐의 차이, 이웃으로 효용을 전달하는 데 생긴 실패도 함께 기록했다.

@@ -1,0 +1,1178 @@
+[
+ {
+  "id": "1ea474a50c226f48c9cbe123ddddff5367b0f6882c0f8535d4b064bb87fcae40",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "control": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "4afb403fd0d167153047a5f240a36de1ce26c8a9132b4aeefe6f0f89c62d37a8",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 2,
+    "miss": 1
+   },
+   "control": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "505d4275a9ade8d192df5b6f4ce98840a623d152838fad7a6454270e1b841d81",
+  "utility": 0.6666666666666666,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 3,
+    "miss": 1
+   },
+   "control": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 3,
+    "miss": 2
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "3869d9f9534991e88c9975813aca17c8a6e0091b96a7eb296a8733e458947edb",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "a9a3a7f06aba3b8a2467b7cb6cfc0867ab5b0dc9dd161fa9613668b082a09b77",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "17b33624dc690713706236462b6fdd0ba2193f43a5aecce8a644d1eaaa542899",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "79f966e297486192a34cd31dc0dad4842f450bb39857601726440170ec867500",
+  "utility": -1.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "2d8818e0fcd6bac23ba32560ff6cc08b678c04931e559e5d2a29e1b753bac6e8",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   },
+   "control": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "7a220bc6b50ce0e6a83c3834d509272b0f140acff05c6224509c09bd137454d6",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "169d5418387c4d4d6ccfbbd25d83ba5ae8323eef290f5f176b2f37c640e59c5b",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "f6f4b92e65b3d45e76c6a6e8af596fb783f9920345e3ae56bf2193abd1f4fc90",
+  "utility": 1.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "dda4e9f04a8eea650d34829dad342a4d66973f4156d1dba7d59c2000d26da876",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "5bbc28045991e9846e4a723fb28b11ec750ea1bc6a96e59666154ae79ceb43ac",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "0d968a1470901ec4e954e71079dbb1b287f1ef1a03eacd4adf5b2b6c045f1f07",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 0,
+    "fp": 0,
+    "gt": 1,
+    "miss": 1
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "becabbcf6922c5b841e4e911127656757ea8d79f7e68f9381c5ae0df96d81401",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   },
+   "control": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "ee4e17f6ccd3a72fcd58f96775a0b03284191e6c0d704a3bd775163a22a8fd56",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "565ea9320d65fb516a8beab6bd6a653c59c5e88a030e934c213584d7c333669a",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "27815f3ef161d99b2f448bc81099c598aa51d97ca0da9fcfa095c09a18371e9f",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "1e8e39637bd0e975c6c1da004d895deaedb004179cb2b29e8bd0a8d7eede9871",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "1e0af229a5c33b34c5ebd0c7cca9e6d0dac97f2744bef0d1dc2fc8c794777fc9",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 0,
+    "fp": 0,
+    "gt": 1,
+    "miss": 1
+   },
+   "control": {
+    "tp": 0,
+    "fp": 0,
+    "gt": 1,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "dbf000378816383b9c3dba210caf9603b8e940f5859739582c79614884592c45",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "7424941d32724032adc1870c912419c422a17108e490185810f8e7d2e7c02edf",
+  "utility": 1.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "f1f0d8590ee97a194e7e15972a25ea9a77bd81496746f8dcdf934828d447a409",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "c8200e2c0bc1d2e6d4eb02f75e97412ebd82d675830ed16ac9e27c607ba6416e",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "59194ea7ff0071dbc8d84e1df30b41a6b91a60926dbeba8c9e202586783e8254",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "4d4991b93a4f9f8b995a90e30ddd8147879ff921a63496b3e6f196906b237a84",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   },
+   "control": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "ac7fca290057bcae59f187f62f9f7fd91854da952f3199ec10bf5219c0e36ba8",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "d8f32118e9f018c17d0a777769ea98037b926fcc356429cb02434442fb9227cc",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "control": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "56dc5ace10c7d386803ad1c1033ede974710e647674fc6f4ad95f99cd2927a22",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "956de760d3d2605a97642e40fa4bdf791405672503cc2d7863cfc197795a1a13",
+  "utility": 2.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 2,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 0,
+    "fp": 1,
+    "gt": 1,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "103066bcfff7472bba99ebfc1f5de10a832f66479e49142d785a01c6ac8888e7",
+  "utility": -0.3333333333333333,
+  "counts": {
+   "r0": {
+    "tp": 3,
+    "fp": 0,
+    "gt": 3,
+    "miss": 0
+   },
+   "control": {
+    "tp": 3,
+    "fp": 0,
+    "gt": 3,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 3,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "9761cb9aea7536ea344901ac0edb88df05b426a80940a5a64941fb0ff83ca493",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "286a95033174d1c6fd8bcaf8c344af978d957cca5537d8276a35816580620cea",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 3,
+    "fp": 0,
+    "gt": 3,
+    "miss": 0
+   },
+   "control": {
+    "tp": 3,
+    "fp": 0,
+    "gt": 3,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 3,
+    "fp": 0,
+    "gt": 3,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "0eefb48c73c4e36bf3c4451aebd4c369972fd97ec72e9c0a7b08737c8cc5eaad",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "a8482f540a9418caf72f03c4ac0057372f1ca0fd9097450748c20ee7ab8751ef",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "7361bcfab7480b61c4e4996082b03d3547eb15a9270baf69acd2e0c663c5f2c3",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "66ae88825ca0095ac1047433d53bbb40b7511818b5e0e8ed5a86283ae30f9e32",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "f9cbe46e564b55c5fff0749f37d45de70a9d3ecfe427e5f2c940b1ec4054a996",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "control": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "542f8d4a61304c91b938cf72c1a698819bb9fe67fdd04cc5e87dd1b9d8750936",
+  "utility": 0.5,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "64da3996dafa1c7e04783c809f1d40c1f28a6caf0155ef20747b75ed2f0f1837",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "7b6f138ab3545cefec05bff24f0a9400a9d4dde76ad40e54a9fcc8888664e935",
+  "utility": 1.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "44d87d129aab787c915007c28d6f0bf14f136560cea8c51c23e1365496d1ccfd",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   },
+   "control": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "88e8a31dd5dc1e274dafdf7d2d8da570472d4d773edf74d5a22c93948b618574",
+  "utility": 1.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 1,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "740eea31a62e7c436d9f21014e5924e27c76daebae0202b89485f69f534794d9",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "25ca50358aa1f9f7dd07a8098fc8b9ae6cf311dca9fc1d5b6954ce7cce9ba0b4",
+  "utility": 0.5,
+  "counts": {
+   "r0": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "control": {
+    "tp": 2,
+    "fp": 1,
+    "gt": 2,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 2,
+    "fp": 0,
+    "gt": 2,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "6c42e6b67b3e9b7c7c98c9167ccbf8fe7943e7aca41c44ba8bbc77b84c6a240f",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 2,
+    "miss": 1
+   }
+  }
+ },
+ {
+  "id": "c3821d92273de6172995e177486baa73fccc04396f084e8abbb8b0136596d9e5",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "607097e42377c5719405f351f4c9c175956f2eaf787fb70bedbad5b21e53a879",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ },
+ {
+  "id": "d924f3199ffcb5cdc4387d51e02276809f140a36acc613ad325398429558ac8a",
+  "utility": 0.0,
+  "counts": {
+   "r0": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "control": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   },
+   "treated": {
+    "tp": 1,
+    "fp": 0,
+    "gt": 1,
+    "miss": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,9 @@
+{
+ "dataset": "GC10-DET",
+ "shared_second5": {
+  "GC10-DET": 4,
+  "NEU-DET": 5
+ },
+ "epochs": 60,
+ "criterion": "Largest selection change from fixed weights; detection scores not used"
+}
