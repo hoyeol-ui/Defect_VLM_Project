@@ -1,0 +1,238 @@
+{
+ "component": "half_vs_raw",
+ "comparisons": {
+  "distance": [
+   "PatchFF",
+   "Full_set"
+  ],
+  "half_vs_full": [
+   "Full_set",
+   "Soft_set"
+  ],
+  "half_vs_raw": [
+   "Raw_set",
+   "Soft_set"
+  ],
+  "add_CLS": [
+   "Soft_set",
+   "Hybrid"
+  ]
+ },
+ "effects": {
+  "distance": {
+   "GC10-DET": {
+    "shared": 3,
+    "late_map_delta": 0.21066666666666833,
+    "class_f1_delta": {
+     "punching_hole": 8.33968012185834,
+     "welding_line": 4.27315753887762,
+     "crescent_gap": -1.9141710404445789,
+     "water_spot": -0.6894790602655743,
+     "oil_spot": -0.8209851822186587,
+     "silk_spot": -16.808149405772493,
+     "inclusion": 0.0,
+     "rolled_pit": 0.0,
+     "crease": 0.0,
+     "waist_folding": 2.5673940949935856
+    },
+    "mean_swing": 3.5413016444430854,
+    "macro_delta": -0.5052552932971761
+   },
+   "NEU-DET": {
+    "shared": 6,
+    "late_map_delta": -1.6573333333333338,
+    "class_f1_delta": {
+     "crazing": 0.0,
+     "inclusion": -0.11452062839524269,
+     "patches": -0.4501782585050518,
+     "pitted_surface": -12.527783390583952,
+     "rolled-in_scale": 0.0,
+     "scratches": 8.412025930274103
+    },
+    "mean_swing": 3.584084701293058,
+    "macro_delta": -0.7800760578683574
+   }
+  },
+  "half_vs_full": {
+   "GC10-DET": {
+    "shared": 3,
+    "late_map_delta": -1.4456666666666713,
+    "class_f1_delta": {
+     "punching_hole": -3.67201768720562,
+     "welding_line": 4.767090139140956,
+     "crescent_gap": 7.876230661040784,
+     "water_spot": -4.49438202247191,
+     "oil_spot": -0.6003430531732468,
+     "silk_spot": 16.705680844990006,
+     "inclusion": 3.7037037037037033,
+     "rolled_pit": 0.0,
+     "crease": 0.0,
+     "waist_folding": -20.192853091321613
+    },
+    "mean_swing": 6.201230120304784,
+    "macro_delta": 0.4093109494703057
+   },
+   "NEU-DET": {
+    "shared": 4,
+    "late_map_delta": 1.475999999999999,
+    "class_f1_delta": {
+     "crazing": 0.0,
+     "inclusion": 2.8418644394828996,
+     "patches": 1.982639409539999,
+     "pitted_surface": 1.0790523105794037,
+     "rolled-in_scale": 0.0,
+     "scratches": -0.056510477984450525
+    },
+    "mean_swing": 0.9933444395977921,
+    "macro_delta": 0.9745076136029752
+   }
+  },
+  "half_vs_raw": {
+   "GC10-DET": {
+    "shared": 5,
+    "late_map_delta": 0.2079999999999984,
+    "class_f1_delta": {
+     "punching_hole": -5.4721977052074156,
+     "welding_line": -33.50877192982456,
+     "crescent_gap": 24.603174603174594,
+     "water_spot": -2.9111338100102135,
+     "oil_spot": -2.90478279947346,
+     "silk_spot": 7.888476543914738,
+     "inclusion": 0.0,
+     "rolled_pit": 0.0,
+     "crease": 0.0,
+     "waist_folding": 5.62015503875969
+    },
+    "mean_swing": 8.290869243036468,
+    "macro_delta": -0.6685080058666626
+   },
+   "NEU-DET": {
+    "shared": 6,
+    "late_map_delta": -1.6756666666666646,
+    "class_f1_delta": {
+     "crazing": 0.0,
+     "inclusion": -0.9932213380489219,
+     "patches": 5.76131687242799,
+     "pitted_surface": -15.134099616858244,
+     "rolled-in_scale": -30.0,
+     "scratches": 8.525345622119819
+    },
+    "mean_swing": 10.068997241575829,
+    "macro_delta": -5.306776410059894
+   }
+  },
+  "add_CLS": {
+   "GC10-DET": {
+    "shared": 2,
+    "late_map_delta": 1.131333333333341,
+    "class_f1_delta": {
+     "punching_hole": 7.632413726809584,
+     "welding_line": 18.66028708133971,
+     "crescent_gap": -27.555555555555557,
+     "water_spot": 6.610922393519725,
+     "oil_spot": 5.359199220480115,
+     "silk_spot": -2.8083799891638064,
+     "inclusion": -0.06734006734006731,
+     "rolled_pit": 0.0,
+     "crease": 0.0,
+     "waist_folding": -2.8423772609819125
+    },
+    "mean_swing": 7.1536475295190485,
+    "macro_delta": 0.49891695491077925
+   },
+   "NEU-DET": {
+    "shared": 3,
+    "late_map_delta": -0.3823333333333352,
+    "class_f1_delta": {
+     "crazing": 0.0,
+     "inclusion": -0.6835910581879379,
+     "patches": -2.5750423626240693,
+     "pitted_surface": 10.33366811739761,
+     "rolled-in_scale": 4.123711340206185,
+     "scratches": -4.777933613838248
+    },
+    "mean_swing": 3.7489910820423415,
+    "macro_delta": 1.07013540382559
+   }
+  }
+ },
+ "additional_seed": {
+  "Raw_set": {
+   "late": 20.250333333333334,
+   "final_ap": 23.003,
+   "classes": {
+    "crazing": {
+     "gt": 103,
+     "miss": 102,
+     "fp": 0
+    },
+    "inclusion": {
+     "gt": 152,
+     "miss": 78,
+     "fp": 39
+    },
+    "patches": {
+     "gt": 131,
+     "miss": 41,
+     "fp": 35
+    },
+    "pitted_surface": {
+     "gt": 65,
+     "miss": 47,
+     "fp": 8
+    },
+    "rolled-in_scale": {
+     "gt": 94,
+     "miss": 92,
+     "fp": 3
+    },
+    "scratches": {
+     "gt": 82,
+     "miss": 45,
+     "fp": 16
+    }
+   }
+  },
+  "Soft_set": {
+   "late": 20.595,
+   "final_ap": 24.101,
+   "classes": {
+    "crazing": {
+     "gt": 103,
+     "miss": 103,
+     "fp": 1
+    },
+    "inclusion": {
+     "gt": 152,
+     "miss": 68,
+     "fp": 31
+    },
+    "patches": {
+     "gt": 131,
+     "miss": 31,
+     "fp": 47
+    },
+    "pitted_surface": {
+     "gt": 65,
+     "miss": 29,
+     "fp": 13
+    },
+    "rolled-in_scale": {
+     "gt": 94,
+     "miss": 89,
+     "fp": 15
+    },
+    "scratches": {
+     "gt": 82,
+     "miss": 42,
+     "fp": 9
+    }
+   }
+  }
+ },
+ "dataset": "NEU-DET",
+ "method": "Soft_set",
+ "reference": "Raw_set",
+ "epochs": 150,
+ "note": "Paired mechanism check, regardless of sign. 640 FP32 SGD cos_lr nbs64 local batch8; archive batch32."
+}

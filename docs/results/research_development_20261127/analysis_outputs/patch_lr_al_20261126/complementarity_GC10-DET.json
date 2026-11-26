@@ -1,0 +1,48 @@
+{
+ "1": {
+  "CLS_only": {
+   "total": 35,
+   "hybrid_hits": 18
+  },
+  "Patch_only": {
+   "total": 37,
+   "hybrid_hits": 14
+  },
+  "both": {
+   "total": 173,
+   "hybrid_hits": 150
+  },
+  "neither": {
+   "total": 300,
+   "hybrid_hits": 34
+  },
+  "false_positives": {
+   "DINOv2_S14_F518_FF": 120,
+   "PatchFF": 136,
+   "Hybrid": 135
+  }
+ },
+ "2": {
+  "CLS_only": {
+   "total": 93,
+   "hybrid_hits": 35
+  },
+  "Patch_only": {
+   "total": 32,
+   "hybrid_hits": 16
+  },
+  "both": {
+   "total": 146,
+   "hybrid_hits": 130
+  },
+  "neither": {
+   "total": 274,
+   "hybrid_hits": 25
+  },
+  "false_positives": {
+   "DINOv2_S14_F518_FF": 131,
+   "PatchFF": 101,
+   "Hybrid": 121
+  }
+ }
+}

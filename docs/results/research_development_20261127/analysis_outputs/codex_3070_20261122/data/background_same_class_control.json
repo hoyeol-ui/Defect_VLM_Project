@@ -1,0 +1,18 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "images": 1465,
+    "same_class_NN_background_distance": 0.6610015428580582,
+    "same_class_random_background_distance": 2.185161630151594,
+    "remaining_background_minimum": 0.2,
+    "note": "posthoc 64x64 bounding-box-exclusion grayscale descriptors; class-matched descriptive control, not causal masking"
+  },
+  {
+    "dataset": "NEU-DET",
+    "images": 1068,
+    "same_class_NN_background_distance": 0.5232145794911736,
+    "same_class_random_background_distance": 1.2788279703543648,
+    "remaining_background_minimum": 0.2,
+    "note": "posthoc 64x64 bounding-box-exclusion grayscale descriptors; class-matched descriptive control, not causal masking"
+  }
+]

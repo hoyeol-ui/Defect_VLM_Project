@@ -1,0 +1,56 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "shape": [
+      1604,
+      384
+    ],
+    "norm_max_error": 1.0247912607397325e-07,
+    "nearest_distance_quantiles": [
+      0.010102181695495926,
+      0.030195074754866214,
+      0.061527721727464346,
+      0.1046412343912288,
+      0.33827971305818294
+    ],
+    "mean_10nn_distance_quantiles": [
+      0.01852200343274484,
+      0.051384881178673375,
+      0.09691811611075726,
+      0.1407584315839967,
+      0.408793124705389
+    ],
+    "nearest_has_shared_class_fraction": 0.9145885286783042,
+    "background_descriptor_NN_distance_mean": 0.7037859946763342,
+    "background_descriptor_random_distance_mean": 2.5249653080647514,
+    "FF_replay_all_5_pairs": true,
+    "original_per_step_distances_saved": false
+  },
+  {
+    "dataset": "NEU-DET",
+    "shape": [
+      1258,
+      384
+    ],
+    "norm_max_error": 9.907267317643687e-08,
+    "nearest_distance_quantiles": [
+      0.009270955278847248,
+      0.04885526337717219,
+      0.06688371808489701,
+      0.09093139805253153,
+      0.2770006864583908
+    ],
+    "mean_10nn_distance_quantiles": [
+      0.046131949804481855,
+      0.08007705751334154,
+      0.10662377614304816,
+      0.14148597362017049,
+      0.34569342567608113
+    ],
+    "nearest_has_shared_class_fraction": 0.9976152623211447,
+    "background_descriptor_NN_distance_mean": 0.6917777518792603,
+    "background_descriptor_random_distance_mean": 2.524006445159117,
+    "FF_replay_all_5_pairs": true,
+    "original_per_step_distances_saved": false
+  }
+]

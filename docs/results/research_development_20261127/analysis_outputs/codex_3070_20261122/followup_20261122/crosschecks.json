@@ -1,0 +1,500 @@
+{
+  "deck_sha": "59250e883b4ca6639b5af31d751a794c9fffc24c852f518fa8bb57343bb357d0",
+  "slide_count": 34,
+  "columns": [
+    "R5 Random mean images",
+    "R5 FF mean images",
+    "delta boxes",
+    "delta R5 AP",
+    "delta nAULC"
+  ],
+  "tables": [
+    {
+      "slide": 22,
+      "name": "crease",
+      "table_values": [
+        14.4,
+        27.4,
+        19.8,
+        9.37,
+        5.7
+      ],
+      "recalculated": [
+        14.4,
+        27.4,
+        19.8,
+        9.367282928974182,
+        5.700163740119632
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "crescent_gap",
+      "table_values": [
+        67.6,
+        101.0,
+        33.4,
+        1.32,
+        0.35
+      ],
+      "recalculated": [
+        67.6,
+        101.0,
+        33.4,
+        1.324315825852318,
+        0.3517652122215539
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "inclusion",
+      "table_values": [
+        48.2,
+        27.0,
+        -48.0,
+        -1.3,
+        -1.05
+      ],
+      "recalculated": [
+        48.2,
+        27.0,
+        -48.0,
+        -1.3017293182778877,
+        -1.0505875024287803
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "oil_spot",
+      "table_values": [
+        57.6,
+        75.6,
+        10.6,
+        0.5,
+        1.03
+      ],
+      "recalculated": [
+        57.6,
+        75.6,
+        10.6,
+        0.4993962580841365,
+        1.0287509646955093
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "punching_hole",
+      "table_values": [
+        81.8,
+        118.0,
+        36.2,
+        0.02,
+        0.11
+      ],
+      "recalculated": [
+        81.8,
+        118.0,
+        36.2,
+        0.024143966134169047,
+        0.10746442152125672
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "rolled_pit",
+      "table_values": [
+        11.4,
+        24.4,
+        29.2,
+        1.76,
+        2.9
+      ],
+      "recalculated": [
+        11.4,
+        24.4,
+        29.2,
+        1.7648017496830282,
+        2.9010922897532714
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "silk_spot",
+      "table_values": [
+        184.0,
+        89.2,
+        -109.2,
+        -1.07,
+        0.18
+      ],
+      "recalculated": [
+        184.0,
+        89.2,
+        -109.2,
+        -1.0667606698931602,
+        0.1766797465155891
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "waist_folding",
+      "table_values": [
+        35.2,
+        20.6,
+        -16.0,
+        6.01,
+        -0.34
+      ],
+      "recalculated": [
+        35.2,
+        20.6,
+        -16.0,
+        6.009118986448767,
+        -0.34268814643220546
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "water_spot",
+      "table_values": [
+        72.4,
+        87.0,
+        21.6,
+        1.7,
+        0.61
+      ],
+      "recalculated": [
+        72.4,
+        87.0,
+        21.6,
+        1.7011024826261782,
+        0.6085981281183781
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 22,
+      "name": "welding_line",
+      "table_values": [
+        126.8,
+        196.4,
+        69.6,
+        4.02,
+        3.26
+      ],
+      "recalculated": [
+        126.8,
+        196.4,
+        69.6,
+        4.021795666482784,
+        3.2587371878378852
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "crazing",
+      "table_values": [
+        75.6,
+        34.2,
+        -100.6,
+        -2.42,
+        -0.94
+      ],
+      "recalculated": [
+        75.6,
+        34.2,
+        -100.6,
+        -2.417639990836066,
+        -0.9411262184971563
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "inclusion",
+      "table_values": [
+        93.0,
+        109.8,
+        5.6,
+        0.23,
+        -0.82
+      ],
+      "recalculated": [
+        93.0,
+        109.8,
+        5.6,
+        0.23150870997148618,
+        -0.8212963181478538
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "patches",
+      "table_values": [
+        82.2,
+        89.2,
+        -14.2,
+        0.25,
+        0.12
+      ],
+      "recalculated": [
+        82.2,
+        89.2,
+        -14.2,
+        0.2471063462884305,
+        0.11663929214797322
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "pitted_surface",
+      "table_values": [
+        74.8,
+        104.6,
+        47.4,
+        1.23,
+        1.24
+      ],
+      "recalculated": [
+        74.8,
+        104.6,
+        47.4,
+        1.2274332503433172,
+        1.242035251668117
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "rolled-in_scale",
+      "table_values": [
+        74.2,
+        29.4,
+        -93.4,
+        -4.07,
+        -3.91
+      ],
+      "recalculated": [
+        74.2,
+        29.4,
+        -93.4,
+        -4.068342978619201,
+        -3.905860935691771
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "slide": 23,
+      "name": "scratches",
+      "table_values": [
+        71.0,
+        121.0,
+        91.4,
+        4.33,
+        3.31
+      ],
+      "recalculated": [
+        71.0,
+        121.0,
+        91.4,
+        4.331134095853579,
+        3.311487574610969
+      ],
+      "agree": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "within_class": {
+    "GC10-DET": {
+      "punching_hole": {
+        "images": 230,
+        "mean_pair_cos_distance": 0.27665901636251206,
+        "mean_same_class_10nn": 0.1378651846088086
+      },
+      "welding_line": {
+        "images": 358,
+        "mean_pair_cos_distance": 0.34834968537960215,
+        "mean_same_class_10nn": 0.1454818188500144
+      },
+      "crescent_gap": {
+        "images": 185,
+        "mean_pair_cos_distance": 0.29276725963563877,
+        "mean_same_class_10nn": 0.14815618709464595
+      },
+      "water_spot": {
+        "images": 217,
+        "mean_pair_cos_distance": 0.2970055966389121,
+        "mean_same_class_10nn": 0.12784941135537878
+      },
+      "oil_spot": {
+        "images": 175,
+        "mean_pair_cos_distance": 0.3448866093303634,
+        "mean_same_class_10nn": 0.14918039169763178
+      },
+      "silk_spot": {
+        "images": 514,
+        "mean_pair_cos_distance": 0.26252665524775887,
+        "mean_same_class_10nn": 0.06333350735584206
+      },
+      "inclusion": {
+        "images": 141,
+        "mean_pair_cos_distance": 0.25024039355935407,
+        "mean_same_class_10nn": 0.09666367901230362
+      },
+      "rolled_pit": {
+        "images": 32,
+        "mean_pair_cos_distance": 0.34590037973787996,
+        "mean_same_class_10nn": 0.2518068602066478
+      },
+      "crease": {
+        "images": 37,
+        "mean_pair_cos_distance": 0.3680608270814367,
+        "mean_same_class_10nn": 0.25386948021620687
+      },
+      "waist_folding": {
+        "images": 98,
+        "mean_pair_cos_distance": 0.20232512593740887,
+        "mean_same_class_10nn": 0.08388128010482199
+      }
+    },
+    "NEU-DET": {
+      "crazing": {
+        "images": 210,
+        "mean_pair_cos_distance": 0.18112280516088966,
+        "mean_same_class_10nn": 0.0795702288437491
+      },
+      "inclusion": {
+        "images": 268,
+        "mean_pair_cos_distance": 0.3399787424665317,
+        "mean_same_class_10nn": 0.13477160980642244
+      },
+      "patches": {
+        "images": 238,
+        "mean_pair_cos_distance": 0.2988314689755628,
+        "mean_same_class_10nn": 0.12109071417691519
+      },
+      "pitted_surface": {
+        "images": 211,
+        "mean_pair_cos_distance": 0.3321347654524579,
+        "mean_same_class_10nn": 0.144312550252959
+      },
+      "rolled-in_scale": {
+        "images": 210,
+        "mean_pair_cos_distance": 0.17250877563545122,
+        "mean_same_class_10nn": 0.07610743896043767
+      },
+      "scratches": {
+        "images": 210,
+        "mean_pair_cos_distance": 0.40599916377970713,
+        "mean_same_class_10nn": 0.17225366836712483
+      }
+    }
+  },
+  "historical_dev_delta_pp": -3.4987425913098704
+}

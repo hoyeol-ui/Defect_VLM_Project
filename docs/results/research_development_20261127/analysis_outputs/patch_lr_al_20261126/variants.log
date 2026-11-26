@@ -1,0 +1,5 @@
+
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]
+Loading weights: 100%|##########| 223/223 [00:00<00:00, 5629.02it/s]
+GC10-DET variants {'Raw_set': 0.7961244013822375, 'Soft_set': 0.8109143434927055, 'Full_set': 0.8118832431471461}
+NEU-DET variants {'Raw_set': 0.9335508172313024, 'Soft_set': 0.946915410171224, 'Full_set': 0.8120970233002589}

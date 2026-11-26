@@ -1,0 +1,642 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "category": "punching_hole",
+    "pair": 1,
+    "observed": 47.0,
+    "bin_expected": 42.76118078350221,
+    "within_bin_residual": 4.238819216497788
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "welding_line",
+    "pair": 1,
+    "observed": 80.0,
+    "bin_expected": 76.34641697588125,
+    "within_bin_residual": 3.6535830241187455
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crescent_gap",
+    "pair": 1,
+    "observed": 32.0,
+    "bin_expected": 37.36164975897118,
+    "within_bin_residual": -5.361649758971183
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "water_spot",
+    "pair": 1,
+    "observed": 10.0,
+    "bin_expected": 8.01747741713309,
+    "within_bin_residual": 1.9825225828669097
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "oil_spot",
+    "pair": 1,
+    "observed": 5.0,
+    "bin_expected": 17.79467717867434,
+    "within_bin_residual": -12.794677178674341
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "silk_spot",
+    "pair": 1,
+    "observed": -98.0,
+    "bin_expected": -102.99262753991484,
+    "within_bin_residual": 4.992627539914835
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "inclusion",
+    "pair": 1,
+    "observed": -13.0,
+    "bin_expected": -21.162238426178238,
+    "within_bin_residual": 8.162238426178238
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "rolled_pit",
+    "pair": 1,
+    "observed": 14.0,
+    "bin_expected": 11.952367077367075,
+    "within_bin_residual": 2.047632922632925
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crease",
+    "pair": 1,
+    "observed": 17.0,
+    "bin_expected": 14.849462541426826,
+    "within_bin_residual": 2.150537458573174
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "waist_folding",
+    "pair": 1,
+    "observed": -16.0,
+    "bin_expected": -14.260436001806026,
+    "within_bin_residual": -1.7395639981939741
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "punching_hole",
+    "pair": 2,
+    "observed": 40.0,
+    "bin_expected": 32.962076976612614,
+    "within_bin_residual": 7.0379230233873855
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "welding_line",
+    "pair": 2,
+    "observed": 69.0,
+    "bin_expected": 61.76319961479983,
+    "within_bin_residual": 7.236800385200169
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crescent_gap",
+    "pair": 2,
+    "observed": 41.0,
+    "bin_expected": 31.615366198852076,
+    "within_bin_residual": 9.384633801147924
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "water_spot",
+    "pair": 2,
+    "observed": 19.0,
+    "bin_expected": 6.795064777002043,
+    "within_bin_residual": 12.204935222997957
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "oil_spot",
+    "pair": 2,
+    "observed": 13.0,
+    "bin_expected": 21.09646454097527,
+    "within_bin_residual": -8.09646454097527
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "silk_spot",
+    "pair": 2,
+    "observed": -89.0,
+    "bin_expected": -88.21394946164459,
+    "within_bin_residual": -0.7860505383554113
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "inclusion",
+    "pair": 2,
+    "observed": -28.0,
+    "bin_expected": -18.342353826768452,
+    "within_bin_residual": -9.657646173231548
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "rolled_pit",
+    "pair": 2,
+    "observed": 10.0,
+    "bin_expected": 11.072785474548917,
+    "within_bin_residual": -1.0727854745489172
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crease",
+    "pair": 2,
+    "observed": 10.0,
+    "bin_expected": 13.710915785028932,
+    "within_bin_residual": -3.7109157850289325
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "waist_folding",
+    "pair": 2,
+    "observed": -16.0,
+    "bin_expected": -13.75644859381825,
+    "within_bin_residual": -2.2435514061817496
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "punching_hole",
+    "pair": 3,
+    "observed": 29.0,
+    "bin_expected": 33.53840770758064,
+    "within_bin_residual": -4.538407707580639
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "welding_line",
+    "pair": 3,
+    "observed": 63.0,
+    "bin_expected": 69.17007128210136,
+    "within_bin_residual": -6.170071282101361
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crescent_gap",
+    "pair": 3,
+    "observed": 34.0,
+    "bin_expected": 34.76400091136934,
+    "within_bin_residual": -0.7640009113693367
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "water_spot",
+    "pair": 3,
+    "observed": 9.0,
+    "bin_expected": 4.0510847736631845,
+    "within_bin_residual": 4.9489152263368155
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "oil_spot",
+    "pair": 3,
+    "observed": 28.0,
+    "bin_expected": 20.707042195326814,
+    "within_bin_residual": 7.292957804673186
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "silk_spot",
+    "pair": 3,
+    "observed": -87.0,
+    "bin_expected": -91.47952489524657,
+    "within_bin_residual": 4.47952489524657
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "inclusion",
+    "pair": 3,
+    "observed": -21.0,
+    "bin_expected": -21.912608342097002,
+    "within_bin_residual": 0.9126083420970019
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "rolled_pit",
+    "pair": 3,
+    "observed": 11.0,
+    "bin_expected": 11.803085636168344,
+    "within_bin_residual": -0.803085636168344
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crease",
+    "pair": 3,
+    "observed": 13.0,
+    "bin_expected": 15.209787455652117,
+    "within_bin_residual": -2.2097874556521173
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "waist_folding",
+    "pair": 3,
+    "observed": -15.0,
+    "bin_expected": -15.155369974298274,
+    "within_bin_residual": 0.15536997429827437
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "punching_hole",
+    "pair": 4,
+    "observed": 36.0,
+    "bin_expected": 38.179591836734694,
+    "within_bin_residual": -2.1795918367346943
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "welding_line",
+    "pair": 4,
+    "observed": 74.0,
+    "bin_expected": 73.3,
+    "within_bin_residual": 0.7000000000000028
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crescent_gap",
+    "pair": 4,
+    "observed": 24.0,
+    "bin_expected": 35.720408163265304,
+    "within_bin_residual": -11.720408163265304
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "water_spot",
+    "pair": 4,
+    "observed": 20.0,
+    "bin_expected": 6.0524962926347,
+    "within_bin_residual": 13.9475037073653
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "oil_spot",
+    "pair": 4,
+    "observed": 17.0,
+    "bin_expected": 19.975164183320388,
+    "within_bin_residual": -2.9751641833203877
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "silk_spot",
+    "pair": 4,
+    "observed": -94.0,
+    "bin_expected": -97.9041240025422,
+    "within_bin_residual": 3.904124002542204
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "inclusion",
+    "pair": 4,
+    "observed": -21.0,
+    "bin_expected": -19.563745498199275,
+    "within_bin_residual": -1.4362545018007253
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "rolled_pit",
+    "pair": 4,
+    "observed": 18.0,
+    "bin_expected": 13.27142857142857,
+    "within_bin_residual": 4.7285714285714295
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crease",
+    "pair": 4,
+    "observed": 7.0,
+    "bin_expected": 14.722448979591837,
+    "within_bin_residual": -7.722448979591837
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "waist_folding",
+    "pair": 4,
+    "observed": -15.0,
+    "bin_expected": -14.631791540145471,
+    "within_bin_residual": -0.36820845985452877
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "punching_hole",
+    "pair": 5,
+    "observed": 29.0,
+    "bin_expected": 36.744539460867244,
+    "within_bin_residual": -7.744539460867244
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "welding_line",
+    "pair": 5,
+    "observed": 62.0,
+    "bin_expected": 73.3971566848155,
+    "within_bin_residual": -11.3971566848155
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crescent_gap",
+    "pair": 5,
+    "observed": 36.0,
+    "bin_expected": 37.102334738072535,
+    "within_bin_residual": -1.1023347380725355
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "water_spot",
+    "pair": 5,
+    "observed": 15.0,
+    "bin_expected": 7.504155498201509,
+    "within_bin_residual": 7.495844501798491
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "oil_spot",
+    "pair": 5,
+    "observed": 27.0,
+    "bin_expected": 22.022195975850316,
+    "within_bin_residual": 4.977804024149684
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "silk_spot",
+    "pair": 5,
+    "observed": -106.0,
+    "bin_expected": -102.87003822513863,
+    "within_bin_residual": -3.1299617748613713
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "inclusion",
+    "pair": 5,
+    "observed": -23.0,
+    "bin_expected": -19.378776948157007,
+    "within_bin_residual": -3.6212230518429926
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "rolled_pit",
+    "pair": 5,
+    "observed": 12.0,
+    "bin_expected": 13.604877623632431,
+    "within_bin_residual": -1.6048776236324311
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "crease",
+    "pair": 5,
+    "observed": 18.0,
+    "bin_expected": 15.856237759799852,
+    "within_bin_residual": 2.1437622402001484
+  },
+  {
+    "dataset": "GC10-DET",
+    "category": "waist_folding",
+    "pair": 5,
+    "observed": -11.0,
+    "bin_expected": -15.61841909381404,
+    "within_bin_residual": 4.61841909381404
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "crazing",
+    "pair": 1,
+    "observed": -36.0,
+    "bin_expected": -42.27060661771394,
+    "within_bin_residual": 6.270606617713938
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "inclusion",
+    "pair": 1,
+    "observed": 15.0,
+    "bin_expected": 11.031127018893496,
+    "within_bin_residual": 3.9688729811065038
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "patches",
+    "pair": 1,
+    "observed": 4.0,
+    "bin_expected": 0.3601520888050551,
+    "within_bin_residual": 3.639847911194945
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "pitted_surface",
+    "pair": 1,
+    "observed": 37.0,
+    "bin_expected": 34.86125256953318,
+    "within_bin_residual": 2.1387474304668217
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "rolled-in_scale",
+    "pair": 1,
+    "observed": -50.0,
+    "bin_expected": -45.575146804945255,
+    "within_bin_residual": -4.4248531950547445
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "scratches",
+    "pair": 1,
+    "observed": 46.0,
+    "bin_expected": 60.613656221454384,
+    "within_bin_residual": -14.613656221454384
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "crazing",
+    "pair": 2,
+    "observed": -48.0,
+    "bin_expected": -47.54939143065877,
+    "within_bin_residual": -0.4506085693412274
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "inclusion",
+    "pair": 2,
+    "observed": 34.0,
+    "bin_expected": 14.531211948862056,
+    "within_bin_residual": 19.468788051137942
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "patches",
+    "pair": 2,
+    "observed": 8.0,
+    "bin_expected": 0.5255254170407877,
+    "within_bin_residual": 7.474474582959212
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "pitted_surface",
+    "pair": 2,
+    "observed": 23.0,
+    "bin_expected": 42.993591352048924,
+    "within_bin_residual": -19.993591352048924
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "rolled-in_scale",
+    "pair": 2,
+    "observed": -50.0,
+    "bin_expected": -50.51613787498758,
+    "within_bin_residual": 0.516137874987578
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "scratches",
+    "pair": 2,
+    "observed": 56.0,
+    "bin_expected": 62.3284812819167,
+    "within_bin_residual": -6.328481281916702
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "crazing",
+    "pair": 3,
+    "observed": -38.0,
+    "bin_expected": -44.1582812097433,
+    "within_bin_residual": 6.158281209743301
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "inclusion",
+    "pair": 3,
+    "observed": 10.0,
+    "bin_expected": 12.4831181049122,
+    "within_bin_residual": -2.483118104912201
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "patches",
+    "pair": 3,
+    "observed": 13.0,
+    "bin_expected": -0.8154823491208525,
+    "within_bin_residual": 13.815482349120852
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "pitted_surface",
+    "pair": 3,
+    "observed": 30.0,
+    "bin_expected": 38.97641783170668,
+    "within_bin_residual": -8.976417831706677
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "rolled-in_scale",
+    "pair": 3,
+    "observed": -41.0,
+    "bin_expected": -45.725195287232374,
+    "within_bin_residual": 4.725195287232374
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "scratches",
+    "pair": 3,
+    "observed": 42.0,
+    "bin_expected": 60.933075392921936,
+    "within_bin_residual": -18.933075392921936
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "crazing",
+    "pair": 4,
+    "observed": -37.0,
+    "bin_expected": -42.3824950370628,
+    "within_bin_residual": 5.382495037062803
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "inclusion",
+    "pair": 4,
+    "observed": 12.0,
+    "bin_expected": 10.375907068911477,
+    "within_bin_residual": 1.6240929310885228
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "patches",
+    "pair": 4,
+    "observed": -3.0,
+    "bin_expected": -4.499643434252352,
+    "within_bin_residual": 1.4996434342523521
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "pitted_surface",
+    "pair": 4,
+    "observed": 30.0,
+    "bin_expected": 35.76006649691776,
+    "within_bin_residual": -5.760066496917759
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "rolled-in_scale",
+    "pair": 4,
+    "observed": -40.0,
+    "bin_expected": -45.12688427017271,
+    "within_bin_residual": 5.1268842701727095
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "scratches",
+    "pair": 4,
+    "observed": 50.0,
+    "bin_expected": 65.00137187463771,
+    "within_bin_residual": -15.001371874637712
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "crazing",
+    "pair": 5,
+    "observed": -48.0,
+    "bin_expected": -45.58829845829059,
+    "within_bin_residual": -2.4117015417094123
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "inclusion",
+    "pair": 5,
+    "observed": 13.0,
+    "bin_expected": 13.236745566318145,
+    "within_bin_residual": -0.23674556631814525
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "patches",
+    "pair": 5,
+    "observed": 13.0,
+    "bin_expected": -5.360592948163028,
+    "within_bin_residual": 18.360592948163028
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "pitted_surface",
+    "pair": 5,
+    "observed": 29.0,
+    "bin_expected": 36.52897851325345,
+    "within_bin_residual": -7.528978513253449
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "rolled-in_scale",
+    "pair": 5,
+    "observed": -43.0,
+    "bin_expected": -43.978210870807615,
+    "within_bin_residual": 0.9782108708076152
+  },
+  {
+    "dataset": "NEU-DET",
+    "category": "scratches",
+    "pair": 5,
+    "observed": 56.0,
+    "bin_expected": 68.26449857479867,
+    "within_bin_residual": -12.264498574798665
+  }
+]

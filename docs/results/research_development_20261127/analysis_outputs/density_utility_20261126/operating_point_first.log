@@ -1,0 +1,15 @@
+Creating new Ultralytics Settings v0.0.6 file  
+View Ultralytics Settings with 'yolo settings' or at '{WORKSPACE}\analysis_outputs\density_utility_20261126\config_pilot_eval\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+GC10-DET DINOv2_S14_F518_FF 10
+GC10-DET DINOv2_S14_F518_FF 5
+GC10-DET Entropy_NCS_MEAN_V2 10
+GC10-DET Entropy_NCS_MEAN_V2 5
+GC10-DET NeighborhoodSilence 10
+GC10-DET Random 10
+GC10-DET Random 5
+GC10-DET Representative 10
+NEU-DET DINOv2_S14_F518_FF 5
+NEU-DET Entropy_NCS_MEAN_V2 5
+NEU-DET Random 10
+NEU-DET Random 5

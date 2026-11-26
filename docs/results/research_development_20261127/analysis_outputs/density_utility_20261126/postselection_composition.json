@@ -1,0 +1,2456 @@
+{
+ "GC10-DET_1_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 2,
+    "crescent_gap": 1,
+    "waist_folding": 1,
+    "inclusion": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    3,
+    0,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "inclusion": 1,
+    "crescent_gap": 1,
+    "waist_folding": 1,
+    "water_spot": 1,
+    "oil_spot": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    4,
+    0,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "water_spot": 1,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "inclusion": 2,
+    "silk_spot": 1
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    3,
+    0,
+    1,
+    0
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "water_spot": 1,
+    "oil_spot": 3,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    1,
+    3,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "waist_folding": 2,
+    "welding_line": 2,
+    "crease": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 2,
+    "welding_line": 1,
+    "punching_hole": 1,
+    "silk_spot": 1,
+    "oil_spot": 2,
+    "crescent_gap": 1
+   },
+   "selected_boxes": 8,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ },
+ "GC10-DET_1_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 3,
+    "crescent_gap": 1,
+    "waist_folding": 1,
+    "inclusion": 2,
+    "punching_hole": 1,
+    "welding_line": 2,
+    "water_spot": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    4,
+    2,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "crescent_gap": 1,
+    "waist_folding": 1,
+    "water_spot": 2,
+    "oil_spot": 2,
+    "crease": 1,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 4,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    5,
+    0,
+    2
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "silk_spot": 7,
+    "oil_spot": 1,
+    "waist_folding": 1,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    5,
+    1,
+    0,
+    2,
+    2
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "water_spot": 2,
+    "oil_spot": 3,
+    "rolled_pit": 2,
+    "crease": 1,
+    "waist_folding": 1,
+    "crescent_gap": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 6,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "water_spot": 2
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    3,
+    4,
+    1
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "waist_folding": 2,
+    "welding_line": 3,
+    "crease": 1,
+    "punching_hole": 1,
+    "rolled_pit": 1,
+    "crescent_gap": 2,
+    "oil_spot": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 5,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 2,
+    "welding_line": 3,
+    "punching_hole": 2,
+    "silk_spot": 1,
+    "oil_spot": 3,
+    "crescent_gap": 1,
+    "water_spot": 1,
+    "waist_folding": 1
+   },
+   "selected_boxes": 25,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    4,
+    6
+   ]
+  }
+ },
+ "GC10-DET_2_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 2,
+    "crescent_gap": 1,
+    "punching_hole": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    2,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 2,
+    "waist_folding": 2,
+    "silk_spot": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "water_spot": 1,
+    "waist_folding": 3,
+    "punching_hole": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    1,
+    0,
+    2
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "oil_spot": 3,
+    "crease": 1,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 3,
+    "oil_spot": 2
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    2,
+    1
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "punching_hole": 1,
+    "waist_folding": 1,
+    "crescent_gap": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 1,
+    "crease": 1,
+    "silk_spot": 1,
+    "oil_spot": 1,
+    "welding_line": 2
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  }
+ },
+ "GC10-DET_2_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "crescent_gap": 2,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "waist_folding": 1,
+    "silk_spot": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    4,
+    3,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 5,
+    "waist_folding": 2,
+    "silk_spot": 2,
+    "crease": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 6,
+   "image_counts_by_quintile": [
+    2,
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "water_spot": 5,
+    "silk_spot": 5,
+    "oil_spot": 3
+   },
+   "selected_boxes": 24,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    2,
+    4,
+    2,
+    1,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "crease": 1,
+    "rolled_pit": 1,
+    "punching_hole": 1,
+    "waist_folding": 1,
+    "water_spot": 2
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 5,
+    "oil_spot": 3,
+    "rolled_pit": 2,
+    "water_spot": 1
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    3,
+    4,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "punching_hole": 1,
+    "waist_folding": 1,
+    "crescent_gap": 2,
+    "welding_line": 4,
+    "water_spot": 1,
+    "oil_spot": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 1,
+    "crease": 1,
+    "silk_spot": 2,
+    "oil_spot": 1,
+    "welding_line": 5,
+    "crescent_gap": 1,
+    "punching_hole": 3
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    2,
+    8
+   ]
+  }
+ },
+ "GC10-DET_3_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 3,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    1,
+    1,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "silk_spot": 1,
+    "waist_folding": 1,
+    "oil_spot": 1
+   },
+   "selected_boxes": 5,
+   "unpredicted_images": 5,
+   "image_counts_by_quintile": [
+    0,
+    3,
+    1,
+    1,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "inclusion": 1,
+    "silk_spot": 2,
+    "punching_hole": 2,
+    "welding_line": 2
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    0,
+    2,
+    0
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "punching_hole": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "oil_spot": 3,
+    "silk_spot": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    2,
+    1,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "waist_folding": 1,
+    "punching_hole": 1,
+    "crease": 1,
+    "welding_line": 1,
+    "oil_spot": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 1,
+    "crescent_gap": 1,
+    "welding_line": 2,
+    "punching_hole": 1,
+    "silk_spot": 2,
+    "oil_spot": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ },
+ "GC10-DET_3_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 3,
+    "oil_spot": 4,
+    "punching_hole": 1,
+    "welding_line": 1,
+    "silk_spot": 1,
+    "waist_folding": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 6,
+   "image_counts_by_quintile": [
+    1,
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "inclusion": 4,
+    "silk_spot": 2,
+    "waist_folding": 2,
+    "oil_spot": 2
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 6,
+   "image_counts_by_quintile": [
+    2,
+    5,
+    1,
+    1,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "silk_spot": 3,
+    "rolled_pit": 1,
+    "water_spot": 1,
+    "oil_spot": 3,
+    "waist_folding": 1,
+    "punching_hole": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    4,
+    2,
+    0,
+    3,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "punching_hole": 1,
+    "rolled_pit": 2,
+    "waist_folding": 1,
+    "crease": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "inclusion": 3,
+    "oil_spot": 5,
+    "silk_spot": 1,
+    "water_spot": 3
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    3,
+    6,
+    1,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "waist_folding": 2,
+    "punching_hole": 1,
+    "crease": 1,
+    "welding_line": 2,
+    "oil_spot": 3,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 2,
+    "crescent_gap": 2,
+    "welding_line": 4,
+    "punching_hole": 2,
+    "silk_spot": 3,
+    "oil_spot": 2,
+    "crease": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 20,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    9
+   ]
+  }
+ },
+ "GC10-DET_4_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "welding_line": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    0,
+    3,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 3,
+    "waist_folding": 1,
+    "crease": 1,
+    "silk_spot": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "punching_hole": 1,
+    "crescent_gap": 1,
+    "welding_line": 1,
+    "silk_spot": 2,
+    "water_spot": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    2,
+    1,
+    0
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "water_spot": 1,
+    "oil_spot": 3,
+    "crease": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "welding_line": 1,
+    "water_spot": 2,
+    "inclusion": 2
+   },
+   "selected_boxes": 5,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    2,
+    2,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 1,
+    "waist_folding": 2,
+    "oil_spot": 1,
+    "punching_hole": 1
+   },
+   "selected_boxes": 5,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "water_spot": 2,
+    "rolled_pit": 1,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "waist_folding": 1
+   },
+   "selected_boxes": 8,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  }
+ },
+ "GC10-DET_4_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 5,
+    "welding_line": 1,
+    "water_spot": 2,
+    "waist_folding": 2,
+    "crescent_gap": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    2,
+    4,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 4,
+    "waist_folding": 2,
+    "crease": 1,
+    "silk_spot": 2,
+    "inclusion": 1,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 6,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    2,
+    3,
+    3
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "silk_spot": 4,
+    "water_spot": 2,
+    "crescent_gap": 1,
+    "oil_spot": 1,
+    "punching_hole": 3,
+    "welding_line": 3
+   },
+   "selected_boxes": 16,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    3,
+    2,
+    3,
+    0,
+    2
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "water_spot": 1,
+    "oil_spot": 4,
+    "crease": 1,
+    "rolled_pit": 2,
+    "waist_folding": 1,
+    "silk_spot": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 4,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "welding_line": 1,
+    "water_spot": 3,
+    "inclusion": 5,
+    "oil_spot": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    5,
+    2,
+    2,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "waist_folding": 2,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "silk_spot": 1,
+    "rolled_pit": 1,
+    "welding_line": 2
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 4,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "water_spot": 2,
+    "rolled_pit": 1,
+    "oil_spot": 1,
+    "punching_hole": 3,
+    "waist_folding": 1,
+    "welding_line": 2,
+    "silk_spot": 2,
+    "crease": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    1,
+    1,
+    7
+   ]
+  }
+ },
+ "GC10-DET_5_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 2,
+    "welding_line": 1,
+    "waist_folding": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    2,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 3,
+    "waist_folding": 2
+   },
+   "selected_boxes": 8,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    2,
+    2,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "inclusion": 1,
+    "waist_folding": 1,
+    "water_spot": 1,
+    "silk_spot": 1,
+    "punching_hole": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    3,
+    1,
+    0,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "crease": 1,
+    "water_spot": 2,
+    "oil_spot": 2
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "inclusion": 2,
+    "water_spot": 1,
+    "silk_spot": 1,
+    "oil_spot": 1
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    2,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "punching_hole": 1,
+    "waist_folding": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 1,
+    "silk_spot": 2,
+    "oil_spot": 1,
+    "punching_hole": 1,
+    "crescent_gap": 1,
+    "welding_line": 1
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  }
+ },
+ "GC10-DET_5_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "oil_spot": 3,
+    "welding_line": 1,
+    "waist_folding": 2,
+    "water_spot": 3,
+    "crescent_gap": 1,
+    "crease": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 4,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    4,
+    2,
+    3
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "oil_spot": 5,
+    "waist_folding": 2,
+    "crease": 1,
+    "crescent_gap": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 16,
+   "unpredicted_images": 7,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    4,
+    3,
+    2
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "waist_folding": 2,
+    "punching_hole": 3,
+    "welding_line": 3,
+    "oil_spot": 1,
+    "silk_spot": 1,
+    "inclusion": 1,
+    "crescent_gap": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    3,
+    1,
+    2,
+    4
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "water_spot": 2,
+    "oil_spot": 4,
+    "waist_folding": 1,
+    "rolled_pit": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 4,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "crease": 3,
+    "inclusion": 2,
+    "water_spot": 1,
+    "silk_spot": 2,
+    "oil_spot": 5
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    1,
+    2,
+    5
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "crease": 2,
+    "punching_hole": 2,
+    "waist_folding": 1,
+    "welding_line": 4,
+    "inclusion": 1,
+    "silk_spot": 1,
+    "water_spot": 1,
+    "oil_spot": 1,
+    "crescent_gap": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "rolled_pit": 1,
+    "silk_spot": 2,
+    "oil_spot": 3,
+    "punching_hole": 2,
+    "crescent_gap": 1,
+    "welding_line": 3,
+    "crease": 1,
+    "water_spot": 1
+   },
+   "selected_boxes": 19,
+   "unpredicted_images": 5,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    9
+   ]
+  }
+ },
+ "NEU-DET_1_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 1,
+    "scratches": 2,
+    "pitted_surface": 2,
+    "patches": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "pitted_surface": 1,
+    "crazing": 3,
+    "inclusion": 1
+   },
+   "selected_boxes": 8,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    2,
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "scratches": 2,
+    "pitted_surface": 1,
+    "patches": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    1,
+    3
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 5,
+    "inclusion": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "pitted_surface": 2,
+    "inclusion": 1,
+    "scratches": 2,
+    "crazing": 1
+   },
+   "selected_boxes": 8,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    1,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "patches": 2,
+    "crazing": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    2,
+    2,
+    1,
+    0
+   ]
+  }
+ },
+ "NEU-DET_1_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 2,
+    "scratches": 4,
+    "pitted_surface": 3,
+    "patches": 1,
+    "rolled-in_scale": 1
+   },
+   "selected_boxes": 23,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    3,
+    3,
+    2,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "pitted_surface": 3,
+    "crazing": 6,
+    "inclusion": 1,
+    "patches": 1
+   },
+   "selected_boxes": 20,
+   "unpredicted_images": 5,
+   "image_counts_by_quintile": [
+    3,
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "crazing": 2,
+    "inclusion": 3,
+    "scratches": 2,
+    "pitted_surface": 2,
+    "rolled-in_scale": 2
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    3,
+    1,
+    1,
+    1,
+    4
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 9,
+    "inclusion": 2
+   },
+   "selected_boxes": 16,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "pitted_surface": 4,
+    "inclusion": 3,
+    "scratches": 4,
+    "crazing": 1,
+    "patches": 2
+   },
+   "selected_boxes": 21,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    2,
+    7
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 8,
+    "pitted_surface": 2,
+    "inclusion": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "patches": 3,
+    "crazing": 1,
+    "inclusion": 2,
+    "rolled-in_scale": 1,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 32,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    3,
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "NEU-DET_2_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "pitted_surface": 2,
+    "inclusion": 2,
+    "scratches": 2
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    3,
+    1,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "patches": 3,
+    "pitted_surface": 5
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    2,
+    1,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "rolled-in_scale": 2,
+    "inclusion": 1,
+    "crazing": 1,
+    "patches": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    2,
+    0,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "inclusion": 2
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "patches": 4,
+    "pitted_surface": 4,
+    "scratches": 1
+   },
+   "selected_boxes": 16,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    0,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "patches": 2,
+    "pitted_surface": 2,
+    "scratches": 2,
+    "inclusion": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    0,
+    4
+   ]
+  }
+ },
+ "NEU-DET_2_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "pitted_surface": 5,
+    "inclusion": 4,
+    "scratches": 3,
+    "patches": 1
+   },
+   "selected_boxes": 20,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    2,
+    1,
+    5,
+    2,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "patches": 4,
+    "pitted_surface": 8,
+    "crazing": 1,
+    "scratches": 1
+   },
+   "selected_boxes": 22,
+   "unpredicted_images": 3,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    4,
+    3,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "rolled-in_scale": 5,
+    "inclusion": 2,
+    "patches": 1,
+    "pitted_surface": 1,
+    "scratches": 1
+   },
+   "selected_boxes": 24,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    2,
+    3,
+    2,
+    2,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 7,
+    "inclusion": 2,
+    "pitted_surface": 2,
+    "patches": 1
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "patches": 4,
+    "pitted_surface": 9,
+    "scratches": 1
+   },
+   "selected_boxes": 28,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    2,
+    6
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 7,
+    "pitted_surface": 2,
+    "patches": 1,
+    "inclusion": 3
+   },
+   "selected_boxes": 19,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "patches": 4,
+    "pitted_surface": 5,
+    "scratches": 3,
+    "inclusion": 1
+   },
+   "selected_boxes": 26,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    3,
+    0,
+    7
+   ]
+  }
+ },
+ "NEU-DET_3_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 1,
+    "pitted_surface": 1,
+    "scratches": 2,
+    "patches": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    2,
+    2,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "pitted_surface": 3,
+    "crazing": 1,
+    "rolled-in_scale": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    2,
+    0,
+    2,
+    1,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "patches": 2,
+    "pitted_surface": 3,
+    "crazing": 1,
+    "rolled-in_scale": 1
+   },
+   "selected_boxes": 9,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    2,
+    1,
+    1
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 5
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "rolled-in_scale": 2,
+    "crazing": 3,
+    "patches": 1
+   },
+   "selected_boxes": 12,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 5
+   },
+   "selected_boxes": 7,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "inclusion": 1,
+    "pitted_surface": 2,
+    "patches": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  }
+ },
+ "NEU-DET_3_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "inclusion": 3,
+    "pitted_surface": 2,
+    "scratches": 2,
+    "patches": 1,
+    "rolled-in_scale": 1,
+    "crazing": 1
+   },
+   "selected_boxes": 24,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    4,
+    1,
+    3,
+    2,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "pitted_surface": 5,
+    "crazing": 4,
+    "rolled-in_scale": 1,
+    "patches": 1
+   },
+   "selected_boxes": 19,
+   "unpredicted_images": 5,
+   "image_counts_by_quintile": [
+    3,
+    2,
+    3,
+    1,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "rolled-in_scale": 1,
+    "inclusion": 4,
+    "patches": 2,
+    "scratches": 2,
+    "crazing": 1,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 23,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    2,
+    1,
+    2,
+    1,
+    4
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 8,
+    "pitted_surface": 2
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "rolled-in_scale": 5,
+    "crazing": 3,
+    "patches": 3,
+    "inclusion": 1
+   },
+   "selected_boxes": 24,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    4,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 9,
+    "inclusion": 1
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "inclusion": 2,
+    "pitted_surface": 3,
+    "patches": 2
+   },
+   "selected_boxes": 21,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    3,
+    6
+   ]
+  }
+ },
+ "NEU-DET_4_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "patches": 1,
+    "inclusion": 2
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    1,
+    2,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "scratches": 1,
+    "pitted_surface": 3,
+    "crazing": 1
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    3,
+    1,
+    0
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "inclusion": 4,
+    "scratches": 3,
+    "patches": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    0,
+    1,
+    3
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "inclusion": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "pitted_surface": 1,
+    "patches": 2,
+    "scratches": 1,
+    "rolled-in_scale": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    0,
+    3,
+    1
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 6,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 3,
+    "patches": 2
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    2,
+    1,
+    2
+   ]
+  }
+ },
+ "NEU-DET_4_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "patches": 1,
+    "inclusion": 4,
+    "pitted_surface": 3
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    2,
+    3,
+    3,
+    1
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "pitted_surface": 5,
+    "crazing": 1
+   },
+   "selected_boxes": 16,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    3,
+    3,
+    3
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "inclusion": 4,
+    "patches": 2,
+    "rolled-in_scale": 2,
+    "crazing": 1,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 24,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    4,
+    4,
+    1,
+    0
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 9,
+    "inclusion": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "pitted_surface": 3,
+    "patches": 2,
+    "scratches": 1,
+    "rolled-in_scale": 4
+   },
+   "selected_boxes": 14,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    2,
+    2,
+    0,
+    3,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 8,
+    "pitted_surface": 2,
+    "inclusion": 1
+   },
+   "selected_boxes": 17,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    0,
+    10
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "patches": 2,
+    "pitted_surface": 3,
+    "inclusion": 1
+   },
+   "selected_boxes": 22,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    3,
+    2,
+    5
+   ]
+  }
+ },
+ "NEU-DET_5_5": {
+  "Representative": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "patches": 1,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 13,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    0,
+    4,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "scratches": 1,
+    "patches": 3,
+    "pitted_surface": 4
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    1,
+    1,
+    2,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "crazing": 2,
+    "rolled-in_scale": 2,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    3,
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 5
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "crazing": 1,
+    "inclusion": 1,
+    "pitted_surface": 1,
+    "patches": 1
+   },
+   "selected_boxes": 11,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    0,
+    2,
+    0,
+    2
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 5
+   },
+   "selected_boxes": 10,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    4
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "patches": 2,
+    "pitted_surface": 2,
+    "inclusion": 1
+   },
+   "selected_boxes": 15,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    2,
+    2
+   ]
+  }
+ },
+ "NEU-DET_5_10": {
+  "Representative": {
+   "selected_images_by_class": {
+    "scratches": 6,
+    "patches": 1,
+    "pitted_surface": 3,
+    "inclusion": 2,
+    "rolled-in_scale": 1
+   },
+   "selected_boxes": 25,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    1,
+    1,
+    3,
+    5,
+    0
+   ]
+  },
+  "NeighborhoodSilence": {
+   "selected_images_by_class": {
+    "scratches": 3,
+    "patches": 3,
+    "pitted_surface": 5,
+    "crazing": 2
+   },
+   "selected_boxes": 28,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    2,
+    1,
+    1,
+    5,
+    1
+   ]
+  },
+  "Random": {
+   "selected_images_by_class": {
+    "scratches": 4,
+    "pitted_surface": 3,
+    "rolled-in_scale": 1,
+    "inclusion": 2,
+    "patches": 2
+   },
+   "selected_boxes": 19,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    2,
+    0,
+    1,
+    4,
+    3
+   ]
+  },
+  "DINOv2_S14_F518_FF": {
+   "selected_images_by_class": {
+    "scratches": 8,
+    "inclusion": 1,
+    "pitted_surface": 1
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    9
+   ]
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "selected_images_by_class": {
+    "scratches": 2,
+    "crazing": 4,
+    "inclusion": 1,
+    "pitted_surface": 1,
+    "patches": 3
+   },
+   "selected_boxes": 18,
+   "unpredicted_images": 0,
+   "image_counts_by_quintile": [
+    1,
+    3,
+    2,
+    1,
+    3
+   ]
+  },
+  "SimplePatch": {
+   "selected_images_by_class": {
+    "scratches": 10,
+    "inclusion": 1
+   },
+   "selected_boxes": 23,
+   "unpredicted_images": 1,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    0,
+    1,
+    9
+   ]
+  },
+  "PatchFF": {
+   "selected_images_by_class": {
+    "scratches": 6,
+    "patches": 2,
+    "pitted_surface": 2,
+    "inclusion": 3
+   },
+   "selected_boxes": 25,
+   "unpredicted_images": 2,
+   "image_counts_by_quintile": [
+    0,
+    0,
+    1,
+    3,
+    6
+   ]
+  }
+ }
+}

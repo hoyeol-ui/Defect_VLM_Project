@@ -1,0 +1,1598 @@
+{
+  "cpu_only": true,
+  "sample_manifest_sha": "0777bffdb7f9f02ba91009ed47960abbb512d53e12dba948b1254a83cec65bbb",
+  "rankings_sha": "73b56967fa495f55504e8216bebc49816601a8e3d5404061eaecfa3991821302",
+  "summary": {
+    "GC10-DET": {
+      "n": 60,
+      "contrast_percent": 17.74234693877551,
+      "uniform_percent": 13.459295280612247,
+      "mean_delta_pp": 4.283051658163265,
+      "ci95_pp": [
+        0.2056145036139448,
+        8.33009088010204
+      ],
+      "better": 38,
+      "worse": 22,
+      "passes_location_gate": false,
+      "class_descriptive": {
+        "crescent_gap": {
+          "n": 9,
+          "mean_delta_pp": 8.087620464852609
+        },
+        "inclusion": {
+          "n": 8,
+          "mean_delta_pp": 9.609654017857142
+        },
+        "oil_spot": {
+          "n": 4,
+          "mean_delta_pp": 21.799186862244895
+        },
+        "punching_hole": {
+          "n": 14,
+          "mean_delta_pp": 10.589308491253645
+        },
+        "rolled_pit": {
+          "n": 2,
+          "mean_delta_pp": 4.584183673469386
+        },
+        "silk_spot": {
+          "n": 15,
+          "mean_delta_pp": -2.1499574829931976
+        },
+        "waist_folding": {
+          "n": 4,
+          "mean_delta_pp": -12.83808992346939
+        },
+        "water_spot": {
+          "n": 10,
+          "mean_delta_pp": 3.3363201530612243
+        },
+        "welding_line": {
+          "n": 18,
+          "mean_delta_pp": 8.909474206349207
+        }
+      },
+      "bbox_area_strata_descriptive": {
+        "small_<10%": {
+          "n": 36,
+          "mean_delta_pp": 8.732568027210885
+        },
+        "medium_10_to_30%": {
+          "n": 17,
+          "mean_delta_pp": 0.8105492196878743
+        },
+        "large_>=30%": {
+          "n": 7,
+          "mean_delta_pp": -10.166955174927114
+        }
+      }
+    },
+    "NEU-DET": {
+      "n": 60,
+      "contrast_percent": 28.94770408163265,
+      "uniform_percent": 36.613632015306116,
+      "mean_delta_pp": -7.66592793367347,
+      "ci95_pp": [
+        -10.743005155187074,
+        -4.67513711734694
+      ],
+      "better": 15,
+      "worse": 44,
+      "passes_location_gate": false,
+      "class_descriptive": {
+        "crazing": {
+          "n": 11,
+          "mean_delta_pp": -9.297222866419297
+        },
+        "inclusion": {
+          "n": 13,
+          "mean_delta_pp": -10.213819662480377
+        },
+        "patches": {
+          "n": 19,
+          "mean_delta_pp": -1.5309646885069823
+        },
+        "pitted_surface": {
+          "n": 6,
+          "mean_delta_pp": 4.068983843537414
+        },
+        "rolled-in_scale": {
+          "n": 14,
+          "mean_delta_pp": -11.300428206997085
+        },
+        "scratches": {
+          "n": 4,
+          "mean_delta_pp": -12.380022321428571
+        }
+      },
+      "bbox_area_strata_descriptive": {
+        "small_<10%": {
+          "n": 4,
+          "mean_delta_pp": -8.458864795918368
+        },
+        "medium_10_to_30%": {
+          "n": 26,
+          "mean_delta_pp": -10.850029434850864
+        },
+        "large_>=30%": {
+          "n": 30,
+          "mean_delta_pp": -4.800648384353741
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "dataset": "GC10-DET",
+      "id": "f1d0d758f27f4d416f6c60faadc1461f22f0cae7991ff92f13020abdec9fa316",
+      "group": "589f4afe01d1b4966416ef98fe17e8dab74f0af0ed02633a3cdbe75898f6512c",
+      "classes": [
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.08676220703125,
+      "contrast_percent": 44.642857142857146,
+      "uniform_percent": 9.490433673469388,
+      "delta_pp": 35.152423469387756
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "a41114fcf0b9411f7745b049266400f3101cffd2caced073c2bb87e50de54d54",
+      "group": "5eac28f880685791b5d3596f87ad7c05347b8db253b60335eb3826895ba2d6ba",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.35680322265625,
+      "contrast_percent": 1.7857142857142856,
+      "uniform_percent": 42.27519132653061,
+      "delta_pp": -40.489477040816325
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d3b115d01f2f28726c9823121d50b0b7a032be3fa49e2ae4df95afb333922599",
+      "group": "7924ac90ff7734fddae6afb635ba01cc4021b73051f880c3a4b2998a2d660a2d",
+      "classes": [
+        "crescent_gap",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.150634765625,
+      "contrast_percent": 19.642857142857142,
+      "uniform_percent": 17.143176020408163,
+      "delta_pp": 2.4996811224489797
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "8757b7c43df3478f2d7ce053f2cd4e2aeffed90cc8cf524f0060344ec6f7c14a",
+      "group": "e61e66bf1dfb841288715fef3614498145f850653f567c7a85d414b8cad9efd4",
+      "classes": [
+        "oil_spot",
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.0202578125,
+      "contrast_percent": 30.612244897959183,
+      "uniform_percent": 1.9977678571428574,
+      "delta_pp": 28.614477040816325
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "9e8f5dec7bcc127d941a27d5234e82f8df020305ec2d6d5b949848f968f30b95",
+      "group": "8c1fbcb38f33a8202f89c1cb97d6a76029976176b766e911fa4fd6ffa31a4144",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.00269140625,
+      "contrast_percent": 2.6785714285714284,
+      "uniform_percent": 0.38616071428571425,
+      "delta_pp": 2.292410714285714
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "a6d5b0986fc31384cee8fb1368e8b82d1823cfb34b4a34b55cb3fd749135a0a6",
+      "group": "d223182405622617d4ff46fdc9fc53b538ce506173c5b110d5c6a3c7bcb9238a",
+      "classes": [
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.06092822265625,
+      "contrast_percent": 12.5,
+      "uniform_percent": 6.964285714285714,
+      "delta_pp": 5.535714285714286
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "fdd6097c2705fbaca203df293849b4fe308149560501c5f4aa04fd1b5a024cfb",
+      "group": "5d856ac2fd3583d975e29add9cf98b030fa993611392be6a5ff33629d0bea53c",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.14655029296875,
+      "contrast_percent": 4.464285714285714,
+      "uniform_percent": 15.5452806122449,
+      "delta_pp": -11.080994897959187
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "aa24019bd7f0781dbb898bd694b93142dbc111e224b2a5cf9bcd932cd71e5234",
+      "group": "5b56741859f60557741a976686991b8b3995dd315351ef037a6d007d0714ebad",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.0022412109375,
+      "contrast_percent": 4.464285714285714,
+      "uniform_percent": 0.12372448979591835,
+      "delta_pp": 4.340561224489796
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "7ca92011f2953146661695c3af5892a1f1fe8c153a02378e0e13609be55c926b",
+      "group": "3720064d2392c8037c6e1379cfd3acd7b304bca8bf33edaf8aa239bcde3124f6",
+      "classes": [
+        "oil_spot"
+      ],
+      "bbox_area_fraction": 0.0245205078125,
+      "contrast_percent": 21.42857142857143,
+      "uniform_percent": 3.1160714285714284,
+      "delta_pp": 18.312500000000004
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "1718e961a20d41327fdbe0c5ddf556943a01e192d65c2201ea1eac91a5437edc",
+      "group": "cacb7f23bccffbc9464fa741915e8496dd8de966771415dee7742b6382d59fd2",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.4246865234375,
+      "contrast_percent": 46.42857142857143,
+      "uniform_percent": 46.44387755102041,
+      "delta_pp": -0.015306122448976112
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "405e26897bf41744cc58175f88511c36186c532e7f8d939349c2de32cb5558b1",
+      "group": "1ba642eba04145e2badef5ce6f7b5d3f55a871ca148f22d7514c35bdb5d5c487",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.09924169921875,
+      "contrast_percent": 12.5,
+      "uniform_percent": 11.385522959183675,
+      "delta_pp": 1.1144770408163254
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "1d15fd84413be95592d3c7621f7e26a85ef5cf91a935aee78ce72230dd73f513",
+      "group": "06f0bdd942e5d58e1495f4fd84c9eef050795048a612bdbcbf150c7a3e601b99",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.113845703125,
+      "contrast_percent": 0.0,
+      "uniform_percent": 11.873086734693878,
+      "delta_pp": -11.873086734693878
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "f6dec0ae1a1d38ebf958aad50e8c0ffe9a411f46d97af10d5c7e396b86fb9804",
+      "group": "c69e5b5346a3b4119e705af4d042d22ef5f8d674fe6ef41cc6e1b29a0f0ccd64",
+      "classes": [
+        "oil_spot"
+      ],
+      "bbox_area_fraction": 0.1318359375,
+      "contrast_percent": 50.0,
+      "uniform_percent": 13.357142857142856,
+      "delta_pp": 36.642857142857146
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "e0a138795fc80c42a03bb26f3d7d5a3c837451965579f352eab36b23beec22e4",
+      "group": "377650f2975dd4fe97ddda7e9d5b41297817f82cbe077075addbeacee6a1472a",
+      "classes": [
+        "waist_folding"
+      ],
+      "bbox_area_fraction": 0.11791162109375,
+      "contrast_percent": 12.5,
+      "uniform_percent": 12.270408163265305,
+      "delta_pp": 0.22959183673469497
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "fa1abe2a022fed2443c9c5f9d4526848fa0a0f2bb17b72a81b4e3ee606e3fedd",
+      "group": "d9558656336665dfe6ec491aaea8521e94b87d1bdaea8bc89a8715074ed3ae7e",
+      "classes": [
+        "silk_spot",
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.3030869140625,
+      "contrast_percent": 25.0,
+      "uniform_percent": 32.10586734693877,
+      "delta_pp": -7.105867346938773
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "16caa8d26ccdd5dcfc64a050359cba25a30b41dad6df304a5905f1cc7f01ae51",
+      "group": "fe550cd9dc6c7594c003f4a6178d3d32c914cb345d79cf2229b24cb93b4d672c",
+      "classes": [
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.063984375,
+      "contrast_percent": 0.0,
+      "uniform_percent": 7.656250000000001,
+      "delta_pp": -7.656250000000001
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "65d142de250a1985611163cbe37528b0796b0628b265f853d2863d20cef3ba7b",
+      "group": "96a41436ebcf0fff37750c26574fe18594262316b9996a426c041037dbc96149",
+      "classes": [
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.23906201171875,
+      "contrast_percent": 25.0,
+      "uniform_percent": 26.74553571428572,
+      "delta_pp": -1.7455357142857189
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d2ada044931b107948f6ea15ae2757532c229d046846500fb19d7ee9434a0348",
+      "group": "7110944cb700655cd442d4611eb443d0caf5cc14b61c3ee6a593b02aca72265b",
+      "classes": [
+        "punching_hole",
+        "silk_spot",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.31007958984375,
+      "contrast_percent": 58.03571428571428,
+      "uniform_percent": 30.011798469387752,
+      "delta_pp": 28.023915816326525
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "83e3e4aa251ddb729edbff38a64d99b706a87c0ad81bd4e5d8aaf6a4af459b17",
+      "group": "c2457f9dfe6c75d99af8aca6225348c1eec04d77301f625fbc2a1d3f85dbdeb5",
+      "classes": [
+        "waist_folding"
+      ],
+      "bbox_area_fraction": 0.490625,
+      "contrast_percent": 37.5,
+      "uniform_percent": 54.70918367346938,
+      "delta_pp": -17.209183673469383
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "f895b6643ac5d3568332dce9c2f61931a897ab3fec6537b8b16e14562c9d783c",
+      "group": "e8ad267fa58b929fdae77e499ad73fb03602bb71693e445d8c56ef0aae55be00",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.0574443359375,
+      "contrast_percent": 36.60714285714286,
+      "uniform_percent": 6.305484693877552,
+      "delta_pp": 30.30165816326531
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "22a5d52746221dac5e2557f70de0e0c82d49f1a1abfc6a14f36c889152396b0c",
+      "group": "d49b68b239698defce1eb5e446eed07e20026a325910f8161f65233a4d818a7a",
+      "classes": [
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.05022900390625,
+      "contrast_percent": 53.826530612244895,
+      "uniform_percent": 5.463010204081632,
+      "delta_pp": 48.36352040816326
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "11f2021b6f22cc19784cd3f981855e4aaf045fcb8648421246a61d3e7693419e",
+      "group": "087ce01cd3cd04c1e9b0b1868521a0a2b3b4059a230d475cd3c5ce22efc6bc64",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.273232421875,
+      "contrast_percent": 12.5,
+      "uniform_percent": 29.53571428571429,
+      "delta_pp": -17.03571428571429
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "664cc8215d5ea7a597ba01f2d6dfaa5a9afa4f2c30f9f260a18b46544fe86089",
+      "group": "b61978d196ea314eb828afb8e99a5ce9290c111a6d94649d6b2975f761d7fd27",
+      "classes": [
+        "waist_folding"
+      ],
+      "bbox_area_fraction": 0.30279248046875,
+      "contrast_percent": 12.5,
+      "uniform_percent": 31.48883928571429,
+      "delta_pp": -18.98883928571429
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "3d23723df6d0eb99d167105d2e406777f0eabddb504ee079da82b9a5c544ab5c",
+      "group": "ea3e6b6f59ed52be99ec684790bfdb9b369b9cdcc0193eeb0319e480e1ff5ee4",
+      "classes": [
+        "oil_spot",
+        "rolled_pit",
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.15536962890625,
+      "contrast_percent": 20.535714285714285,
+      "uniform_percent": 16.908801020408163,
+      "delta_pp": 3.626913265306122
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "5230cde449e030bc4a864583a9bd4da6d2acb12bca812e1b12ff159271bfffd2",
+      "group": "9cf99efffc33a1b228a6a974d48d207c08300cdf075f102e713de4ced500e602",
+      "classes": [
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.08525390625,
+      "contrast_percent": 9.821428571428571,
+      "uniform_percent": 10.146045918367347,
+      "delta_pp": -0.3246173469387763
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "b57817b7deae08c1398d22a9d5726d883f8a53d05c34a1d5396a1210c4f36eb3",
+      "group": "b9b587dd211c4e046252d099069587cd6fb41d67ef4ac23b1685ea49a65f72e4",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.2046484375,
+      "contrast_percent": 64.28571428571428,
+      "uniform_percent": 20.689413265306122,
+      "delta_pp": 43.596301020408156
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "317413cabcc455db678c5965d449e0b1330dda779b9447a967ce5c72bf168ddb",
+      "group": "f33063a6568f7273b1a16555d0b717f1eeaaf28548b850961ea5171d1357b230",
+      "classes": [
+        "crescent_gap"
+      ],
+      "bbox_area_fraction": 0.022009765625,
+      "contrast_percent": 0.0,
+      "uniform_percent": 2.6635841836734695,
+      "delta_pp": -2.6635841836734695
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "9e3eee2659137fdfca1da5ad19a66172d618381dfe8703254270fe65477814e6",
+      "group": "07d5b7f95492513d59c2929c0fdd62eda9df3a58aa51cd276cdd09666fb9faac",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.00333251953125,
+      "contrast_percent": 12.5,
+      "uniform_percent": 0.33737244897959184,
+      "delta_pp": 12.162627551020408
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "6b5ecaef69d8665f9d9159b222f145d645d42cea84ece793c4427a3c7025ec35",
+      "group": "548655cf4985edcfc667e3796d92775cdd1182b89fe6eb70cb93773a064e5df1",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.019224609375,
+      "contrast_percent": 12.5,
+      "uniform_percent": 1.9866071428571428,
+      "delta_pp": 10.513392857142858
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "dde5261efac8bd3d56d5e029cad3fedca457046c3c11925a29bf904ba88fb2b7",
+      "group": "99c0d3f722f77cedddbdd84cbc653d12007b514b4d60043f4ea21d49a1b7a112",
+      "classes": [
+        "crescent_gap",
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.0949169921875,
+      "contrast_percent": 27.67857142857143,
+      "uniform_percent": 9.676020408163266,
+      "delta_pp": 18.002551020408163
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "3b764977414060c10dd79acd52f7e46b6a4dbb53cb7fbf72ff856e01eb49fdfe",
+      "group": "32d73c22a5e03a9adddcc9065762255998aff2139179202c6c86616c111471e1",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.25308544921875,
+      "contrast_percent": 10.714285714285714,
+      "uniform_percent": 28.86670918367347,
+      "delta_pp": -18.152423469387756
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "4c3a5e0921f614abcbe5c5d43f83ae44119388a64c7bdf8473e7435d7ca7465f",
+      "group": "f0d25a610b8f917b489965c370becfce840519370c4b508637dfecd5e451fc53",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.00371337890625,
+      "contrast_percent": 9.821428571428571,
+      "uniform_percent": 0.38360969387755095,
+      "delta_pp": 9.43781887755102
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "a813f1c82477cdac85beeae12833d7cdc1f2db5c0b61b8d70990b8ffbf550c54",
+      "group": "d1ea12bd39d04a1337e0f37f39b6e83f7c2d80c47c78ceaa6b551617fa13984d",
+      "classes": [
+        "crescent_gap",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.12696484375,
+      "contrast_percent": 12.5,
+      "uniform_percent": 14.17251275510204,
+      "delta_pp": -1.6725127551020407
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "fc6caed79910db8eb52249a9fbe18ca3f0f9f5deb527cabd1d89dbea4375d1df",
+      "group": "44d79f0d5447dbcb0f03a34c97ec33010e2c7f7d4b3a2abb09ba7d68d7d6fdd9",
+      "classes": [
+        "crescent_gap",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.217951171875,
+      "contrast_percent": 37.5,
+      "uniform_percent": 23.92665816326531,
+      "delta_pp": 13.573341836734691
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "ab683fcb594cff9d06647709723d96373ab72b7415e3b81ece845ed3455a2cbe",
+      "group": "03956900a8cac984eba359f63f946a3995ceb911ac203ed77ae30319796f20a8",
+      "classes": [
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.01522412109375,
+      "contrast_percent": 0.0,
+      "uniform_percent": 1.940688775510204,
+      "delta_pp": -1.940688775510204
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "769fa56496cdc43c23f5088753852436526d495f9c2da0e261fb622d1a1fe0cb",
+      "group": "2d172d98c800e30fee6b4d5bded9bbdb6ab0348bccf69a530575a3ad64d8f51b",
+      "classes": [
+        "crescent_gap",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.09990478515625,
+      "contrast_percent": 29.464285714285715,
+      "uniform_percent": 10.355548469387754,
+      "delta_pp": 19.10873724489796
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "789ff378aa02e05944efd608038cdcb7e23fb443dd10c2045518756cedb5d692",
+      "group": "582fa989ffeee320519562e75be53f694481ac4e994af45edbe035c318d8d035",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.03512109375,
+      "contrast_percent": 4.464285714285714,
+      "uniform_percent": 3.732461734693878,
+      "delta_pp": 0.7318239795918364
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "55276eb78304ea3b20572ba9c64f0e97c6b65f2b303c3ba9df3cd26b3f5edef9",
+      "group": "06b852f64971b273338f4da1607d17714bf6a4b6172008dddf68aebf1b1ab6c3",
+      "classes": [
+        "silk_spot",
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.29010693359375,
+      "contrast_percent": 25.0,
+      "uniform_percent": 31.46875,
+      "delta_pp": -6.46875
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "07ec8d31873206bf2496bb0b09e3db36ea971b30daea0b80deef548a938877d2",
+      "group": "e1fb598d00ceb1937599468bf2e5e6a01a74152f00b7e9a5683ae8dedb9dc603",
+      "classes": [
+        "rolled_pit"
+      ],
+      "bbox_area_fraction": 0.08676953125,
+      "contrast_percent": 12.5,
+      "uniform_percent": 6.958545918367348,
+      "delta_pp": 5.541454081632652
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "50e1a245a2705e3f15021d4e268632bdaaf312b2f7246f267fb1c5ad0359ae98",
+      "group": "ba12042bce727ab2e56ec77267f2d9e16e4eea52b016c2ea8a2756f3d73f2341",
+      "classes": [
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.11331494140625,
+      "contrast_percent": 0.0,
+      "uniform_percent": 11.491071428571429,
+      "delta_pp": -11.491071428571429
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "20f8eb2aa6fd8e9935cf569c15091a21a10671673e8fde92d95b5f561e2be0dd",
+      "group": "99bd2ebf38073ac1c6e3155ad045e3539b4dd480917ea83f4ace33d678a32005",
+      "classes": [
+        "crescent_gap",
+        "inclusion",
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.09560546875,
+      "contrast_percent": 17.091836734693878,
+      "uniform_percent": 9.881058673469388,
+      "delta_pp": 7.21077806122449
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "68c9ed812de7590ab05046d324c3897b2a4eb31f34cdc38955aa11eeaf7fae1b",
+      "group": "62c5f8675c29cc3a06125a456a46f60a09d382098dfe874fc27699ef6fb366b8",
+      "classes": [
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.07105126953125,
+      "contrast_percent": 14.285714285714285,
+      "uniform_percent": 8.744897959183675,
+      "delta_pp": 5.54081632653061
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "97c2479c93533f125b1fed347247acff9e991bfdc7bb651e79d9578f6f610bd1",
+      "group": "854acb07d95cd5dcf15aeeb4df9ed01cc5099c9dac11b10c83bd1bb8b3d39c2f",
+      "classes": [
+        "inclusion",
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.04040234375,
+      "contrast_percent": 8.928571428571429,
+      "uniform_percent": 4.9292091836734695,
+      "delta_pp": 3.9993622448979593
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "556cc82a0dd7144ddfd9119e6a30b39ad2be820215c5c034e5ac726b475b76f8",
+      "group": "25b35ad6c56dfc25061afd04c8cede10c7a3cfa03e699ebc617ef728affd0112",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.0029501953125,
+      "contrast_percent": 0.7653061224489796,
+      "uniform_percent": 0.44674744897959184,
+      "delta_pp": 0.3185586734693877
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d8b3640b6bb34012a309d4f86357cdd8eeffff5ad6c486205ac29fd32edf49a6",
+      "group": "b04a7ec37b036bdf65c81a1d78043c02b44bfd9989d292eafd5afd44645f56f2",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.00304296875,
+      "contrast_percent": 8.928571428571429,
+      "uniform_percent": 0.27423469387755106,
+      "delta_pp": 8.654336734693878
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d26e95456923e3c7ac7d32cf4ff573431bb122ce565c892a913f69d1cd6b8fc5",
+      "group": "60b9e16cb324afac964ecb4e0e4af5cf7142dd13bc8db4226c2990f849f7435d",
+      "classes": [
+        "crescent_gap"
+      ],
+      "bbox_area_fraction": 0.2421875,
+      "contrast_percent": 37.5,
+      "uniform_percent": 24.75892857142857,
+      "delta_pp": 12.74107142857143
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "058548067d1be8c9dc85db697980f6087f06dc3ad067d634b27668269936210c",
+      "group": "07fc2305d56fa89cbb1a371c059f7561f5652519259c2ac904560ffa0920bc0e",
+      "classes": [
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.034529296875,
+      "contrast_percent": 0.0,
+      "uniform_percent": 3.2021683673469385,
+      "delta_pp": -3.2021683673469385
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "f14d7bada3e155de8dc3cf74ef5b57fde07cd7cfb001c54764bc687f5c9e714a",
+      "group": "14937e6d63a54cce978d350474bd95781775d66fb7257d3bab416fc9877ce68d",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.00328515625,
+      "contrast_percent": 9.821428571428571,
+      "uniform_percent": 0.3080357142857143,
+      "delta_pp": 9.513392857142858
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "9929cc60b0751f3fcd73feeb731d38c7fb09002ee0481470b4d048b9389c7a06",
+      "group": "747f3fc7760a9bda571bd000c78fd982af5f375c560fa2ec473e6c86e85ddd72",
+      "classes": [
+        "waist_folding"
+      ],
+      "bbox_area_fraction": 0.71201708984375,
+      "contrast_percent": 62.5,
+      "uniform_percent": 77.88392857142858,
+      "delta_pp": -15.383928571428584
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d839dd7ade32398240399ba67150bd6c8dea96247a75881000b31f64a2d65773",
+      "group": "de11bba3d5a3b46f8c87b4489646f56ca38ba8fc35f0ebcd1d12840ea90e4d5e",
+      "classes": [
+        "silk_spot"
+      ],
+      "bbox_area_fraction": 0.2004453125,
+      "contrast_percent": 12.5,
+      "uniform_percent": 20.507015306122447,
+      "delta_pp": -8.007015306122447
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "600d076fcabf54f15c5092961b70315b0e299b38ced416f2632d3e63280e9d48",
+      "group": "239362142042b7f3e7d3b5a6dba677db2edcf12a7d3ae39e14bcc210e664627d",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.00037841796875,
+      "contrast_percent": 1.530612244897959,
+      "uniform_percent": 0.044642857142857144,
+      "delta_pp": 1.485969387755102
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "90433a79d548e7a9be941da1a4fbf2c4285f146bb6eee4201f72d8f0f0f1ef19",
+      "group": "48edfcc936dfd415bb203d0bd2ee69fbb67e8dcd2065e229bca7a797318e16c6",
+      "classes": [
+        "crescent_gap",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.0900205078125,
+      "contrast_percent": 12.5,
+      "uniform_percent": 8.511479591836736,
+      "delta_pp": 3.9885204081632644
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "f1faeb1f2a04ac8868d3f3ea6a11a588f694282c657b0308ceaafa960b236261",
+      "group": "b7e3dfb52b9f72696af35605f647cdb4e4064417048b24fb43c6300e73437a76",
+      "classes": [
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.0609404296875,
+      "contrast_percent": 16.964285714285715,
+      "uniform_percent": 6.833227040816327,
+      "delta_pp": 10.131058673469388
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "99f4fb3bd866eabb91e540506d1e8e2d12ee812924f00f3564c6da6a46809e34",
+      "group": "4125528b71eaad95a591aa3bf214d8ad776d0853502f38a3c8881b9b6edcf861",
+      "classes": [
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.1172236328125,
+      "contrast_percent": 0.0,
+      "uniform_percent": 11.603316326530614,
+      "delta_pp": -11.603316326530614
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "1c48034816cd4128d4c2f0560b03789549aa742cb0d453a057b3836a160aceb0",
+      "group": "734ea76cbce15d41560dd7c404a7fa9b5fc303b5eee331f43ea3eb8f44de0e5a",
+      "classes": [
+        "punching_hole"
+      ],
+      "bbox_area_fraction": 0.00184716796875,
+      "contrast_percent": 1.7857142857142856,
+      "uniform_percent": 0.033163265306122444,
+      "delta_pp": 1.7525510204081631
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "86ed9b2568a71f755bd1178e5b496cb3f6a3c3175f0fe297d246fcbe726e8da4",
+      "group": "27d4e8b5bb09ef2d0946b83379715ff328adcb6cc817563651f748fc8a54e92c",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.00212646484375,
+      "contrast_percent": 10.714285714285714,
+      "uniform_percent": 0.2480867346938775,
+      "delta_pp": 10.466198979591836
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "511117445618d5b215a30dc4160576a05c3b54f358e8c9c66c2d4fd3656b473b",
+      "group": "a00806acaf3468729e269f431d897bb3c0d14c7b5b61aae2c5528b3e7f37877c",
+      "classes": [
+        "punching_hole",
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.07797607421875,
+      "contrast_percent": 8.928571428571429,
+      "uniform_percent": 8.50829081632653,
+      "delta_pp": 0.4202806122448983
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "780a40ed229ecc857ed8aca282448404b843631d8c250b42a4dd704e6d74f3c3",
+      "group": "1926b5250e4d320e8ddf8de70d865763bf756570ae241c45f71cacc8a9e516ba",
+      "classes": [
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.0527431640625,
+      "contrast_percent": 0.0,
+      "uniform_percent": 6.034438775510204,
+      "delta_pp": -6.034438775510204
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "e4fa5022faed6f4b273803193258bbcc23180e48f361e565d19b8679c2e8031c",
+      "group": "fcf7f952233bb90e9be9738ef7f8083969f9f492e411c85c30fe6b8b5e0daef9",
+      "classes": [
+        "welding_line"
+      ],
+      "bbox_area_fraction": 0.03458984375,
+      "contrast_percent": 14.285714285714285,
+      "uniform_percent": 1.5178571428571428,
+      "delta_pp": 12.767857142857142
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "2d93f039649b378cee36d1b10ab773419e9ed3016617be5e1734c1467ca04761",
+      "group": "fe988dbb788130ff31bea250377c6786ffd2b16a9b2d7bd5914059509c5cedd5",
+      "classes": [
+        "inclusion",
+        "water_spot"
+      ],
+      "bbox_area_fraction": 0.01103857421875,
+      "contrast_percent": 11.607142857142858,
+      "uniform_percent": 1.1887755102040818,
+      "delta_pp": 10.418367346938776
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "35ff20db3c3265a8f3e38121c5affb20f19f71ce52871e3bd02a406ee6c4f87a",
+      "group": "a81c9874e0d086fe56bd1489ef2b532916eed8676edae3d395afcf8bdf4081b7",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.109675,
+      "contrast_percent": 0.0,
+      "uniform_percent": 11.118622448979593,
+      "delta_pp": -11.118622448979593
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "4fd4603022b2fbd9cf12b0eb552bb39c93805af99db9cf03af26f2ab7382549f",
+      "group": "544158a5c8f5da57ed950a486d9c40677f96c05157864d578bbb15b5079e0d87",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.337775,
+      "contrast_percent": 25.0,
+      "uniform_percent": 32.35076530612245,
+      "delta_pp": -7.350765306122447
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "a3106f1455406031394e635c0c93a8669fb44d8b857e61c9679652b4d31ef958",
+      "group": "7a623fad85f1b2057452d27c6a192552c0fe3f164cf51542e6f24d8b257512f6",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.17955,
+      "contrast_percent": 0.0,
+      "uniform_percent": 17.30357142857143,
+      "delta_pp": -17.30357142857143
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "0a6ab9251a71def6e7ed6dc7cc2cc85fb5ecbe05302252197c0e6fb43b72914e",
+      "group": "d45ee038cb11cee156f126a79c41e137d294689192bef81a497a988c02a1fe78",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.5061,
+      "contrast_percent": 48.214285714285715,
+      "uniform_percent": 49.10809948979592,
+      "delta_pp": -0.8938137755102034
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "aee6fe15c7f912f53805a82fa00352351d669617ded04fdc58288edc5d94585e",
+      "group": "c80a554945c64a25dd2352ba430a623b7c829deeff25dff456c86835269454b8",
+      "classes": [
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 0.837,
+      "contrast_percent": 100.0,
+      "uniform_percent": 84.80931122448979,
+      "delta_pp": 15.19068877551021
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "2bff97867806064864f9aa25253858c1bda5fd68f7560068cfb008e5fef3fa0d",
+      "group": "fd09f5322f0b54d0a5989daa14eccb9a05c8ff2df8d7789eee93681ae2da038b",
+      "classes": [
+        "inclusion",
+        "patches"
+      ],
+      "bbox_area_fraction": 0.9635,
+      "contrast_percent": 100.0,
+      "uniform_percent": 97.45376275510205,
+      "delta_pp": 2.5462372448979522
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5c8ff99ee9312ed18c499898ac3f027731925264f50b5f0acfadfd1e719a2fd6",
+      "group": "d1eacf76e2eef1ed25373c225676ddc81d5edd8cdbcfcc4414d261dd084046f2",
+      "classes": [
+        "scratches"
+      ],
+      "bbox_area_fraction": 0.0975,
+      "contrast_percent": 0.0,
+      "uniform_percent": 10.931441326530612,
+      "delta_pp": -10.931441326530612
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "8fa504b8d46c8a74d9f58c795af09b141e0d471289d9239c43d979bd6ad2e7b4",
+      "group": "549ac55ca4fde1b8a898c272e9ca0865e805c1f3dd18e157bb8153e17e5f98f0",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.40095,
+      "contrast_percent": 16.07142857142857,
+      "uniform_percent": 41.01275510204081,
+      "delta_pp": -24.941326530612244
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "e1062dc667b8c0d8021d784abc4a23665476300889276abbac267cec6f0824b0",
+      "group": "330f61dc0f364d282b8b2962b922d27bd616fe375e7d11d28f1c25683256890c",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.1588,
+      "contrast_percent": 23.21428571428571,
+      "uniform_percent": 15.30452806122449,
+      "delta_pp": 7.909757653061222
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "d223aa957d727dea1d6ad1d6543c63e7da6e401ce5eee4bcec8e2a90b5f63b99",
+      "group": "0d5b3ff873d349204ba6812fa86f8f9e8e194b959da40f9e0012c761dda86e0c",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.201975,
+      "contrast_percent": 1.0204081632653061,
+      "uniform_percent": 20.275510204081634,
+      "delta_pp": -19.25510204081633
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "4b33e3c43d469c92da29135d703d5bc7e3cbbeaa87208dc6d89d225b526afbb1",
+      "group": "f86c22985acf27c8b5f129c6dcca53b22956e3ae83abb17d040bda4a310d16cc",
+      "classes": [
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 0.995,
+      "contrast_percent": 100.0,
+      "uniform_percent": 99.39732142857143,
+      "delta_pp": 0.6026785714285694
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "e6fa254850d97a26ea83d91178ade2a72cd064a2e15ca23342b0f9b2f98d4c4f",
+      "group": "0c774f724ad8ce69c9b57c567f326fb89706e135249dc4c9bd28a6768d03bde9",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.20145,
+      "contrast_percent": 8.035714285714286,
+      "uniform_percent": 21.638711734693878,
+      "delta_pp": -13.602997448979592
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "7808f00a2ddbedbf41873e4ffa0965cfeb6ef0eb154df7ab9cf05157567c5e48",
+      "group": "83fb90a5c95422495ca4313707a96a7a5c0d1653d1a8de4c6c1b788e86bd7faa",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.234525,
+      "contrast_percent": 12.5,
+      "uniform_percent": 24.498086734693874,
+      "delta_pp": -11.998086734693874
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5a53575fb49a10549643e6414d235150ebb5b7930b7c04229d35f8c90dd5c30e",
+      "group": "a8dbaea51bc6b0f3b0218387aa248b3062fdfeea679edb854dae635217bef095",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.25185,
+      "contrast_percent": 0.0,
+      "uniform_percent": 23.169642857142858,
+      "delta_pp": -23.169642857142858
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "b6d658798fb3f792f34f025d4aa5bcbb42d9b924ae3a5680fce0fe8b0565e485",
+      "group": "03a294b568a2f01df3e7448631f055a8078cbefdeedf44aaaade7e07f5f145ad",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.0742,
+      "contrast_percent": 0.0,
+      "uniform_percent": 8.371173469387754,
+      "delta_pp": -8.371173469387754
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "04ee2fb079e2462735617d733984bf2b6d1b2c2e00adf2e1ab13a2cdded0788e",
+      "group": "ac70e3e0dce5bc3e196e672ed6973f1a03fba3985d35c53cfddc696b4f805086",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.3219,
+      "contrast_percent": 12.5,
+      "uniform_percent": 29.13998724489796,
+      "delta_pp": -16.63998724489796
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "23d23deec8872aca08624450b5e726709d90a9a44bb04108ed624adee06198c1",
+      "group": "c44e69232d4f5f6f373d0d963faae43e940ed87d817d1317112a3bdbdd9b6573",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.394825,
+      "contrast_percent": 62.5,
+      "uniform_percent": 41.7063137755102,
+      "delta_pp": 20.793686224489797
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "fb17652a2fd6729b190d12900e95f882a60c659cacc4c097db44c2e319523969",
+      "group": "bee1fb0eb0c89ff22687c71afa67ffb6f2f29505abb3ea8914ba3dcc1d6bb631",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.3746,
+      "contrast_percent": 37.5,
+      "uniform_percent": 35.933673469387756,
+      "delta_pp": 1.566326530612244
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "0c428bb3abc93a04ca643671584e6051665d768752f0ef76e59540caa3c3de3b",
+      "group": "996e61e3445fe714f03a1a9db3dfdea206ac5c106d02cffdeba06d1100e03afa",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.7203,
+      "contrast_percent": 85.71428571428572,
+      "uniform_percent": 72.99202806122449,
+      "delta_pp": 12.722257653061234
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "855000050fe09287ad74d44ad6b529707b3d2a6dfd7c20792133a39e4a698d7b",
+      "group": "2ac2e6061ae1722435355fabea1fe8e137126e456af213b83b10f8c3cc066f94",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.226525,
+      "contrast_percent": 25.0,
+      "uniform_percent": 22.91103316326531,
+      "delta_pp": 2.0889668367346914
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "81292896532f0a85bda610dec86e16cb105ccc7af350e61cd66621044f50b8b7",
+      "group": "c4e4a4e1826c522bb1376feba9ee8924a848ab2ee6870099db4f791c5a9da7a2",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.144025,
+      "contrast_percent": 0.0,
+      "uniform_percent": 14.702168367346937,
+      "delta_pp": -14.702168367346937
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5342c654ab00e1f32ca3ac2bd78c523b0fcaa02b6c8088e3c9a34cfa156f7103",
+      "group": "bf237048a0a0bc805012322add11bae5ba9f3de27653c7e58b0cc1dd87fbdacb",
+      "classes": [
+        "scratches"
+      ],
+      "bbox_area_fraction": 0.13565,
+      "contrast_percent": 0.0,
+      "uniform_percent": 14.485969387755102,
+      "delta_pp": -14.485969387755102
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "be32a66426035571a2240379084850fa0036fe8fb7dc7cf4b8dc90d9ab9f2134",
+      "group": "07e5b6d7279ae84241f66c44cc923a8552932b37953bbb1a469f057390f0e865",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.234,
+      "contrast_percent": 0.0,
+      "uniform_percent": 23.508928571428573,
+      "delta_pp": -23.508928571428573
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "c99f309589d5a010c2fdc347f6608befdf7cbc3c35b60f3f248679d91818ddbf",
+      "group": "f0adeb34d30968d6d81d4edd980ddad1a54b32cc6b9c4ae691788235bb098d3b",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.160275,
+      "contrast_percent": 0.0,
+      "uniform_percent": 17.71045918367347,
+      "delta_pp": -17.71045918367347
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "7bfa810dfedfe5fb7ac5d80447750c053af495c05e5fc3ffcca46713ad8585e5",
+      "group": "ec26f344cf8091eefc48cdebf3656fdb9a77730e9e8a5d2e7a40aa9c0504d383",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.584675,
+      "contrast_percent": 50.89285714285714,
+      "uniform_percent": 59.447704081632644,
+      "delta_pp": -8.554846938775505
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "fb9748eca310b60cde632d920befc989990d72b0caa580f24b75407c52e56b78",
+      "group": "05131a20da9478d521dca17ffb8b8b52ce64b4ff757b06d9091dab179c9f03b3",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.773575,
+      "contrast_percent": 71.81122448979592,
+      "uniform_percent": 77.01179846938776,
+      "delta_pp": -5.200573979591837
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "aa8fda0809d1fb7fe8f0197ced12b3280d37987c68e74ce7e148e67bda871ccd",
+      "group": "a1f5ab4ad76831794272d2ca0241a4732af71662d03534df9397855b420631c9",
+      "classes": [
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 1.0,
+      "contrast_percent": 100.0,
+      "uniform_percent": 100.0,
+      "delta_pp": 0.0
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "95902a828c6ccc924814957779b2f3184f93471aa7f4a5395197f571fb4969a2",
+      "group": "8dd3148c85daec79913b3a3bdd260b8309c6b8a5ef3fe861fd892c81a51f51ca",
+      "classes": [
+        "patches",
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 0.9135,
+      "contrast_percent": 91.07142857142857,
+      "uniform_percent": 91.55803571428572,
+      "delta_pp": -0.486607142857153
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "730c45a4777fc2e7e72a6c733b2c39e753168b7d7292603c30a37a1d63f9a777",
+      "group": "812a5db69a11d9e55d67ae7f40a77b80e874b84281341afd992c123fbf28e1b4",
+      "classes": [
+        "scratches"
+      ],
+      "bbox_area_fraction": 0.210275,
+      "contrast_percent": 3.571428571428571,
+      "uniform_percent": 21.446428571428573,
+      "delta_pp": -17.875
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "355c99251de015a1fa1d906e8c9761dc1df8728c0559be14dbb3434276e10f4d",
+      "group": "ac83ac2af5b74713adf98942776749562bab3e3c53adbd739abc270f78d51839",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.560875,
+      "contrast_percent": 62.5,
+      "uniform_percent": 56.09247448979592,
+      "delta_pp": 6.407525510204081
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "348de67938e35653fbfadf8353e56f22957fc056a683507d26a9001d9279b584",
+      "group": "3d58d9f753413928660a4a4a454344aa64e03ab3e6a2b08af9adc2c2733939d7",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.508725,
+      "contrast_percent": 50.0,
+      "uniform_percent": 51.039859693877546,
+      "delta_pp": -1.0398596938775455
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "2c7d89f6601c91770249ed5a5fe220e6a553e5c46bded41c0b7fc905bb9bec44",
+      "group": "6771ac62b92607236779bda39f6c79b79408addb41a0f4d966d86bba538b6947",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.40175,
+      "contrast_percent": 50.0,
+      "uniform_percent": 40.1218112244898,
+      "delta_pp": 9.878188775510203
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "044aa91f27ad6bb19b6896997ddaa2a6677133e532436d2554b69a716fff7f00",
+      "group": "fa99aad267659865792ceb23e8f27845d1e41662cf687a3dcbd719f6d93d2f1e",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.184975,
+      "contrast_percent": 0.0,
+      "uniform_percent": 19.291454081632654,
+      "delta_pp": -19.291454081632654
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "84d5d23040ceecf4937e25e6873f5658f084feaad6c193574a0b10b9241b2324",
+      "group": "4f05bd2af60f62d96b193a1d9dcc62fcd13b3d3b7c80e3c7c63b9b1b5a0aca44",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.242475,
+      "contrast_percent": 8.035714285714286,
+      "uniform_percent": 24.195153061224488,
+      "delta_pp": -16.159438775510203
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "876788bd97fdc8df712f86e39102019704d8653a980190e640c3defb7a3ae395",
+      "group": "139e74b940bd98c01b514f63d1ab4b470247b00c749ed44768e7fe7fcaaae362",
+      "classes": [
+        "inclusion",
+        "patches"
+      ],
+      "bbox_area_fraction": 0.19645,
+      "contrast_percent": 37.5,
+      "uniform_percent": 21.190688775510203,
+      "delta_pp": 16.309311224489797
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "f2ba10bfdecaa35fece90fbe40a436e95b3cf9d5146b4380bbdc99a875a9ee4a",
+      "group": "2b99dde2bb87494f85ff3f39b4c371b90e881fc4f6b4e09ca88e4e69e7f1de3b",
+      "classes": [
+        "scratches"
+      ],
+      "bbox_area_fraction": 0.11335,
+      "contrast_percent": 4.464285714285714,
+      "uniform_percent": 10.691964285714285,
+      "delta_pp": -6.22767857142857
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "f8d774256d97adc426766b85730614135c70e30bfa5fe2698d0a65a2e6e677dc",
+      "group": "6663d2c25eeafa0428363b629159b091bbe076a663c4c6b4cb2fca6565ad223e",
+      "classes": [
+        "inclusion",
+        "patches",
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 0.66295,
+      "contrast_percent": 75.0,
+      "uniform_percent": 69.07971938775509,
+      "delta_pp": 5.920280612244909
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "1e47e8bedacd4a7b64cdd0bc1538392b1273e6553b248f54564ffb655677de7b",
+      "group": "d0bc02c004b7a32f6151ba1dfc13cb5dc9eb94a7edd697baaf4a735acf5d2223",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.3302,
+      "contrast_percent": 34.82142857142857,
+      "uniform_percent": 32.52901785714286,
+      "delta_pp": 2.292410714285708
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "f39d2a55eb31f76b35ac22c930d63cdf3535ad37f568f4da202979edc2ac52ea",
+      "group": "63be0ef7f1c41bb99ac8d6cb713f403cc34de188650d118e50aa47c45641ec4c",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.1727,
+      "contrast_percent": 14.030612244897958,
+      "uniform_percent": 20.306760204081634,
+      "delta_pp": -6.276147959183676
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "c42b78b58327c849729d7181b7c784b5408766767bcb12a982b4142e07a2e89b",
+      "group": "0dc85db7c2eb98bc4bbe945bec24fa71102c1414d3c16aec0572a24c6ba096e5",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.24745,
+      "contrast_percent": 37.5,
+      "uniform_percent": 24.939413265306122,
+      "delta_pp": 12.560586734693878
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "0a8b69a9f4f146c5062e7f914b5a914d0d555728113df8571f75ea2958b44d1c",
+      "group": "461768ce46daf83b499f12527100ba841260dff0fe21af6f024d0ef9606ad6ac",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.06255,
+      "contrast_percent": 0.0,
+      "uniform_percent": 6.709821428571429,
+      "delta_pp": -6.709821428571429
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "123a0f08f12b8ee4e391bd6fba28b3f6c29b34797f84a3355c3568ff68ffa7bf",
+      "group": "fb9544bb79752eccb2b245a0e0224de1f9595490302165bc8b4dfd622e1a9ed7",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.53585,
+      "contrast_percent": 28.57142857142857,
+      "uniform_percent": 53.657844387755105,
+      "delta_pp": -25.086415816326536
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5906aa8951ab21123457eaba29bd9f44b38089f1090a323089b334165f5171ea",
+      "group": "45f27628ecb6c213497b994554716106333e2e9a309eeee8142204c9d19d99ca",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.350675,
+      "contrast_percent": 12.5,
+      "uniform_percent": 35.95503826530612,
+      "delta_pp": -23.455038265306122
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "72e70d483b4f3652cac50e654c2dab071a43dc32618d1c923a88d1c4831c6dff",
+      "group": "1e5d7aea200036847511fb23e513402097ea3638235f427839235d2af57fbb8b",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.507725,
+      "contrast_percent": 47.32142857142857,
+      "uniform_percent": 52.031568877551024,
+      "delta_pp": -4.7101403061224545
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "4db41def08f32096552c15c3b02f06c185bae2636e7f096caad42e0cabc6e444",
+      "group": "7c10e02b6d827c7251a85721cf4bffd5ebceb9ef24865d0aefab967947a16fb8",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.250725,
+      "contrast_percent": 0.0,
+      "uniform_percent": 23.685586734693878,
+      "delta_pp": -23.685586734693878
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "d7fdd1b08c732e10e0837e3079c76094ccbf7c4621f722c495feef5e1558e04a",
+      "group": "62eb1c8adc9955f589aa35539e91738638f93c67eaafbc61adc5f9c56641f808",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.1336,
+      "contrast_percent": 0.0,
+      "uniform_percent": 12.715242346938776,
+      "delta_pp": -12.715242346938776
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "48d4ffde158248829b607aafac53a49852f8712006450a856539952e156ebe0b",
+      "group": "d3ef7fa7bcbaa529d08826af16a5beba16d87f46f01ab34ab8dff159e2e61043",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.374825,
+      "contrast_percent": 37.5,
+      "uniform_percent": 37.88647959183673,
+      "delta_pp": -0.3864795918367321
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "d0b4d3c5da8d66fb710cfc69defb7308e0b5e2f19b91fd8396817002fc1a1c1c",
+      "group": "44230ee37b456e580378c8fde9495acd28c2141ccb969c20095f6444685348f1",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.205225,
+      "contrast_percent": 0.0,
+      "uniform_percent": 19.56313775510204,
+      "delta_pp": -19.56313775510204
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "ad9f6582f6dbfeb08934946acea045e3980be22ced3ac884e88af8818a9c1791",
+      "group": "3384a05ddb4b8eb97bc42b9c4736771120cf53970511572442ada68239051d96",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.43415,
+      "contrast_percent": 37.5,
+      "uniform_percent": 46.13297193877551,
+      "delta_pp": -8.632971938775512
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "8812298ee4e1c3e2a8ca7586db694379381bbee914e80b1f3658ea21e182e48a",
+      "group": "862312caaa29ae09a51f8d11760e2f4705a8e4a2e3f2e1689d98913b785e926e",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.3243,
+      "contrast_percent": 14.285714285714285,
+      "uniform_percent": 32.73724489795918,
+      "delta_pp": -18.451530612244895
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "7e51b34731492b81be96410345fb641db281aff1fe19fcdc6b1921e5a46389d9",
+      "group": "c1e67ab2efa04b4a846ed54b7aa87b3fc8d7b00ecd0aff412f8f6e0a0dc09c9e",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.193075,
+      "contrast_percent": 12.5,
+      "uniform_percent": 18.856823979591837,
+      "delta_pp": -6.356823979591837
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "fa3bfb3e9f68e98da3411800b4ec9aa3539503f13c97d26332643f60cbfafe93",
+      "group": "2003eba110923e36f77fcc987f5a7ffadd2d042fe69dedc41da81cc99f14214b",
+      "classes": [
+        "crazing",
+        "patches"
+      ],
+      "bbox_area_fraction": 0.4738,
+      "contrast_percent": 25.0,
+      "uniform_percent": 45.89030612244898,
+      "delta_pp": -20.890306122448983
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "1828aaa3d5562808e789ee9eae5112fd20d7c03ecde01b77313a9816f629d249",
+      "group": "2c395d3cf0906075440e50fdbc0ceb07d0ab427b81eb0bf9b3cca66a80f498b6",
+      "classes": [
+        "inclusion"
+      ],
+      "bbox_area_fraction": 0.36,
+      "contrast_percent": 0.0,
+      "uniform_percent": 37.174107142857146,
+      "delta_pp": -37.174107142857146
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "ce8b66251e41fc72e29579eff35fdcca6f660e52e7d59e426fc41ec021d5e9e0",
+      "group": "7b1810cc2ffe276a6c967e1f398f6718ed345db5a17fbfcf48aca7d16abb8d83",
+      "classes": [
+        "patches",
+        "pitted_surface"
+      ],
+      "bbox_area_fraction": 0.816125,
+      "contrast_percent": 87.5,
+      "uniform_percent": 84.31313775510205,
+      "delta_pp": 3.1868622448979522
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "46a2ff3e655a1ea5cca25a2d89e4898b44a9dcadbff15ce2a30a6452f43b4898",
+      "group": "d92ae3e15532be036c57676993bc60437c2f042f5c87c1668157dd1658f6cf94",
+      "classes": [
+        "crazing"
+      ],
+      "bbox_area_fraction": 0.40015,
+      "contrast_percent": 23.214285714285715,
+      "uniform_percent": 39.49362244897959,
+      "delta_pp": -16.279336734693878
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "02bfde3978c8ee3844ab749496d5c2ba73d91b6e8c014591988e928f6a1c70a2",
+      "group": "71b117f6dd282a4b062611b6d1eb61fa43f4e4c67e3cdac37010a9b9c754a9b7",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.136125,
+      "contrast_percent": 0.0,
+      "uniform_percent": 13.541454081632654,
+      "delta_pp": -13.541454081632654
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5a8d67f045ffbc3764e6bd08608b18ff73725103e2be0a9911c7ee1a8e5f23d7",
+      "group": "e7d7c3769bba9bc4d154a2548655e133e7806b01efff43bb1f42560e102510e6",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.528175,
+      "contrast_percent": 50.0,
+      "uniform_percent": 54.952487244897966,
+      "delta_pp": -4.952487244897966
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "ca0a0b45ab890f0fdcb2c9aff83b59da096efea146f7938b3dc1c8ed8b1e81de",
+      "group": "144931dba30fcafad79201e77f84638cb03ecd07322d374b2f7f1010c8552102",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.104025,
+      "contrast_percent": 0.0,
+      "uniform_percent": 10.869260204081634,
+      "delta_pp": -10.869260204081634
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "c86bdaf1aabaee7a7806e5e8ff79a8dd8cdd966883e1b2bcd86b72f1a0b41a34",
+      "group": "36aa710d1253796fe279b20e4bf49fb00fc95c9577378a49d9b62e5f89cab01f",
+      "classes": [
+        "patches"
+      ],
+      "bbox_area_fraction": 0.089125,
+      "contrast_percent": 0.0,
+      "uniform_percent": 7.823022959183673,
+      "delta_pp": -7.823022959183673
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "f81d4bb9480441f5a66b19419ed9e106a5390e4acb75a099073f4cddea469926",
+      "group": "7e2007718bbc4a8e9bc989cba398d15944cbe7623ddedb61e5f50c3af2236f66",
+      "classes": [
+        "rolled-in_scale"
+      ],
+      "bbox_area_fraction": 0.141225,
+      "contrast_percent": 12.5,
+      "uniform_percent": 14.052614795918366,
+      "delta_pp": -1.552614795918366
+    }
+  ]
+}

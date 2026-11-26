@@ -1,0 +1,2151 @@
+{
+  "inputs_sha256": {
+    "frozen_sample": "1a1c51151fac1ba37b617a718f56a2ecaa05a03e768a45c79f474cbb9d99f0ec",
+    "recorded_results": "eddcdc08fbe2d790854fef577311891af75b8bb3298c838a2dddb922da42af5d",
+    "original_render_code": "88162c4750ad8798ac372ce37545e3222bdfab35097b4f4e06e9709e92e07eb2",
+    "original_inference_code": "2e8d84691fa1786ef52242a6d771c0752972823b7ecf116f225aaeb4e2cfc32f",
+    "weights": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+    "feature_spec": "3273536b22335cc8445f05e4b40701e21e0e7f8fb222141bda16d8b986cc25ac",
+    "GC10-DET/ids.json": "f70ae37c472b83e9dc566a89c3d1c299fce9d93d3419bed09e3ffeffc836b06b",
+    "GC10-DET/geometry.json": "f986cc748e7a03d16cb08df4acee2a11d5db35245b65883832d36eb01eb826c4",
+    "GC10-DET/features.npy": "45a16bc4bc1cefc660e0422ef7730b87b7ae926d21bebd9309a1d1069bdde114",
+    "NEU-DET/ids.json": "132afc5c9ceef5566ac24a87e411f8cb6c237a061958840c0176985cabb1384d",
+    "NEU-DET/geometry.json": "e96995b94702ae04f02a75c4847a775d9c94366c2442ce049b3014b29d46b0df",
+    "NEU-DET/features.npy": "93a248708ec8ccbe0d698d606fe46b0100b01a30029b93d654cc600ac6a7c8a8"
+  },
+  "cpu_only": true,
+  "cpu_torch": "2.8.0+cpu",
+  "elapsed_s": 63.72297321900001,
+  "summary": {
+    "GC10-DET": {
+      "n": 30,
+      "replayed_original_ids": 30,
+      "replayed_masked_ids": 30,
+      "neighbor_changed": 26,
+      "neighbor_with_target_original": 22,
+      "neighbor_with_target_masked": 14,
+      "mask_distance_median": 0.41534085121274866,
+      "mask_distance_max_abs_error": 2.2098468761555523e-06,
+      "max_original_cache_cosine_distance": 1.2873235810673123e-10,
+      "replaced_area_vs_mask_distance_rho": 0.8042269187986651,
+      "region_disagreement": {
+        "0.10": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.717897124663052,
+            "within_target_class_spearman": 0.6271339381523755,
+            "top5_mean_jaccard": 0.5072751322751322
+          },
+          "cls_defect": {
+            "spearman": 0.7237441630936952,
+            "within_target_class_spearman": 0.7749243976197444,
+            "top5_mean_jaccard": 0.5175925925925926
+          },
+          "background_defect": {
+            "spearman": 0.48121270612315703,
+            "within_target_class_spearman": 0.385206321334504,
+            "top5_mean_jaccard": 0.3580687830687831
+          }
+        },
+        "0.25": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.717897124663052,
+            "within_target_class_spearman": 0.6271339381523755,
+            "top5_mean_jaccard": 0.5072751322751322
+          },
+          "cls_defect": {
+            "spearman": 0.6901760657319841,
+            "within_target_class_spearman": 0.7402789971710078,
+            "top5_mean_jaccard": 0.4846560846560847
+          },
+          "background_defect": {
+            "spearman": 0.4313708110220035,
+            "within_target_class_spearman": 0.36108184567359286,
+            "top5_mean_jaccard": 0.3567460317460317
+          }
+        },
+        "0.50": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.717897124663052,
+            "within_target_class_spearman": 0.6271339381523755,
+            "top5_mean_jaccard": 0.5072751322751322
+          },
+          "cls_defect": {
+            "spearman": 0.63351663490962,
+            "within_target_class_spearman": 0.7242122719734662,
+            "top5_mean_jaccard": 0.4411375661375661
+          },
+          "background_defect": {
+            "spearman": 0.38873307606966817,
+            "within_target_class_spearman": 0.3456735928202127,
+            "top5_mean_jaccard": 0.34246031746031746
+          }
+        }
+      }
+    },
+    "NEU-DET": {
+      "n": 30,
+      "replayed_original_ids": 30,
+      "replayed_masked_ids": 30,
+      "neighbor_changed": 30,
+      "neighbor_with_target_original": 30,
+      "neighbor_with_target_masked": 30,
+      "mask_distance_median": 0.3523446752563368,
+      "mask_distance_max_abs_error": 1.6751594784647494e-06,
+      "max_original_cache_cosine_distance": 1.6544099423754233e-11,
+      "replaced_area_vs_mask_distance_rho": 0.857174638487208,
+      "region_disagreement": {
+        "0.10": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.9444551030196651,
+            "within_target_class_spearman": 0.8894937079309337,
+            "top5_mean_jaccard": 0.7317460317460319
+          },
+          "cls_defect": {
+            "spearman": 0.9664947363970743,
+            "within_target_class_spearman": 0.94195200468247,
+            "top5_mean_jaccard": 0.7682539682539683
+          },
+          "background_defect": {
+            "spearman": 0.9414475381849936,
+            "within_target_class_spearman": 0.8545458979611746,
+            "top5_mean_jaccard": 0.6956349206349207
+          }
+        },
+        "0.25": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.9444551030196651,
+            "within_target_class_spearman": 0.8894937079309337,
+            "top5_mean_jaccard": 0.7317460317460319
+          },
+          "cls_defect": {
+            "spearman": 0.9653064348475151,
+            "within_target_class_spearman": 0.940961857379768,
+            "top5_mean_jaccard": 0.7682539682539683
+          },
+          "background_defect": {
+            "spearman": 0.9391517005206018,
+            "within_target_class_spearman": 0.8521022339283972,
+            "top5_mean_jaccard": 0.6956349206349207
+          }
+        },
+        "0.50": {
+          "images": 30,
+          "pairs": 435,
+          "same_target_class_pairs": 135,
+          "cls_background": {
+            "spearman": 0.9444551030196651,
+            "within_target_class_spearman": 0.8894937079309337,
+            "top5_mean_jaccard": 0.7317460317460319
+          },
+          "cls_defect": {
+            "spearman": 0.9621933209609629,
+            "within_target_class_spearman": 0.9412545117549509,
+            "top5_mean_jaccard": 0.7793650793650795
+          },
+          "background_defect": {
+            "spearman": 0.9308618721544398,
+            "within_target_class_spearman": 0.8521900302409522,
+            "top5_mean_jaccard": 0.6956349206349207
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "01a830f434cb571155b4fbe368c5102ce2e0a52a20105028d427e1bc9d61430a",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.11061767578125,
+      "original_tensor_sha": "dd7d930512537c3defebbf4392ca8b4d1f7069f776a1a32ef0292338a4f28511",
+      "masked_tensor_sha": "29d6ba5ce546875905c264b7deff4f9f0191619553f9305717bd26eaba76af6a",
+      "cache_distance": 1.1392553567191044e-11,
+      "mask_distance": 0.4601543582632295,
+      "mask_distance_error": 1.0382402138020552e-07,
+      "original_neighbor": "2732c2ad61d80ae434dcb9dfa8aef9119754344a4750de17cbcd9386c38830db",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 429,
+          "defect": 116
+        },
+        "0.25": {
+          "background": 429,
+          "defect": 77
+        },
+        "0.50": {
+          "background": 429,
+          "defect": 75
+        }
+      }
+    },
+    {
+      "id": "09b1d1678c2262eb3a980d36005928d6c0661f91e7924609ce2ce40ca73c0f70",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.09445703125,
+      "original_tensor_sha": "ae11ec1dc0500fc22944f22ea16db50e99979e6636375d5d41ba5b9434916705",
+      "masked_tensor_sha": "c37d245e7626cbb61dfe507d336eee82156fe9d22a2bd6e39d90b31f68b494b8",
+      "cache_distance": 5.418554493985539e-12,
+      "mask_distance": 0.48920828784281,
+      "mask_distance_error": 2.8346152447511486e-07,
+      "original_neighbor": "20c55f51f73c5b34b4f4d7faa69e1280241ad41a163b00523979f5e3b5a42d02",
+      "masked_neighbor": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 429,
+          "defect": 77
+        },
+        "0.25": {
+          "background": 429,
+          "defect": 77
+        },
+        "0.50": {
+          "background": 429,
+          "defect": 74
+        }
+      }
+    },
+    {
+      "id": "09afc5960bd689dde78fc8df681ede58ecbefbfffc7d2bda5a9089d1b1f3225c",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.2409814453125,
+      "original_tensor_sha": "fdc5ad512da179911eb4bae7712de98e1372e0524c00f1eebf913ee5443f4b07",
+      "masked_tensor_sha": "368a98326e14fc73817c30e2ee1c3f5e73bd34ece87c5d6260a7018792b16ae0",
+      "cache_distance": 7.514211475267984e-12,
+      "mask_distance": 0.4558557294845621,
+      "mask_distance_error": 2.2098468761555523e-06,
+      "original_neighbor": "3b20dfda3d786f0550747dc3bdb3a27aaa88829197d2b757923f9bc420d6fd2c",
+      "masked_neighbor": "1b22b94cd86a4519806f47f6398b2e0413eb35e8b1172a4ca4f250d86fd8db99",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 354,
+          "defect": 191
+        },
+        "0.25": {
+          "background": 354,
+          "defect": 182
+        },
+        "0.50": {
+          "background": 354,
+          "defect": 177
+        }
+      }
+    },
+    {
+      "id": "17955c690d267aa8369026083fd5e1d35b7dce550655d2a06415e01573b1482a",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.09972998046875,
+      "original_tensor_sha": "3d6495141e59f34b79c93cc6d2c9ac9c9c61284644afd0d0abc46d37cac2726f",
+      "masked_tensor_sha": "2113f094a0ba442fa18df301fe1efbb9df5068ee3736d04b86edb5d74abe40f5",
+      "cache_distance": 9.308998016877013e-12,
+      "mask_distance": 0.5970127844937672,
+      "mask_distance_error": 3.080203515581914e-07,
+      "original_neighbor": "fc2c1651edae0c3df6a83cee72070bd79220625108bb5adc5959172e33e46efc",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 438,
+          "defect": 113
+        },
+        "0.25": {
+          "background": 438,
+          "defect": 112
+        },
+        "0.50": {
+          "background": 438,
+          "defect": 75
+        }
+      }
+    },
+    {
+      "id": "04909c24f1255305afc44c4969b6a93bc766eff2b67e2ca2475e942eed9a069c",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.094390625,
+      "original_tensor_sha": "9d1f86f248db45ad7cf5a3ec84e77063733de3ba6b01b252187fbc74e38d181d",
+      "masked_tensor_sha": "4a5639243ff537e48428e945031dc1963aef264ad1ee19b0aafaff358f1e24f3",
+      "cache_distance": 6.772360450213455e-12,
+      "mask_distance": 0.6907140042073683,
+      "mask_distance_error": 5.227086068426701e-07,
+      "original_neighbor": "9f8b9a8185a93d36ec56ce32220d10b157940950724abbf34678ae8254610476",
+      "masked_neighbor": "47e81ccdb8764a49e028747a356408e1426ab09e53bce131f4e4cd15c1e52969",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 440,
+          "defect": 109
+        },
+        "0.25": {
+          "background": 440,
+          "defect": 107
+        },
+        "0.50": {
+          "background": 440,
+          "defect": 36
+        }
+      }
+    },
+    {
+      "id": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.06492724609375,
+      "original_tensor_sha": "ff3dbf8fa0db471ff0840ab2a925ffe3526fd88a6d1091a986778b25bba2824e",
+      "masked_tensor_sha": "aaefcc94d538ef20d8666de7d3521e28f11c37d9f337c5a3293fc4f4d68f2a4a",
+      "cache_distance": 1.3154921596481017e-11,
+      "mask_distance": 0.4425239433177275,
+      "mask_distance_error": 5.089169028416052e-07,
+      "original_neighbor": "0c24aeef034729907858d589d109ccc825fee931456a87f6463cf5824982d327",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 473,
+          "defect": 76
+        },
+        "0.25": {
+          "background": 473,
+          "defect": 38
+        },
+        "0.50": {
+          "background": 473,
+          "defect": 38
+        }
+      }
+    },
+    {
+      "id": "0db3ded7e02bb6125f9ba232567f80f5c191b30a26d95fccaeeed337c3893c84",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.08677783203125,
+      "original_tensor_sha": "02635f930ee96dbfd1d45608fd84a5f962687b7e0eb20b0285d991bdb0419fcf",
+      "masked_tensor_sha": "17bda6ce47178ab13e495ee9685af0909dcd5e29b979dc3d225a7d0b15deefc7",
+      "cache_distance": 1.2554179917856345e-11,
+      "mask_distance": 0.3688370506465237,
+      "mask_distance_error": 2.717124525375425e-07,
+      "original_neighbor": "8dd15bb7c99ceede5f482c3d7f75fb136e1fed04265eefeb3b46e0dc5210ff22",
+      "masked_neighbor": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 438,
+          "defect": 114
+        },
+        "0.25": {
+          "background": 438,
+          "defect": 75
+        },
+        "0.50": {
+          "background": 438,
+          "defect": 38
+        }
+      }
+    },
+    {
+      "id": "0db46bba993e13221049e22d8a91ba5120b184be4c4d127dbc3f5161c09a938e",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.05526171875,
+      "original_tensor_sha": "d2f67043b800fc356936b9a19987cab85295718771cae793caaefb916f9ca029",
+      "masked_tensor_sha": "4db68c630f634085ad8d031387547bea4b4a11dcb760fe8956ee8c7e8f9dee7c",
+      "cache_distance": 1.6071477482171304e-11,
+      "mask_distance": 0.590820740156174,
+      "mask_distance_error": 1.1379725390892048e-06,
+      "original_neighbor": "0c24aeef034729907858d589d109ccc825fee931456a87f6463cf5824982d327",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 512,
+          "defect": 38
+        },
+        "0.25": {
+          "background": 512,
+          "defect": 37
+        },
+        "0.50": {
+          "background": 512,
+          "defect": 37
+        }
+      }
+    },
+    {
+      "id": "0aaee9007da3c2c5fd23a2c2038d4b97cccafcb64289315ff9ddaf3871016314",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.6414365234375,
+      "original_tensor_sha": "1f79002c8dd6ffc4c0c70eea335f132c2030e4092136fc87c2a0a4d3c5959e11",
+      "masked_tensor_sha": "0a11c0a65f700f87e86c71072f70158968e63ea55b60b6da2e695c30d7b9074c",
+      "cache_distance": 1.521116566038927e-11,
+      "mask_distance": 0.2755053595229049,
+      "mask_distance_error": 6.041023354885766e-07,
+      "original_neighbor": "8fcd6f85ab664c46500354d7bebec6a4a15ebe701af4bffdd750ed8b884a563a",
+      "masked_neighbor": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 44,
+          "defect": 516
+        },
+        "0.25": {
+          "background": 44,
+          "defect": 475
+        },
+        "0.50": {
+          "background": 44,
+          "defect": 409
+        }
+      }
+    },
+    {
+      "id": "16f93bd3ccf8f0f210c93c2bb90f361a0fa2a33d0dd2cab1539d2c58c56d69d6",
+      "dataset": "GC10-DET",
+      "category": "punching_hole",
+      "original_keep": 0.1005400390625,
+      "original_tensor_sha": "a97b588ae8dd331dac2d99b5b8804e7d1b57718b708b8b85e7aebabe25fbdb5f",
+      "masked_tensor_sha": "f7a2f62d0dc324c5e7a41d17c24879fad76b8b559281e0e486cd3c798020da78",
+      "cache_distance": 1.5754286764035896e-11,
+      "mask_distance": 0.6189294684861176,
+      "mask_distance_error": 3.1430233649043515e-07,
+      "original_neighbor": "4afb403fd0d167153047a5f240a36de1ce26c8a9132b4aeefe6f0f89c62d37a8",
+      "masked_neighbor": "f9cbe46e564b55c5fff0749f37d45de70a9d3ecfe427e5f2c940b1ec4054a996",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 454,
+          "defect": 90
+        },
+        "0.25": {
+          "background": 454,
+          "defect": 87
+        },
+        "0.50": {
+          "background": 454,
+          "defect": 85
+        }
+      }
+    },
+    {
+      "id": "3163c2e079163471b1f14660dc2dc28a7283565b8078f3c96238743a64cc7578",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.05089013671875,
+      "original_tensor_sha": "23a23b2c76cbe1e85f440b012d08aad5ebd9d5643c49a794af6a1585c4b3e957",
+      "masked_tensor_sha": "030ba90a78280c7b1d55dc356cd6c05b0963e787cc90da6efa5e84568f9b6caa",
+      "cache_distance": 6.711187161556609e-12,
+      "mask_distance": 0.5037921406547736,
+      "mask_distance_error": 5.183663426278073e-07,
+      "original_neighbor": "773be9590ebf6f0118279f2956d6f1b1610197de85b168f50eca0b9dcd55f586",
+      "masked_neighbor": "10e6b6f84c6860df5a490733b6d07416efa1d55cd9a7a16e8e2a07fb54d1457a",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 533,
+          "defect": 54
+        },
+        "0.25": {
+          "background": 533,
+          "defect": 50
+        },
+        "0.50": {
+          "background": 533,
+          "defect": 26
+        }
+      }
+    },
+    {
+      "id": "6c42e6b67b3e9b7c7c98c9167ccbf8fe7943e7aca41c44ba8bbc77b84c6a240f",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.05319140625,
+      "original_tensor_sha": "edbd14118459e9e3641e1e555dba5f858ae52715b5b21487fe355157f9332b57",
+      "masked_tensor_sha": "31799f29295306328f5c3edc5f3b3a5344ffa12ad0017c40eb6371d6067b1f84",
+      "cache_distance": 4.3087755585702325e-12,
+      "mask_distance": 0.5389098766898354,
+      "mask_distance_error": 5.781069233323777e-07,
+      "original_neighbor": "1bde8b3783efbf729df5db82f9128a16fb3d1c3accbb3e2685d0c2c9e0c094e3",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 501,
+          "defect": 58
+        },
+        "0.25": {
+          "background": 501,
+          "defect": 45
+        },
+        "0.50": {
+          "background": 501,
+          "defect": 32
+        }
+      }
+    },
+    {
+      "id": "0d221e9533991c388b2c9ca9552022536e0e4e369bd2357abace4437b98d3156",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.0374677734375,
+      "original_tensor_sha": "076e593eb185424a6ec289fe07fd100f5fa96bf909b194f3e934d3ea54c3b30e",
+      "masked_tensor_sha": "65c6171c6353400e306aca3eda766355cc7930e0480faf1442bea34cbaa6cc9e",
+      "cache_distance": 1.2873235810673123e-10,
+      "mask_distance": 0.6431507903030698,
+      "mask_distance_error": 7.046646782749022e-07,
+      "original_neighbor": "a5cd1f7072b43eb47fb38f4e9236710180a4390392decb1770a13d67fef567b6",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 549,
+          "defect": 44
+        },
+        "0.25": {
+          "background": 549,
+          "defect": 29
+        },
+        "0.50": {
+          "background": 549,
+          "defect": 27
+        }
+      }
+    },
+    {
+      "id": "1d517a0d029dc971e3a4053e9f841616966f8d3af0b569b4ec8a622e0d6f8ab6",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.0878671875,
+      "original_tensor_sha": "db3d710ce9968b271a3a3919acdf50333f3622aaf9d4aff354205977e93debce",
+      "masked_tensor_sha": "3a535c66be688ec5dece408e0986ef7956a498be2a20fe5ff7e26f9ca19dada9",
+      "cache_distance": 7.100542376292651e-12,
+      "mask_distance": 0.4859250914507338,
+      "mask_distance_error": 8.360431280607372e-08,
+      "original_neighbor": "3955914d2291c8646123c242dd67e068cd1259eb7ef1391cf51461e983636b20",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 426,
+          "defect": 88
+        },
+        "0.25": {
+          "background": 426,
+          "defect": 82
+        },
+        "0.50": {
+          "background": 426,
+          "defect": 72
+        }
+      }
+    },
+    {
+      "id": "8ea14f94ad8677ff933b3640826189ff8f29b30d58840e80b467375cd2aed314",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.0837314453125,
+      "original_tensor_sha": "7dea08c8b0e6a1b3e328e3cfd4dc5b140a4c67bc543e4208ce6448d352623041",
+      "masked_tensor_sha": "a2606663c40683127b5e8d60dbf0949bef8b82e88a655db4bec9382022540662",
+      "cache_distance": 2.7027824422987123e-11,
+      "mask_distance": 0.42430243594683525,
+      "mask_distance_error": 8.760926276663028e-07,
+      "original_neighbor": "0df99ad807f16531da25d3bba9e896e409ebe18dd0423f495476dfcad232650b",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 493,
+          "defect": 77
+        },
+        "0.25": {
+          "background": 493,
+          "defect": 75
+        },
+        "0.50": {
+          "background": 493,
+          "defect": 59
+        }
+      }
+    },
+    {
+      "id": "b10681dde00e8388e0e6d238a0626b32d9909ce285c033c26f89973f42bd6894",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.11404931640625,
+      "original_tensor_sha": "92622427398d2cf7aa7741674f69d3a78557abb17cfd87b682e2175941cfcc39",
+      "masked_tensor_sha": "c82dc1ff059255dd6eb1a466229552a0dc30c6d9662e113228d5cf3ef99466d5",
+      "cache_distance": 1.1387002452067918e-11,
+      "mask_distance": 0.4613637320399666,
+      "mask_distance_error": 4.1402693895520315e-07,
+      "original_neighbor": "5ec2d80da4817634b998f574674c81c1a9740013d3ee3708c62b13f1fe1009a6",
+      "masked_neighbor": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 394,
+          "defect": 130
+        },
+        "0.25": {
+          "background": 394,
+          "defect": 73
+        },
+        "0.50": {
+          "background": 394,
+          "defect": 73
+        }
+      }
+    },
+    {
+      "id": "207e3808f4b7d3ab3c0186ae1236a356374d93c4d7bafb9d984334013d6b4218",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.0854443359375,
+      "original_tensor_sha": "3900390f892beabeda5a4e59744a242ff8ac897429515a05612490beae49de1d",
+      "masked_tensor_sha": "e3a1339f9c6de75fa4690ed2f8eb4091e9022b624679d53ae8f1e5a985da2f71",
+      "cache_distance": 9.462319816577747e-12,
+      "mask_distance": 0.40637926647866207,
+      "mask_distance_error": 2.7518736012144274e-07,
+      "original_neighbor": "c4caed37cf419c1a007abff3d526ad53d515249669f9afd3bcafa9dbded35c96",
+      "masked_neighbor": "7f3741f2723b8246c4d67449d2d37849396883e0094a7b02e352d7b00ed2981e",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 479,
+          "defect": 84
+        },
+        "0.25": {
+          "background": 479,
+          "defect": 56
+        },
+        "0.50": {
+          "background": 479,
+          "defect": 56
+        }
+      }
+    },
+    {
+      "id": "358401ec7892962011de6ba5b6b705a2129ff1748cfa26a28a976fa449ab18e9",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.0824814453125,
+      "original_tensor_sha": "1d7d43acd64e62179d612f2b09c6cc8f71ff9d5d1a401fa0cf0d6106c5ca0e54",
+      "masked_tensor_sha": "2140abe7c06c96f650cec9a8a37c8cba595a5e0e170ece55408541fa2e0c937a",
+      "cache_distance": 5.910050226987096e-12,
+      "mask_distance": 0.5436599652972571,
+      "mask_distance_error": 2.294661223256611e-07,
+      "original_neighbor": "de9032a030bb01ca344187010bc91647596494ba0d70e9f93804a978f58a4b0d",
+      "masked_neighbor": "a800dd355d8b1f7215e6feb06ac03643f2f1ce0f3e11ca9cd7c9875d59b39579",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 444,
+          "defect": 104
+        },
+        "0.25": {
+          "background": 444,
+          "defect": 69
+        },
+        "0.50": {
+          "background": 444,
+          "defect": 34
+        }
+      }
+    },
+    {
+      "id": "71a69b5b631e82dc3d915c6c82911f216202a978b92624636b664c6cd249450b",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.1092431640625,
+      "original_tensor_sha": "7a4959f41ac40f61fb4bbf69e22f8b26660fd2c937d9e8fa94d81fc94855f33c",
+      "masked_tensor_sha": "346a9c40015e07fdca6f3450f0b0bcc9defe8d51f52567f32b28ea751d5930db",
+      "cache_distance": 6.793454687681333e-12,
+      "mask_distance": 0.40329839773864284,
+      "mask_distance_error": 6.546494124570756e-08,
+      "original_neighbor": "e6e55128ce2f9e58204529cce0e67766c98d066d6d8c0ae2dc736d14642c7a04",
+      "masked_neighbor": "d3b4aabb4a4efb8807ae001523eb5c054971ff0c17f59f4c318dbf4297e1cc0c",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 473,
+          "defect": 97
+        },
+        "0.25": {
+          "background": 473,
+          "defect": 89
+        },
+        "0.50": {
+          "background": 473,
+          "defect": 86
+        }
+      }
+    },
+    {
+      "id": "82cae64d431037c516fb7d8f80bafaf84b35936cdf07ba3ca26c7229d94d4948",
+      "dataset": "GC10-DET",
+      "category": "crease",
+      "original_keep": 0.194873046875,
+      "original_tensor_sha": "9ace90c63d634d4fdf0cd4800d15a6e10d8827054efef108fb22062d8418cd2c",
+      "masked_tensor_sha": "24f74829a21d80fd500ddc1b59563f0b756c982e4508161332d93efc93229ff9",
+      "cache_distance": 1.0469403122215226e-11,
+      "mask_distance": 0.2298616112630003,
+      "mask_distance_error": 1.3509732585959e-06,
+      "original_neighbor": "6f9f2f4028b81ac8a31a441566cfd0f20ff25877550be10e2276fc0a4b7fac16",
+      "masked_neighbor": "514b69590e073bf2252a412adeb29e9546b3d7425c9aa72524786a4f655b774f",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 460,
+          "defect": 144
+        },
+        "0.25": {
+          "background": 460,
+          "defect": 144
+        },
+        "0.50": {
+          "background": 460,
+          "defect": 132
+        }
+      }
+    },
+    {
+      "id": "14cbe73579adf83b8e51984f578b73497e438f168ad293b6eaafe5266390faa1",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.200416015625,
+      "original_tensor_sha": "3224c97113608c492cbb5c8aa1230de3dc72f3299371e1a2afc4db3cd6b072bd",
+      "masked_tensor_sha": "019bb27def9bfc4a41bef92886ad3fe57dc1809b1757565b85e9205a37d1c626",
+      "cache_distance": 9.269252032595432e-12,
+      "mask_distance": 0.14127878007950345,
+      "mask_distance_error": 1.3933651643593947e-07,
+      "original_neighbor": "a0cd9bf765dc542b7d1f6c501354424899bda70dbcd245ec8b95e91b7fe43d1c",
+      "masked_neighbor": "773e07017cc4376e189b20fed1e4cc4d802cb541c8bc7287cd4d63a06fc47223",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 408,
+          "defect": 163
+        },
+        "0.25": {
+          "background": 408,
+          "defect": 152
+        },
+        "0.50": {
+          "background": 408,
+          "defect": 130
+        }
+      }
+    },
+    {
+      "id": "66ef6b743b7cfe8eecea5eabb9889cb13b4b5dfe823b9a1429f026725fc17c62",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.2890771484375,
+      "original_tensor_sha": "d03bd2322dc7035722c1388fac3a4ac8a84354aae9c5cad49412cf9d0dc134bc",
+      "masked_tensor_sha": "0d056c338ccc0642615074c0e91c13684f7d5c1555f01f206e8acbb7b1c3c9b8",
+      "cache_distance": 6.5563110496213994e-12,
+      "mask_distance": 0.12734391837114512,
+      "mask_distance_error": 2.392457111310975e-07,
+      "original_neighbor": "2854b29eb5b3400c9d668eba81d32371e5ed68302d5633e28cc9fed341092383",
+      "masked_neighbor": "742edbe99b7614fe70053036148c9c82b2244df3f08d9f784d47df2503e7d8f0",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 357,
+          "defect": 210
+        },
+        "0.25": {
+          "background": 357,
+          "defect": 195
+        },
+        "0.50": {
+          "background": 357,
+          "defect": 195
+        }
+      }
+    },
+    {
+      "id": "607097e42377c5719405f351f4c9c175956f2eaf787fb70bedbad5b21e53a879",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.4355546875,
+      "original_tensor_sha": "97c16169c41e76f5279a3425069e639a4b18109bfff67268fffaa99045376b1f",
+      "masked_tensor_sha": "bc55c74797711b5e7cbf3a11084ac32171839b8a46e3719ea06debc90bea2de4",
+      "cache_distance": 3.2115421433331903e-12,
+      "mask_distance": 0.07269582047907386,
+      "mask_distance_error": 7.721468009425081e-08,
+      "original_neighbor": "853687d1002759e3cabc6fce46488e6ef289737218eceb6cf14f896337ba4a13",
+      "masked_neighbor": "853687d1002759e3cabc6fce46488e6ef289737218eceb6cf14f896337ba4a13",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": false,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 284,
+          "defect": 294
+        },
+        "0.25": {
+          "background": 284,
+          "defect": 294
+        },
+        "0.50": {
+          "background": 284,
+          "defect": 294
+        }
+      }
+    },
+    {
+      "id": "853687d1002759e3cabc6fce46488e6ef289737218eceb6cf14f896337ba4a13",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.5226943359375,
+      "original_tensor_sha": "2ec72f21d0f624255b6417d274df02067a017e432c09f1551db68c53a939f306",
+      "masked_tensor_sha": "0a3a7ce9995e26b4480f0cb3698d6f755e7c7d01cc952ca1ae39f6f3454349ae",
+      "cache_distance": 4.596101277343223e-12,
+      "mask_distance": 0.06564289930583311,
+      "mask_distance_error": 2.273397379237707e-07,
+      "original_neighbor": "607097e42377c5719405f351f4c9c175956f2eaf787fb70bedbad5b21e53a879",
+      "masked_neighbor": "07a64876cb294c5af3805001597f0e8b578c35f9ad1b9ee58e3b9e3579f00725",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 108,
+          "defect": 373
+        },
+        "0.25": {
+          "background": 108,
+          "defect": 372
+        },
+        "0.50": {
+          "background": 108,
+          "defect": 325
+        }
+      }
+    },
+    {
+      "id": "6598aed0ef10e0fb97d8987077cad0bcba57a458e7dbc0cdce1be9488c22f313",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.62578173828125,
+      "original_tensor_sha": "a470cc05e32d50c5b411d25ae677588129b1505ba717ec2dc83734109320a419",
+      "masked_tensor_sha": "0d59901ccd6aac82f065749347c7e94bb319bf9ef4ef0f77eb3dc77df92f35c2",
+      "cache_distance": 6.1031180109694105e-12,
+      "mask_distance": 0.03823246488107657,
+      "mask_distance_error": 2.312605917875743e-08,
+      "original_neighbor": "f871f5c73f6d9722d954d6c23f9665982f107043be2872a8198232f15d820bdf",
+      "masked_neighbor": "f871f5c73f6d9722d954d6c23f9665982f107043be2872a8198232f15d820bdf",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": false,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 85,
+          "defect": 448
+        },
+        "0.25": {
+          "background": 85,
+          "defect": 434
+        },
+        "0.50": {
+          "background": 85,
+          "defect": 420
+        }
+      }
+    },
+    {
+      "id": "6c1f824c12772ae010f9bbdb967e32e000c498eb73d2133e132f6eecfd00b7fb",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.4144130859375,
+      "original_tensor_sha": "08810b6614135ee47d889652556dbce22b12dd5f1bf8cbbe4dd95cc3888a4a3f",
+      "masked_tensor_sha": "7f5ffb1d6aaf84c84d86868838d96cb953cb48e88779e3c16d8227676cf4ca96",
+      "cache_distance": 3.8191672047105385e-12,
+      "mask_distance": 0.1014377129822378,
+      "mask_distance_error": 4.295754016947484e-07,
+      "original_neighbor": "773be9590ebf6f0118279f2956d6f1b1610197de85b168f50eca0b9dcd55f586",
+      "masked_neighbor": "35c0810c71674f74e9cc4df3897efccbc8530e41faeea5cbf0c02ede29421f5a",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 257,
+          "defect": 290
+        },
+        "0.25": {
+          "background": 257,
+          "defect": 280
+        },
+        "0.50": {
+          "background": 257,
+          "defect": 270
+        }
+      }
+    },
+    {
+      "id": "2bbbbacbcb28db201c9b4664df5c2f978549ecabc140f7c7e1df178f2e1d85fc",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.56271484375,
+      "original_tensor_sha": "005eece60c964352c2e423aa7f8fe8db68b26044dc32d17a5c73e46b5a22ba2a",
+      "masked_tensor_sha": "bace3f89d676285583d3880dca0dc890fbb5382435c64e4a12f1aff14abb3a7a",
+      "cache_distance": 9.617862062327731e-12,
+      "mask_distance": 0.06025171575177968,
+      "mask_distance_error": 6.086751325184991e-08,
+      "original_neighbor": "920f9da09380b83f69d00c7a8fc04469ee003a38566082b2dcfbe8e0f3899123",
+      "masked_neighbor": "920f9da09380b83f69d00c7a8fc04469ee003a38566082b2dcfbe8e0f3899123",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": false,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 187,
+          "defect": 374
+        },
+        "0.25": {
+          "background": 187,
+          "defect": 374
+        },
+        "0.50": {
+          "background": 187,
+          "defect": 374
+        }
+      }
+    },
+    {
+      "id": "58ae77f3a1565bef886d7324628fad8c17328c2f95d2262a305673589bf4a9a1",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.802419921875,
+      "original_tensor_sha": "cbb444aee5769f0a16f378c60a68e54ce0f5e1fa4fd11e470ab384103485f599",
+      "masked_tensor_sha": "39e6d5761b6c0a46a217f36be69a1c7333e03b269989b3101fbc9843b2d0374d",
+      "cache_distance": 3.683497951101344e-12,
+      "mask_distance": 0.01841817095949172,
+      "mask_distance_error": 4.579179835317859e-08,
+      "original_neighbor": "f808fe5ff2885a3eb8eaed99b103a79b306a442fd9f3bb4834f3171d1304fe0b",
+      "masked_neighbor": "f808fe5ff2885a3eb8eaed99b103a79b306a442fd9f3bb4834f3171d1304fe0b",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": false,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 34,
+          "defect": 578
+        },
+        "0.25": {
+          "background": 34,
+          "defect": 544
+        },
+        "0.50": {
+          "background": 34,
+          "defect": 543
+        }
+      }
+    },
+    {
+      "id": "2a23d14bdedd4f226ea4095243ec1fabbc563eb610919ed0b7e8ceb6af42da61",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.33057568359375,
+      "original_tensor_sha": "57bd17af94cb16f544a9a03a117c16d1b1d9a4377eb0caae18ee4b4ffcdf2843",
+      "masked_tensor_sha": "f611e5d4c8ac3d0d92b2e97f17bcb3e167ece44cde5fdcda292e6b80234cf41f",
+      "cache_distance": 4.957367849556249e-12,
+      "mask_distance": 0.12756534624461846,
+      "mask_distance_error": 1.4827685679286162e-07,
+      "original_neighbor": "b4da6a77c9f5d34b3b043d9f4920ecff02a5a2ebf3db066ba961cb582a4b4516",
+      "masked_neighbor": "6c42e6b67b3e9b7c7c98c9167ccbf8fe7943e7aca41c44ba8bbc77b84c6a240f",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": false,
+      "masked_target": false,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 344,
+          "defect": 250
+        },
+        "0.25": {
+          "background": 344,
+          "defect": 234
+        },
+        "0.50": {
+          "background": 344,
+          "defect": 221
+        }
+      }
+    },
+    {
+      "id": "58008b743fd5d802cad929c5135461501728200188d4373bb0da11409ff09c15",
+      "dataset": "GC10-DET",
+      "category": "waist_folding",
+      "original_keep": 0.46402734375,
+      "original_tensor_sha": "d47f84d116541fd8cce3dcb7d57c03ac09f80728c54d651d9056dd4e9ba6733a",
+      "masked_tensor_sha": "05aaab732eb0e5bcab8fbbfc08533b2e7e3ea352fcd5617195ac0bd8dfed5f44",
+      "cache_distance": 6.495248783267016e-12,
+      "mask_distance": 0.09519240081035962,
+      "mask_distance_error": 4.342287275305168e-07,
+      "original_neighbor": "2a184e805924bb145438c7662b05e9e515cc0f143402dd68a7c178fcf9c9c60e",
+      "masked_neighbor": "773be9590ebf6f0118279f2956d6f1b1610197de85b168f50eca0b9dcd55f586",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 221,
+          "defect": 363
+        },
+        "0.25": {
+          "background": 221,
+          "defect": 328
+        },
+        "0.50": {
+          "background": 221,
+          "defect": 297
+        }
+      }
+    },
+    {
+      "id": "031f6fb24f4c6ba96982a21119e154d31ee3e1af7445996ac8ae85edc27088e8",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.165,
+      "original_tensor_sha": "1d02c5edc8bff3d6249960a50f2c659b91db100f06aeac28aa95c2bdd97ee1a8",
+      "masked_tensor_sha": "c922630e80386c93c500b29141f0c9057624d1ec0494967e03e49c4469c9a5c3",
+      "cache_distance": 2.6451063561694355e-12,
+      "mask_distance": 0.6444106295797287,
+      "mask_distance_error": 1.8206342367044215e-07,
+      "original_neighbor": "7f75d01463a0ed6d023ebdd182ed9f042691466c36328a897cc5076192cdde40",
+      "masked_neighbor": "4472582fee9a7e74d132d4f81832cf4938a29e3929068907fc2f910f8e5e3255",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 925,
+          "defect": 296
+        },
+        "0.25": {
+          "background": 925,
+          "defect": 259
+        },
+        "0.50": {
+          "background": 925,
+          "defect": 222
+        }
+      }
+    },
+    {
+      "id": "155ca27dfd79c2fe28af8c111bc43bebb8af5996b1bd406d022248775167ac48",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.27905,
+      "original_tensor_sha": "04fa7087dd5593983edbfdf7153eec183c63dae972a9f5da3c5b2c357e44ece6",
+      "masked_tensor_sha": "472f22e51ff67b83ff2fb6c57043db7f9ceedf9671e31711c549127f481a8da2",
+      "cache_distance": 8.945510998614736e-12,
+      "mask_distance": 0.36712880069324416,
+      "mask_distance_error": 4.735730868565824e-07,
+      "original_neighbor": "e3bebc093a70d0ea29400314824fc4560face39707441aabf1c07e4d134718d6",
+      "masked_neighbor": "ad2f39750ea99d0427c10059ea16c837524f586f570a86c078b99001cf60a786",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 668,
+          "defect": 473
+        },
+        "0.25": {
+          "background": 668,
+          "defect": 442
+        },
+        "0.50": {
+          "background": 668,
+          "defect": 350
+        }
+      }
+    },
+    {
+      "id": "05a9e4338053719216a875709992d48c668e3a78ad4fb59980f5d3dd9012e016",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.43715,
+      "original_tensor_sha": "5f3c6a8e64819e22b098dfd83a2cc88f2af3410fcf94ebafef2b20c45a34d466",
+      "masked_tensor_sha": "0582172ec6b0e029ca8044cf9569845d1ae65cf15e784ff602461c69257b2cb5",
+      "cache_distance": 6.411537967210279e-12,
+      "mask_distance": 0.29426078294228486,
+      "mask_distance_error": 9.682486179496408e-08,
+      "original_neighbor": "ec2eec52d6a48bdac5c7d47d8891a3fd037c8f05023bcfe631d9ecde6ecc8807",
+      "masked_neighbor": "426305f656a65e6c5b4732534062577433d351ec1541a5a4f1ea6c7f32153a2c",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 498,
+          "defect": 684
+        },
+        "0.25": {
+          "background": 498,
+          "defect": 684
+        },
+        "0.50": {
+          "background": 498,
+          "defect": 653
+        }
+      }
+    },
+    {
+      "id": "0ba3f002d6bf121acc61329fb4030b6bc2d31fd4d725c8f11aab2103adb741a1",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.26735,
+      "original_tensor_sha": "c96476f17d0255b896f8c7767a8295aa0b7b2e1a0b3dfbab99fe3ae9a67570a4",
+      "masked_tensor_sha": "c4074940dde4f54be737745aef53a26ad68f3c7b62eb153046610f08fcb391fd",
+      "cache_distance": 5.17896836527143e-12,
+      "mask_distance": 0.46566137196001245,
+      "mask_distance_error": 5.395516483597262e-07,
+      "original_neighbor": "b28ad3ad672bdb1b181b336ffcfaab4ad7c37641e5666aed30fe2dec9e43689d",
+      "masked_neighbor": "2e848e39c99161cb5569bb3b73e6ee73f90182d9b911dda7075dbf648647cf44",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 852,
+          "defect": 396
+        },
+        "0.25": {
+          "background": 852,
+          "defect": 395
+        },
+        "0.50": {
+          "background": 852,
+          "defect": 392
+        }
+      }
+    },
+    {
+      "id": "004e9b16ad06cfdcde05e03cf960b0d1cf8273b9742a45400a841bc45961ae52",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.218925,
+      "original_tensor_sha": "12343dbee1b3d6ee7ae1424e6d004b25eb3c83e0ca188eb0dc04fde62e4b9c41",
+      "masked_tensor_sha": "caf042670dbdf1ae24ff9fcbb0fbab3d76c8e701bf29a852599c5ce3718f2c78",
+      "cache_distance": 3.97015753605956e-12,
+      "mask_distance": 0.4346327643463833,
+      "mask_distance_error": 1.471165465005697e-07,
+      "original_neighbor": "f7b7e8f1bc899c7a439e8d5d2a8957629306c4fd9bdfa4fa1340d27d095d27a5",
+      "masked_neighbor": "b38b0173035f5dc6108f1de3636cd28058216a67cac5bb67bf8b514e9d0dbd0f",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 904,
+          "defect": 343
+        },
+        "0.25": {
+          "background": 904,
+          "defect": 322
+        },
+        "0.50": {
+          "background": 904,
+          "defect": 321
+        }
+      }
+    },
+    {
+      "id": "105e9099d59088455f4cbbb021c763299a0c606d43706d2e4e6b35944ac039c6",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.30945,
+      "original_tensor_sha": "304cca2fe1da9e3a79c01b8d120b4c70202613593b9c5f01a78055c9c66ed81a",
+      "masked_tensor_sha": "ef78844382d7adc33c9152887ade0281e31f8e38f11fd7fe464294b5373b7d8e",
+      "cache_distance": 7.8008710602262e-12,
+      "mask_distance": 0.25245993372440456,
+      "mask_distance_error": 3.751818307140553e-07,
+      "original_neighbor": "03ed03edb690657cd9c2975d999d808d22861974650191ba251077d89b7845fe",
+      "masked_neighbor": "327a51cf122e85853903ea5fa79b3fe7d6cec482d82589f92c6508c8f884e7b0",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 672,
+          "defect": 503
+        },
+        "0.25": {
+          "background": 672,
+          "defect": 465
+        },
+        "0.50": {
+          "background": 672,
+          "defect": 422
+        }
+      }
+    },
+    {
+      "id": "0882841222793a6c5009b01c61a42bdbb51c50d819c037a43b77438926894a97",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.18175,
+      "original_tensor_sha": "8a138c9d4489ad2068a528f5d59a3d7bf1b828a91e8b86c0dc3054967110bcee",
+      "masked_tensor_sha": "ab7f4751243afb39b9b23ca2ce933c953faf4e6a495b8b0bb61bdda87c877cad",
+      "cache_distance": 1.6544099423754233e-11,
+      "mask_distance": 0.38798342511263495,
+      "mask_distance_error": 1.4491830618856838e-06,
+      "original_neighbor": "7fd70b7259e6d0e52877ca958fcfac445c6c68551ffdaedc5b24712fb96cdccf",
+      "masked_neighbor": "327a51cf122e85853903ea5fa79b3fe7d6cec482d82589f92c6508c8f884e7b0",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 907,
+          "defect": 309
+        },
+        "0.25": {
+          "background": 907,
+          "defect": 272
+        },
+        "0.50": {
+          "background": 907,
+          "defect": 268
+        }
+      }
+    },
+    {
+      "id": "124a24d73ea065a624c3a431ed2c09a5d7a47048ef0e5e9315d675eb9d1dba86",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.1592,
+      "original_tensor_sha": "a69270b8ae4c6700f8b4d80a3472d17ed780967371380d83fff18d82edd61b3c",
+      "masked_tensor_sha": "0b8a7f09586cb61c2b467c16c303bc7c2c9aa98cd6a923ff240c52ba97be814c",
+      "cache_distance": 4.5501380441237416e-12,
+      "mask_distance": 0.39255118959731816,
+      "mask_distance_error": 1.0875459504067209e-06,
+      "original_neighbor": "098468bd7b16286987fa64ca2ee69476b1a94b9bf2896cf71eac3768d91d871e",
+      "masked_neighbor": "5849d60b0af55b07e7dc8c4fe7337573a4060c02b0abc0892f029c9bbf4dda38",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 1036,
+          "defect": 259
+        },
+        "0.25": {
+          "background": 1036,
+          "defect": 259
+        },
+        "0.50": {
+          "background": 1036,
+          "defect": 185
+        }
+      }
+    },
+    {
+      "id": "12ccd7b5eab169d55652294ae837ad853d8b7b3618550f4f4b1dfabf1a2f7ee9",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.08255,
+      "original_tensor_sha": "9f819799b7ab86bc052277256f73d240df12c41e57b16502c7e2db54b4c42779",
+      "masked_tensor_sha": "33efecedef3bbeb73aeb918078855a9f691ab3b2a05d0cc7d611efd275687a33",
+      "cache_distance": 1.554878448217778e-11,
+      "mask_distance": 0.5793338556069506,
+      "mask_distance_error": 1.6751594784647494e-06,
+      "original_neighbor": "5796e687f3ebb2cb8ded60882491dff91a8ade9ffec7cd2d43375d99d9151d29",
+      "masked_neighbor": "4472582fee9a7e74d132d4f81832cf4938a29e3929068907fc2f910f8e5e3255",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 1110,
+          "defect": 113
+        },
+        "0.25": {
+          "background": 1110,
+          "defect": 113
+        },
+        "0.50": {
+          "background": 1110,
+          "defect": 112
+        }
+      }
+    },
+    {
+      "id": "1741b204e783897007e06cec710081711c354c222f304bdf730121d433e9c267",
+      "dataset": "NEU-DET",
+      "category": "scratches",
+      "original_keep": 0.201375,
+      "original_tensor_sha": "b98e599d43663cb3b571c99c4330d5789163b5d29472633be7f8a80491ba9976",
+      "masked_tensor_sha": "68b14d5ca7f71dd3b2056ed9ed7735c62140247e4e38aea969972c10df54cdb8",
+      "cache_distance": 8.178346888598753e-12,
+      "mask_distance": 0.4838418390972963,
+      "mask_distance_error": 4.934682291679593e-07,
+      "original_neighbor": "33e143e0d8b4304a5399c4a5e4f78cbe45b3231be853938fd207a29299883584",
+      "masked_neighbor": "04cc0578ef392d845ed943fdbe771b27dade8d5bd2c29f9a9c8ed48f83e28912",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 842,
+          "defect": 318
+        },
+        "0.25": {
+          "background": 842,
+          "defect": 281
+        },
+        "0.50": {
+          "background": 842,
+          "defect": 280
+        }
+      }
+    },
+    {
+      "id": "0aceb67312bcb15792c9cd99f29ddd59ecbf93675b62570997b612ace38ff6ef",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.385,
+      "original_tensor_sha": "d8a9051cd1cd1de6989ef9b52a1831c434f30f866b4ec77f5a7d317ae975f957",
+      "masked_tensor_sha": "46bc89443978f42647bea74b02619b745ea4522d47a04f46448bf55fd2787bbe",
+      "cache_distance": 2.7837732119451175e-12,
+      "mask_distance": 0.27348993276107536,
+      "mask_distance_error": 8.16981682194573e-07,
+      "original_neighbor": "137187e0d08a07a1d72f907b9bd7d423e5b83ecdd73998520441371a475f0ec3",
+      "masked_neighbor": "f7404d961d6a0619aaaec621f88e9af595989a68c1b7e5eff2bc8d861d03efb0",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 666,
+          "defect": 593
+        },
+        "0.25": {
+          "background": 666,
+          "defect": 575
+        },
+        "0.50": {
+          "background": 666,
+          "defect": 511
+        }
+      }
+    },
+    {
+      "id": "139d1ab08ee8728f572d8045b7a948daeb712a323a297030a207305050347038",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.088475,
+      "original_tensor_sha": "1662c1917eb807f7ae51a14698c97a70e0269bcac18226328c18a11aec5091a6",
+      "masked_tensor_sha": "781e0e82ae798d7d33cb5d053fa7b6e5b4c2ae1c7bfa96d999b07f9284bb4d04",
+      "cache_distance": 2.6636470806806756e-12,
+      "mask_distance": 0.4360705121866979,
+      "mask_distance_error": 6.775008134507488e-07,
+      "original_neighbor": "bf008138e6defc368ebece9a01f293dd95a4f71abff804fca31f4633b061b61a",
+      "masked_neighbor": "3d46e6885e37ac3f26f68251cb08be77dbbf38e814494056d01aa36f1cf2e1c1",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 1171,
+          "defect": 135
+        },
+        "0.25": {
+          "background": 1171,
+          "defect": 135
+        },
+        "0.50": {
+          "background": 1171,
+          "defect": 132
+        }
+      }
+    },
+    {
+      "id": "09a59068efe01e0bc141682a0f19e04562a82acd889dfadc28c3397f239532a0",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.1098,
+      "original_tensor_sha": "e839e6c87ebb5ae26ff50b7757ead0fa95f9b13910b185f90434aea82f585847",
+      "masked_tensor_sha": "42ca2cfeb6d0f372b4c4ea01fbe3e2a24aef90eec768d5001ec5270a4e9e0c4e",
+      "cache_distance": 5.993427976136445e-12,
+      "mask_distance": 0.5210468125850495,
+      "mask_distance_error": 1.2450708412048428e-06,
+      "original_neighbor": "e17161ef7f76801d95f05dfde01280c686ccf68c16a7a2004eb30cc172abb372",
+      "masked_neighbor": "d74644d44a4a65ba54fd47ae6ac154812863f931c89a0cdd96a4249d0727ded4",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 1131,
+          "defect": 179
+        },
+        "0.25": {
+          "background": 1131,
+          "defect": 156
+        },
+        "0.50": {
+          "background": 1131,
+          "defect": 156
+        }
+      }
+    },
+    {
+      "id": "4e9484411ed39900ba3b3e6d0538883aa787fa370072576dfe37b3bd2d4a1dde",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.257775,
+      "original_tensor_sha": "288c19579cb560f3cec605e50081533e0b3cece6ea873b05db505201865547d9",
+      "masked_tensor_sha": "74995ee50062fbb2000cdf0263807cb5746b137d7aec5ad2f70896e3b88830e2",
+      "cache_distance": 3.464895037552651e-12,
+      "mask_distance": 0.41933572518030604,
+      "mask_distance_error": 1.3091019054334296e-06,
+      "original_neighbor": "8b0ec8cee0bb250c2ad53c932556c5e53c9124ac4ec2afe4a49611e5189a5a03",
+      "masked_neighbor": "20500843fdac2152fc1dca168612c3443d1d51b5c6f9cdd616a9e1b52957c486",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 852,
+          "defect": 404
+        },
+        "0.25": {
+          "background": 852,
+          "defect": 396
+        },
+        "0.50": {
+          "background": 852,
+          "defect": 348
+        }
+      }
+    },
+    {
+      "id": "0005d724d53f3beddc09f48d35e85ee2feaed63b82ad3f72dd53048846c259b0",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.372675,
+      "original_tensor_sha": "f5705a9dfef7e486578d2b191bfa70a185a925b7589656d104808f63cc870890",
+      "masked_tensor_sha": "f7b206d18ad0ce887be9a9fa855c4a606ece481059eb4aa6fec765b1782c2d6d",
+      "cache_distance": 2.5942581416416033e-12,
+      "mask_distance": 0.26871092875003666,
+      "mask_distance_error": 8.462367011574656e-07,
+      "original_neighbor": "1abb6875f79c2950516994a0b675faa8e68ba5505d38d83ef69af8db276c55b5",
+      "masked_neighbor": "fa8fbbca716f19f9f8eeb30eac626731fb0daddb25842f07b0f61c206d171d7c",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 767,
+          "defect": 535
+        },
+        "0.25": {
+          "background": 767,
+          "defect": 524
+        },
+        "0.50": {
+          "background": 767,
+          "defect": 514
+        }
+      }
+    },
+    {
+      "id": "4d5476ca9c9241039130a9f9104b6b595d8a996428095b9fea56aacdc274603f",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.3941,
+      "original_tensor_sha": "8a70c36251c390aed3a0551353b8b405fe61c01e73bca1d46a2a0bd8e31ef483",
+      "masked_tensor_sha": "413aeb3d17a2f6c37116583e87afdf5d8c812e4d8868d797abdd873b755df1fb",
+      "cache_distance": 4.174882661800439e-12,
+      "mask_distance": 0.21671192227001634,
+      "mask_distance_error": 3.1941878353425324e-07,
+      "original_neighbor": "fedb8be40946fba17c9c4959da3a46679af4f45adc8da8f1af34eb58440cf7b1",
+      "masked_neighbor": "a6448b42901b4f893ebae518881b59d49d0318ab003e2538995f5920e448e185",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 649,
+          "defect": 594
+        },
+        "0.25": {
+          "background": 649,
+          "defect": 591
+        },
+        "0.50": {
+          "background": 649,
+          "defect": 528
+        }
+      }
+    },
+    {
+      "id": "1bdcc9cd73781d33390df7c0369b6d5229b790b9c4af8e63d91c75846b3f3046",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.3027,
+      "original_tensor_sha": "f48c1a8b0c8c33e092e194c0a1049bda41c594e4d0ebd21a5fee4495788ca20b",
+      "masked_tensor_sha": "07241d33d0f4f519c6fb36e7cfec70c8ef1160b83beea29fedbd7d4ed139f512",
+      "cache_distance": 3.1508129438861943e-12,
+      "mask_distance": 0.2572703811323891,
+      "mask_distance_error": 6.990557499531036e-08,
+      "original_neighbor": "0502336b08e15d4f567fc74142f176db1a4c04774f62674620fe8bbfd1ea75cd",
+      "masked_neighbor": "3d46e6885e37ac3f26f68251cb08be77dbbf38e814494056d01aa36f1cf2e1c1",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 776,
+          "defect": 474
+        },
+        "0.25": {
+          "background": 776,
+          "defect": 446
+        },
+        "0.50": {
+          "background": 776,
+          "defect": 442
+        }
+      }
+    },
+    {
+      "id": "982b73ca98ae9b7ed5606d7c818bf47145e8cdd0788c38bd37346219f14a4ba1",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.2033,
+      "original_tensor_sha": "8829624d71c04e2c9268d3dc72357652dbdca3b73c6ca6c31e02cf911a98314f",
+      "masked_tensor_sha": "2569185a10568bec65eb4cf8f92be85b3143129a17c49251387ab2214799ca84",
+      "cache_distance": 6.838973831690964e-12,
+      "mask_distance": 0.22713825168449486,
+      "mask_distance_error": 4.3221420154004875e-07,
+      "original_neighbor": "b040c095da2a5d09095616ad2b4921fe4c90083778ab4f26dc169519907553b8",
+      "masked_neighbor": "46273c68acc58369d8c1d4db0caac5078015120a5c6e9142c579e8c8654c8ed1",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 995,
+          "defect": 300
+        },
+        "0.25": {
+          "background": 995,
+          "defect": 280
+        },
+        "0.50": {
+          "background": 995,
+          "defect": 280
+        }
+      }
+    },
+    {
+      "id": "3198f456e96f9639c4723d9c11f00bcc32fc43a26243a238047ff90860d5c485",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.153225,
+      "original_tensor_sha": "2d12083c0ca76955fa756c6febf46362680d972abff6cf6dd23c84a8d24ee237",
+      "masked_tensor_sha": "431a737493f41b20dc88bd19538d57c09b9fa15f7f7d700ef76db9ebbd0cb1be",
+      "cache_distance": 5.405009773085112e-12,
+      "mask_distance": 0.49236769718927953,
+      "mask_distance_error": 8.792798381618283e-07,
+      "original_neighbor": "97dd4d63f117014a55e41a990f3762dffbe3c57d2e5ad8d0375f7041c2957d3d",
+      "masked_neighbor": "81f99e05df69c6b1ca49aa161a688ab386462aa723f19d590d7a0515681c5380",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 1032,
+          "defect": 243
+        },
+        "0.25": {
+          "background": 1032,
+          "defect": 220
+        },
+        "0.50": {
+          "background": 1032,
+          "defect": 214
+        }
+      }
+    },
+    {
+      "id": "97dd4d63f117014a55e41a990f3762dffbe3c57d2e5ad8d0375f7041c2957d3d",
+      "dataset": "NEU-DET",
+      "category": "rolled-in_scale",
+      "original_keep": 0.355125,
+      "original_tensor_sha": "8a7648ad4c1a926a2f190e2571c8f4565a5c249dc0456917c3df4c86fa8f6929",
+      "masked_tensor_sha": "af1e0181d8b6cb2f3512e837555125df9061ff2f9882ad5a1c9fe41161fcc2f4",
+      "cache_distance": 4.199307568342192e-12,
+      "mask_distance": 0.3509546432160603,
+      "mask_distance_error": 8.710552712454245e-08,
+      "original_neighbor": "c40154cc243496d609b2f0545c771dfaefa0450360a21ab7629fd35313981da0",
+      "masked_neighbor": "f7404d961d6a0619aaaec621f88e9af595989a68c1b7e5eff2bc8d861d03efb0",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 709,
+          "defect": 533
+        },
+        "0.25": {
+          "background": 709,
+          "defect": 521
+        },
+        "0.50": {
+          "background": 709,
+          "defect": 468
+        }
+      }
+    },
+    {
+      "id": "06cf58a32f94eadee78bdc65c7ea70e01ba99158f0759a4c4473740ad26a18a1",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.776275,
+      "original_tensor_sha": "0733d50a27371d41642de6bf7db2b5cfbde6e29e2b25c6189e202c2cd56554e1",
+      "masked_tensor_sha": "d4fb970cd041e9f439acceb98e56af5a6474b0a9901b04000831c74e11a105e5",
+      "cache_distance": 3.3323344084124074e-12,
+      "mask_distance": 0.13779975064064365,
+      "mask_distance_error": 3.699459827366525e-08,
+      "original_neighbor": "0f2af73355e72b5d42a6834b3e30c43c01d0b12d5c8778405d1690a4a230240f",
+      "masked_neighbor": "2efcfb725c7c71f04667711b8a14a3624d1654c38cbd9b928a5468b0a5f11493",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 130,
+          "defect": 1146
+        },
+        "0.25": {
+          "background": 130,
+          "defect": 1144
+        },
+        "0.50": {
+          "background": 130,
+          "defect": 1055
+        }
+      }
+    },
+    {
+      "id": "18ed37bc109a2fa94d0743f7e7e7b7e3f5d199ce1a0df35dc82d155b358c8ea5",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.40095,
+      "original_tensor_sha": "9cf0fdfb10cfc7a5a32a956c4a3cf107940065052260be240682c3a6d7cabe00",
+      "masked_tensor_sha": "119529c88e4e2dca8e610cebb6178e187f500cd4e111f69fbe8bd2284760a50d",
+      "cache_distance": 5.934253088923924e-12,
+      "mask_distance": 0.19551722053717702,
+      "mask_distance_error": 2.76314545466505e-07,
+      "original_neighbor": "dad5561f0d921ae0b2eeef4c57affa8b5229c089a54b153aed9391e9e0242542",
+      "masked_neighbor": "b0b9bdbe20b8bcc858b2e5a83a2b6a60d12beba44f1cd714f05cd3cd68bc3b05",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 637,
+          "defect": 596
+        },
+        "0.25": {
+          "background": 637,
+          "defect": 593
+        },
+        "0.50": {
+          "background": 637,
+          "defect": 554
+        }
+      }
+    },
+    {
+      "id": "1ed636779f0ee51e413e4b7b338f643ef89898378d3bb70445cadfbc7a75a2be",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.56245,
+      "original_tensor_sha": "76c641d839836c67faf30b8fa06db47de67b7a6587f1dcb7c32732a5c6c04b0e",
+      "masked_tensor_sha": "5be95e7f91fb5d1d4b018b033384334bc69474b2d42d59110d066d9a80d9b87b",
+      "cache_distance": 5.917155654344697e-12,
+      "mask_distance": 0.19262749702688653,
+      "mask_distance_error": 1.753316848374098e-07,
+      "original_neighbor": "7e2d8d2136dc53e8be947cec213606203ac9f5353ace77b2834bc2ee60f74241",
+      "masked_neighbor": "2efcfb725c7c71f04667711b8a14a3624d1654c38cbd9b928a5468b0a5f11493",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 404,
+          "defect": 826
+        },
+        "0.25": {
+          "background": 404,
+          "defect": 823
+        },
+        "0.50": {
+          "background": 404,
+          "defect": 763
+        }
+      }
+    },
+    {
+      "id": "2efcfb725c7c71f04667711b8a14a3624d1654c38cbd9b928a5468b0a5f11493",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.7688,
+      "original_tensor_sha": "f35c52952cdbc703a7f34948de46b0c195160ec136d06aaaea2d13f2b35ec0c5",
+      "masked_tensor_sha": "ee9d9daadeb07a8dd68ca6b8c4729b43f6ff06daba8ca8aaa567c1bcf385d31f",
+      "cache_distance": 4.837241718291807e-12,
+      "mask_distance": 0.09635438765187443,
+      "mask_distance_error": 2.551473714529351e-07,
+      "original_neighbor": "06cf58a32f94eadee78bdc65c7ea70e01ba99158f0759a4c4473740ad26a18a1",
+      "masked_neighbor": "4e666f2bfab3b7bf04d4de87f02a69c02d7907ae23d595376eb9187d0ba7f1f1",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 204,
+          "defect": 1108
+        },
+        "0.25": {
+          "background": 204,
+          "defect": 1074
+        },
+        "0.50": {
+          "background": 204,
+          "defect": 1073
+        }
+      }
+    },
+    {
+      "id": "1de6c0a8d82cc9412bf04c87352241302eaa37eba654b4e2d076b424dba7b17f",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.404925,
+      "original_tensor_sha": "f16dfeb9deda855cb5b498b44d0785d9a2aefab068e7d3288eb0fc2a6d151575",
+      "masked_tensor_sha": "423f46b9d1a221b74fd90c62a810d88ec4c1a501bb3af4ebf2ba99a3e1a19492",
+      "cache_distance": 4.3330894428095235e-12,
+      "mask_distance": 0.3180142990738636,
+      "mask_distance_error": 6.204276945531717e-07,
+      "original_neighbor": "29ef17fd2647ce8b53667742ef0d953f97804da1e81c85c94cf17aef4f9b148e",
+      "masked_neighbor": "54db255c8679dc92d5ef822714419eabc9f4263a528a70ec110f2eb356b4e70b",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 643,
+          "defect": 610
+        },
+        "0.25": {
+          "background": 643,
+          "defect": 564
+        },
+        "0.50": {
+          "background": 643,
+          "defect": 563
+        }
+      }
+    },
+    {
+      "id": "581c5aa3aa8db8aa3e63b23830bfc4401bb9ee01e1b39505bd71c232eaeb6ac9",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.37335,
+      "original_tensor_sha": "aedcfccaf71b64f57259f6ebd234502d129fcbd6b5e20bb435953077b7f97222",
+      "masked_tensor_sha": "3dd91b0d4f62bda0e77fc7cc50e4a753cca6bd316068c9926e6e40f5a11b92aa",
+      "cache_distance": 6.8189898172477115e-12,
+      "mask_distance": 0.35373470729661327,
+      "mask_distance_error": 6.035759243516736e-07,
+      "original_neighbor": "1680eca49540c3573240e3ee1953b0c546f1e68264dc226696a50e5b84ed8188",
+      "masked_neighbor": "2efcfb725c7c71f04667711b8a14a3624d1654c38cbd9b928a5468b0a5f11493",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 672,
+          "defect": 580
+        },
+        "0.25": {
+          "background": 672,
+          "defect": 577
+        },
+        "0.50": {
+          "background": 672,
+          "defect": 530
+        }
+      }
+    },
+    {
+      "id": "0e3da4186c3c0643a00ebb8405011357fd994f2c14caf8ec0f1ca2a2fc06ac92",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.20085,
+      "original_tensor_sha": "e9ed1052958125df4f2b0d9143e1a985fbab40e181cdc3a27458f0ce896fa0c5",
+      "masked_tensor_sha": "95800c3b0b260d8f36476ad26053dc89b3c8896ece45953fe9f525932fcc624f",
+      "cache_distance": 4.813038856354979e-12,
+      "mask_distance": 0.4185420396046273,
+      "mask_distance_error": 1.2881906510386898e-06,
+      "original_neighbor": "32c45ed304670d320b734a23b8f1b0bf318f031775b5de7c9d4fa03089d76fd1",
+      "masked_neighbor": "8d479a5e89a2b3bd791c31444a3645fd052e91a6b697b342f2aef0d388d4937c",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 991,
+          "defect": 318
+        },
+        "0.25": {
+          "background": 991,
+          "defect": 280
+        },
+        "0.50": {
+          "background": 991,
+          "defect": 266
+        }
+      }
+    },
+    {
+      "id": "10cb6aa2d0335dea676e5f0197f14d5e30a649e87bde4359aeae946a3feb53c2",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.58185,
+      "original_tensor_sha": "d3e160c54f201f26b0d2426243a8f6056fe7c696ced8fd6a9f8e56373da2ec48",
+      "masked_tensor_sha": "6a23fdef6466807b67135e8eed94c2f9ac2c7a08cda3769055fca9a9fdff6185",
+      "cache_distance": 4.1666670114182125e-12,
+      "mask_distance": 0.2109072061306111,
+      "mask_distance_error": 4.912112079313857e-07,
+      "original_neighbor": "328c9fe33cc8e3e56aeace2a1835e2ee3e5763ba36dc9d317712a390123a92fc",
+      "masked_neighbor": "377cbea3bca2d3b8f658150766665f97f356a9df63c79cd9fe30d2fa7377fb59",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": true,
+      "regions": {
+        "0.10": {
+          "background": 409,
+          "defect": 870
+        },
+        "0.25": {
+          "background": 409,
+          "defect": 827
+        },
+        "0.50": {
+          "background": 409,
+          "defect": 799
+        }
+      }
+    },
+    {
+      "id": "0f62a81afd6fb6e95bac587616aa87253cf9b2b86896cbaac530ace38d93d135",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.22915,
+      "original_tensor_sha": "6c1ab07f1500fbcea451c65ab0a378433f8c4e23b46c34512b73838f22744bca",
+      "masked_tensor_sha": "d9649e916c15a2652abbca3f99a2e6cd114c8291325b4f23eeaf2f8ce6784e84",
+      "cache_distance": 5.210054609960935e-12,
+      "mask_distance": 0.47646862245216837,
+      "mask_distance_error": 2.52779083442789e-07,
+      "original_neighbor": "acee0d713fceae55aa2eaefa7529b773910ad0c37dcef9c550f04d0052c18c79",
+      "masked_neighbor": "60e72f095c860df7fde80f5f7f3fd736b0842574d02b5891ee5e62c62acec7a6",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 883,
+          "defect": 354
+        },
+        "0.25": {
+          "background": 883,
+          "defect": 337
+        },
+        "0.50": {
+          "background": 883,
+          "defect": 334
+        }
+      }
+    },
+    {
+      "id": "18ee00e5cc7973c1776ace71bd6e7bb54e28aee6727b2138cd4c8f00fdf81e54",
+      "dataset": "NEU-DET",
+      "category": "crazing",
+      "original_keep": 0.7674,
+      "original_tensor_sha": "f6725dfcf85c2d73d6b570b06fc4a0cb46aec4890ca1a029669920077ff3d64e",
+      "masked_tensor_sha": "60d183564db184a381ca5a67d37c8d847ce344b30037e315fcc76e2dc34fbfc7",
+      "cache_distance": 6.536327035178147e-12,
+      "mask_distance": 0.15190144969133956,
+      "mask_distance_error": 4.028970048697289e-07,
+      "original_neighbor": "e4818c1dce0d1b0a88750ed53c48b2f7eb8c8d592bc4a53c279bbe3ee4763aed",
+      "masked_neighbor": "328c9fe33cc8e3e56aeace2a1835e2ee3e5763ba36dc9d317712a390123a92fc",
+      "original_id_match": true,
+      "masked_id_match": true,
+      "neighbor_changed": true,
+      "original_target": true,
+      "masked_target": true,
+      "in_shared_r0": false,
+      "regions": {
+        "0.10": {
+          "background": 192,
+          "defect": 1111
+        },
+        "0.25": {
+          "background": 192,
+          "defect": 1109
+        },
+        "0.50": {
+          "background": 192,
+          "defect": 1055
+        }
+      }
+    }
+  ]
+}

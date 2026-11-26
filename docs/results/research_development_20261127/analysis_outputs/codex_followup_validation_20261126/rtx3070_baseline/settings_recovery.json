@@ -1,0 +1,13 @@
+{
+  "RestoredFromMatchingLocalCopies": true,
+  "ChangedKeys": [
+    "datasets_dir",
+    "weights_dir",
+    "runs_dir",
+    "sync",
+    "clearml",
+    "mlflow"
+  ],
+  "RestoredHash": "AB8F1543036A49C6D3A1EF3B6E1016E79ADC3F276903EBCB1938F3408342234E",
+  "TechnicalSettingsMovedToPrivatePath": true
+}

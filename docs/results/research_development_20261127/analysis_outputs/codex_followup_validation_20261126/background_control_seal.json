@@ -1,0 +1,284 @@
+{
+  "source_sample_sha": "0777bffdb7f9f02ba91009ed47960abbb512d53e12dba948b1254a83cec65bbb",
+  "controls": [
+    {
+      "dataset": "GC10-DET",
+      "id": "f1d0d758f27f4d416f6c60faadc1461f22f0cae7991ff92f13020abdec9fa316",
+      "donor_y_x_size": [
+        256,
+        192,
+        32
+      ],
+      "clean_pixels": 109882,
+      "bbox_pixels": 11344
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "a41114fcf0b9411f7745b049266400f3101cffd2caced073c2bb87e50de54d54",
+      "donor_y_x_size": [
+        160,
+        400,
+        32
+      ],
+      "clean_pixels": 70474,
+      "bbox_pixels": 46694
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "d3b115d01f2f28726c9823121d50b0b7a032be3fa49e2ae4df95afb333922599",
+      "donor_y_x_size": [
+        352,
+        304,
+        32
+      ],
+      "clean_pixels": 96936,
+      "bbox_pixels": 19797
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "8757b7c43df3478f2d7ce053f2cd4e2aeffed90cc8cf524f0060344ec6f7c14a",
+      "donor_y_x_size": [
+        352,
+        96,
+        32
+      ],
+      "clean_pixels": 120821,
+      "bbox_pixels": 2707
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "9e8f5dec7bcc127d941a27d5234e82f8df020305ec2d6d5b949848f968f30b95",
+      "donor_y_x_size": [
+        192,
+        96,
+        32
+      ],
+      "clean_pixels": 128948,
+      "bbox_pixels": 338
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "a6d5b0986fc31384cee8fb1368e8b82d1823cfb34b4a34b55cb3fd749135a0a6",
+      "donor_y_x_size": [
+        224,
+        288,
+        32
+      ],
+      "clean_pixels": 106878,
+      "bbox_pixels": 7628
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "fdd6097c2705fbaca203df293849b4fe308149560501c5f4aa04fd1b5a024cfb",
+      "donor_y_x_size": [
+        304,
+        352,
+        32
+      ],
+      "clean_pixels": 103174,
+      "bbox_pixels": 19312
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "aa24019bd7f0781dbb898bd694b93142dbc111e224b2a5cf9bcd932cd71e5234",
+      "donor_y_x_size": [
+        160,
+        144,
+        32
+      ],
+      "clean_pixels": 128948,
+      "bbox_pixels": 286
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "7ca92011f2953146661695c3af5892a1f1fe8c153a02378e0e13609be55c926b",
+      "donor_y_x_size": [
+        336,
+        320,
+        32
+      ],
+      "clean_pixels": 117825,
+      "bbox_pixels": 3170
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "1718e961a20d41327fdbe0c5ddf556943a01e192d65c2201ea1eac91a5437edc",
+      "donor_y_x_size": [
+        320,
+        80,
+        32
+      ],
+      "clean_pixels": 62326,
+      "bbox_pixels": 55808
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "405e26897bf41744cc58175f88511c36186c532e7f8d939349c2de32cb5558b1",
+      "donor_y_x_size": [
+        352,
+        64,
+        32
+      ],
+      "clean_pixels": 107189,
+      "bbox_pixels": 13141
+    },
+    {
+      "dataset": "GC10-DET",
+      "id": "1d15fd84413be95592d3c7621f7e26a85ef5cf91a935aee78ce72230dd73f513",
+      "donor_y_x_size": [
+        144,
+        240,
+        32
+      ],
+      "clean_pixels": 107840,
+      "bbox_pixels": 14898
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "35ff20db3c3265a8f3e38121c5affb20f19f71ce52871e3bd02a406ee6c4f87a",
+      "donor_y_x_size": [
+        288,
+        448,
+        32
+      ],
+      "clean_pixels": 222905,
+      "bbox_pixels": 29595
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "4fd4603022b2fbd9cf12b0eb552bb39c93805af99db9cf03af26f2ab7382549f",
+      "donor_y_x_size": [
+        480,
+        80,
+        32
+      ],
+      "clean_pixels": 156746,
+      "bbox_pixels": 90664
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "a3106f1455406031394e635c0c93a8669fb44d8b857e61c9679652b4d31ef958",
+      "donor_y_x_size": [
+        176,
+        480,
+        32
+      ],
+      "clean_pixels": 205660,
+      "bbox_pixels": 48300
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "0a6ab9251a71def6e7ed6dc7cc2cc85fb5ecbe05302252197c0e6fb43b72914e",
+      "donor_y_x_size": [
+        448,
+        240,
+        32
+      ],
+      "clean_pixels": 99520,
+      "bbox_pixels": 136226
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5c8ff99ee9312ed18c499898ac3f027731925264f50b5f0acfadfd1e719a2fd6",
+      "donor_y_x_size": [
+        112,
+        192,
+        32
+      ],
+      "clean_pixels": 229171,
+      "bbox_pixels": 26260
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "8fa504b8d46c8a74d9f58c795af09b141e0d471289d9239c43d979bd6ad2e7b4",
+      "donor_y_x_size": [
+        128,
+        464,
+        32
+      ],
+      "clean_pixels": 131679,
+      "bbox_pixels": 107365
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "e1062dc667b8c0d8021d784abc4a23665476300889276abbac267cec6f0824b0",
+      "donor_y_x_size": [
+        240,
+        64,
+        32
+      ],
+      "clean_pixels": 209406,
+      "bbox_pixels": 42446
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "d223aa957d727dea1d6ad1d6543c63e7da6e401ce5eee4bcec8e2a90b5f63b99",
+      "donor_y_x_size": [
+        272,
+        480,
+        32
+      ],
+      "clean_pixels": 194112,
+      "bbox_pixels": 54220
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "e6fa254850d97a26ea83d91178ade2a72cd064a2e15ca23342b0f9b2f98d4c4f",
+      "donor_y_x_size": [
+        304,
+        32,
+        32
+      ],
+      "clean_pixels": 198330,
+      "bbox_pixels": 53918
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "7808f00a2ddbedbf41873e4ffa0965cfeb6ef0eb154df7ab9cf05157567c5e48",
+      "donor_y_x_size": [
+        240,
+        464,
+        32
+      ],
+      "clean_pixels": 184765,
+      "bbox_pixels": 63091
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "5a53575fb49a10549643e6414d235150ebb5b7930b7c04229d35f8c90dd5c30e",
+      "donor_y_x_size": [
+        416,
+        80,
+        32
+      ],
+      "clean_pixels": 184562,
+      "bbox_pixels": 67662
+    },
+    {
+      "dataset": "NEU-DET",
+      "id": "b6d658798fb3f792f34f025d4aa5bcbb42d9b924ae3a5680fce0fe8b0565e485",
+      "donor_y_x_size": [
+        48,
+        16,
+        32
+      ],
+      "clean_pixels": 234920,
+      "bbox_pixels": 19940
+    }
+  ],
+  "seed_policy": "first eligible images from the independent Valid order, no scores used",
+  "area_fractions": [
+    0.1,
+    0.5
+  ],
+  "edge_profiles": [
+    "hard",
+    "feather"
+  ],
+  "donor_texture": [
+    "coherent",
+    "shuffled"
+  ],
+  "target_mix_mean": 0.4,
+  "bbox_guard_pixels_F518": 14
+}

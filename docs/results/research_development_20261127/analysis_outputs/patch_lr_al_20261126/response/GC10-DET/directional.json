@@ -1,0 +1,46 @@
+{
+ "gaps": {
+  "GC10-DET": 0.0,
+  "NEU-DET": 0.7599999999999998
+ },
+ "selected": [
+  "b69054e1d3aff5d12e806c8cb12af11e0051970061e3568adbb4511dfeb77a1f",
+  "452bda2d3a0cf4090fce682a7480ac6c97117e52e7ad06ff1fa86ca78035f85e",
+  "5538d022ea67f29ea4658d5c2252e0afeee0de07c453a5d61e237594c19cbd5d",
+  "4d2ab7b54a1f15e5a62b567040a8b15c96cc44b7eedd95454ab5a163a63a3ec6",
+  "5417f69879f4369ef2183949cb81c8aa11c195b565b378cf7ad325e072d05142",
+  "35a2e21598487f99e0123758f3a9f75e2c9d01f27f2814371db946492d6871b3",
+  "1fdd4de8b68f9bc0016d8975b8122d740a081446a0f8f0445ebf6f957f0c5ceb",
+  "b96525a0c3a975fd9cdf00600d4de2ea48f2ab7829d24342c0378fb13c3fd632",
+  "8095e68e62dedacd2f679f244bd9cb6f962702761ed06e693e71ed38262394f0",
+  "1acc577334cb8b2d860697d8254def8d2584e7b84a716ac9236824a175a1cb27"
+ ],
+ "traces": [
+  {
+   "group": 5,
+   "gain": 0.35307840003101376,
+   "local_rank": 0.8064628214037526
+  },
+  {
+   "group": 15,
+   "gain": 0.28876564605548904,
+   "local_rank": 0.8995830437804031
+  },
+  {
+   "group": 10,
+   "gain": 0.7102888336578901,
+   "local_rank": 0.14211257817929118
+  },
+  {
+   "group": 23,
+   "gain": 0.627032798821464,
+   "local_rank": 0.23036831132731064
+  },
+  {
+   "group": 32,
+   "gain": 0.7767096150726805,
+   "local_rank": 0.5820013898540654
+  }
+ ],
+ "design": "flip stability improvement vs control, 10NN, 2 targeted slots"
+}

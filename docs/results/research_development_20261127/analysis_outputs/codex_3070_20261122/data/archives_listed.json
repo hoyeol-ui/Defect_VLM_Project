@@ -1,0 +1,26 @@
+[
+  {
+    "path": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\evidence\\runpod_FINAL_170_DEV_20261027_165653.zip",
+    "members": 2130,
+    "extensions": {
+      ".json": 1616,
+      ".yaml": 340,
+      ".csv": 173,
+      ".md": 1
+    },
+    "extracted": false
+  },
+  {
+    "path": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\analysis_exports\\runpod_numeric_20261026_090032_KST_b38492.zip",
+    "members": 2576,
+    "extensions": {
+      ".csv": 136,
+      ".json": 2005,
+      ".txt": 3,
+      ".log": 135,
+      ".jsonl": 39,
+      ".yaml": 258
+    },
+    "extracted": false
+  }
+]

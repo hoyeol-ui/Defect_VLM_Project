@@ -1,0 +1,1732 @@
+{
+  "receipt_count": 170,
+  "receipts": [
+    {
+      "cell_id": "GC10-DET_SHARED_R0_pair1_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Full_pair1_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_SHARED_R0_pair2_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Full_pair2_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_SHARED_R0_pair3_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Full_pair3_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_SHARED_R0_pair4_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Full_pair4_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_SHARED_R0_pair5_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Random_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_DINOv2_S14_F518_FF_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Entropy_NCS_MEAN_V2_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "GC10-DET_Full_pair5_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_SHARED_R0_pair1_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair1_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair1_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair1_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair1_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair1_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Full_pair1_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_SHARED_R0_pair2_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair2_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair2_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair2_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair2_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair2_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Full_pair2_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_SHARED_R0_pair3_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair3_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair3_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair3_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair3_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair3_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Full_pair3_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_SHARED_R0_pair4_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair4_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair4_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair4_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair4_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair4_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Full_pair4_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_SHARED_R0_pair5_R0",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair5_R1",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair5_R2",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair5_R3",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair5_R4",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Random_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_DINOv2_S14_F518_FF_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Entropy_NCS_MEAN_V2_pair5_R5",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    },
+    {
+      "cell_id": "NEU-DET_Full_pair5_RNone",
+      "metrics_equal": true,
+      "classes_equal": true,
+      "provenance_hash_equal": true,
+      "best_file_exists": true,
+      "last_file_exists": true
+    }
+  ],
+  "summary_max_abs_error_pp": 7.105427357601002e-15,
+  "paired_pvalues_exact": true,
+  "random_R0_replay": [
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 1,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 2,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 3,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 4,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "GC10-DET",
+      "pair": 5,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 1,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 2,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 3,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 4,
+      "round": 5,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 0,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 1,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 2,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 3,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 4,
+      "exact": true
+    },
+    {
+      "dataset": "NEU-DET",
+      "pair": 5,
+      "round": 5,
+      "exact": true
+    }
+  ],
+  "best_weights_present": 170,
+  "last_weights_present": 170,
+  "weights_bytes_rehashed": false
+}

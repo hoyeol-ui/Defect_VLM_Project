@@ -1,0 +1,212 @@
+{
+  "existing_evidence": {
+    "nearest_neighbor_ids_matched": 120,
+    "patch_overlap_rows_recomputed": 60,
+    "old_patch_delta_pp": {
+      "GC10-DET": 12.407695578231298,
+      "NEU-DET": -9.987808248299318
+    }
+  },
+  "independent_location": {
+    "GC10-DET": {
+      "n": 60,
+      "contrast_percent": 17.74234693877551,
+      "uniform_percent": 13.459295280612247,
+      "mean_delta_pp": 4.283051658163265,
+      "ci95_pp": [
+        0.2056145036139448,
+        8.33009088010204
+      ],
+      "better": 38,
+      "worse": 22,
+      "passes_location_gate": false,
+      "class_descriptive": {
+        "crescent_gap": {
+          "n": 9,
+          "mean_delta_pp": 8.087620464852609
+        },
+        "inclusion": {
+          "n": 8,
+          "mean_delta_pp": 9.609654017857142
+        },
+        "oil_spot": {
+          "n": 4,
+          "mean_delta_pp": 21.799186862244895
+        },
+        "punching_hole": {
+          "n": 14,
+          "mean_delta_pp": 10.589308491253645
+        },
+        "rolled_pit": {
+          "n": 2,
+          "mean_delta_pp": 4.584183673469386
+        },
+        "silk_spot": {
+          "n": 15,
+          "mean_delta_pp": -2.1499574829931976
+        },
+        "waist_folding": {
+          "n": 4,
+          "mean_delta_pp": -12.83808992346939
+        },
+        "water_spot": {
+          "n": 10,
+          "mean_delta_pp": 3.3363201530612243
+        },
+        "welding_line": {
+          "n": 18,
+          "mean_delta_pp": 8.909474206349207
+        }
+      },
+      "bbox_area_strata_descriptive": {
+        "small_<10%": {
+          "n": 36,
+          "mean_delta_pp": 8.732568027210885
+        },
+        "medium_10_to_30%": {
+          "n": 17,
+          "mean_delta_pp": 0.8105492196878743
+        },
+        "large_>=30%": {
+          "n": 7,
+          "mean_delta_pp": -10.166955174927114
+        }
+      }
+    },
+    "NEU-DET": {
+      "n": 60,
+      "contrast_percent": 28.94770408163265,
+      "uniform_percent": 36.613632015306116,
+      "mean_delta_pp": -7.66592793367347,
+      "ci95_pp": [
+        -10.743005155187074,
+        -4.67513711734694
+      ],
+      "better": 15,
+      "worse": 44,
+      "passes_location_gate": false,
+      "class_descriptive": {
+        "crazing": {
+          "n": 11,
+          "mean_delta_pp": -9.297222866419297
+        },
+        "inclusion": {
+          "n": 13,
+          "mean_delta_pp": -10.213819662480377
+        },
+        "patches": {
+          "n": 19,
+          "mean_delta_pp": -1.5309646885069823
+        },
+        "pitted_surface": {
+          "n": 6,
+          "mean_delta_pp": 4.068983843537414
+        },
+        "rolled-in_scale": {
+          "n": 14,
+          "mean_delta_pp": -11.300428206997085
+        },
+        "scratches": {
+          "n": 4,
+          "mean_delta_pp": -12.380022321428571
+        }
+      },
+      "bbox_area_strata_descriptive": {
+        "small_<10%": {
+          "n": 4,
+          "mean_delta_pp": -8.458864795918368
+        },
+        "medium_10_to_30%": {
+          "n": 26,
+          "mean_delta_pp": -10.850029434850864
+        },
+        "large_>=30%": {
+          "n": 30,
+          "mean_delta_pp": -4.800648384353741
+        }
+      }
+    }
+  },
+  "background_controls": {
+    "GC10-DET": {
+      "n": 12,
+      "mean_contrasts": {
+        "area_50_minus_10": 0.07056206391315568,
+        "edge_hard_minus_feather": 0.025711575717512248,
+        "donor_coherent_minus_shuffled": -0.0308709855305964
+      },
+      "positive_by_image": {
+        "area_50_minus_10": 10,
+        "edge_hard_minus_feather": 9,
+        "donor_coherent_minus_shuffled": 5
+      }
+    },
+    "NEU-DET": {
+      "n": 12,
+      "mean_contrasts": {
+        "area_50_minus_10": 0.0785492305058475,
+        "edge_hard_minus_feather": 0.013080260671634555,
+        "donor_coherent_minus_shuffled": -0.027574145338055554
+      },
+      "positive_by_image": {
+        "area_50_minus_10": 12,
+        "edge_hard_minus_feather": 10,
+        "donor_coherent_minus_shuffled": 0
+      }
+    }
+  },
+  "ff": {
+    "80_image_trajectories": 10,
+    "archived_acquisitions_reproduced": 3575,
+    "triangle_inequality_counterexample": {
+      "construction": "Seven common mutually orthogonal unit vectors, orthogonal to a plane. The eighth vector lies at -45/0/+45 degrees.",
+      "d(A,B)": 0.03661165235168155,
+      "d(B,C)": 0.03661165235168155,
+      "d(A,C)": 0.125,
+      "triangle_inequality": false
+    }
+  },
+  "gpu_technical": {
+    "8": {
+      "status": "success",
+      "error": null,
+      "scope": "technical 2-epoch YOLO26s GC10-DET benchmark on common R0; Valid only",
+      "torch": "2.12.1+cu126",
+      "ultralytics": "8.4.90",
+      "gpu": "NVIDIA GeForce RTX 3070",
+      "batch": 8,
+      "amp": false,
+      "epochs_completed": 2,
+      "epoch_with_validation_seconds": [
+        15.083,
+        13.966
+      ],
+      "wall_seconds": 37.95521519999966,
+      "cuda_peak_allocated_MiB": 4195.6005859375,
+      "cuda_peak_reserved_MiB": 4334.0,
+      "device_vram_peak_MiB": 5237,
+      "verified_training_rows": 2
+    },
+    "16": {
+      "status": "error",
+      "error": "KeyError: 2",
+      "scope": "technical 2-epoch YOLO26s GC10-DET benchmark on common R0; Valid only",
+      "torch": "2.12.1+cu126",
+      "ultralytics": "8.4.90",
+      "gpu": "NVIDIA GeForce RTX 3070",
+      "batch": 16,
+      "amp": false,
+      "epochs_completed": 2,
+      "epoch_with_validation_seconds": [
+        75.753,
+        50.157
+      ],
+      "wall_seconds": 135.62749769999982,
+      "cuda_peak_allocated_MiB": 8492.82421875,
+      "cuda_peak_reserved_MiB": 9892.0,
+      "device_vram_peak_MiB": 7945,
+      "verified_training_rows": 2
+    }
+  },
+  "decision": "Frozen proposed method did not meet its location gate on either dataset. Hold acquisition benchmark of the new method and detector training; baseline technical and prefix tracks were independent."
+}

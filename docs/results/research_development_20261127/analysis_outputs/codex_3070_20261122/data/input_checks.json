@@ -1,0 +1,36 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "train": 1604,
+    "dev": 344,
+    "test": 343,
+    "train_dev_ID_overlap": 0,
+    "train_test_ID_overlap": 0,
+    "dev_test_ID_overlap": 0,
+    "train_dev_component_overlap": 0,
+    "invalid_bbox_images": 0,
+    "train_duplicate_image_hashes": 0,
+    "train_components": 598,
+    "train_label_image_hashes_verified": {
+      "labels": 1604,
+      "images": 1604
+    }
+  },
+  {
+    "dataset": "NEU-DET",
+    "train": 1258,
+    "dev": 270,
+    "test": 270,
+    "train_dev_ID_overlap": 0,
+    "train_test_ID_overlap": 0,
+    "dev_test_ID_overlap": 0,
+    "train_dev_component_overlap": 0,
+    "invalid_bbox_images": 0,
+    "train_duplicate_image_hashes": 0,
+    "train_components": 528,
+    "train_label_image_hashes_verified": {
+      "labels": 1258,
+      "images": 1258
+    }
+  }
+]

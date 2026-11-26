@@ -1,0 +1,146 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "class": "punching_hole",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\b4275231868b1ff9ed94a95479303c7b7d0bce6c8ff909b8fe2d5b68ebe749f4.jpg",
+        "id": "b4275231868b1ff9ed94a95479303c7b7d0bce6c8ff909b8fe2d5b68ebe749f4",
+        "10nn": 0.32962054196869406,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\49396460e56ad692a5559beba33ff2a5ed4aec68ff4f3fdf7d7d5304262fd189.jpg",
+        "id": "49396460e56ad692a5559beba33ff2a5ed4aec68ff4f3fdf7d7d5304262fd189",
+        "10nn": 0.17551210353861474,
+        "distance_from_anchor": 0.34491479030480976
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\4cca24663a7f714e4b2f2574fd5d55ba1e25d88c305f42ec72bee1c578825669.jpg",
+        "id": "4cca24663a7f714e4b2f2574fd5d55ba1e25d88c305f42ec72bee1c578825669",
+        "10nn": 0.08473983074793257,
+        "distance_from_anchor": 0.2713008544461002
+      }
+    ]
+  },
+  {
+    "dataset": "GC10-DET",
+    "class": "crease",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\d0ae1a9f5ed48b5736da97aba7897728926a1aa2509e24975ad07b05ab28a206.jpg",
+        "id": "d0ae1a9f5ed48b5736da97aba7897728926a1aa2509e24975ad07b05ab28a206",
+        "10nn": 0.325407208679784,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\d7a61cff73cd1c992aabb573f53ebc4a910cc236116331bf7e7bcd58dd0c415a.jpg",
+        "id": "d7a61cff73cd1c992aabb573f53ebc4a910cc236116331bf7e7bcd58dd0c415a",
+        "10nn": 0.39757913215250784,
+        "distance_from_anchor": 0.21379635550315101
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\75232f96f953abc487503820a5d527deb03c15156ed25b2b3159771a5da5d3c5.jpg",
+        "id": "75232f96f953abc487503820a5d527deb03c15156ed25b2b3159771a5da5d3c5",
+        "10nn": 0.2522189837521525,
+        "distance_from_anchor": 0.34537918554797464
+      }
+    ]
+  },
+  {
+    "dataset": "GC10-DET",
+    "class": "waist_folding",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\9f1f55273219e00969233dfa18232a3ee098f31024fc07d92b7628a294c61922.jpg",
+        "id": "9f1f55273219e00969233dfa18232a3ee098f31024fc07d92b7628a294c61922",
+        "10nn": 0.3300817109100549,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\58008b743fd5d802cad929c5135461501728200188d4373bb0da11409ff09c15.jpg",
+        "id": "58008b743fd5d802cad929c5135461501728200188d4373bb0da11409ff09c15",
+        "10nn": 0.19043688917264717,
+        "distance_from_anchor": 0.26529192092982024
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\GC10-DET\\images\\24d13243140ebf23b2f862859c261420d353b5d3f9e27379a942c1e98ca3e044.jpg",
+        "id": "24d13243140ebf23b2f862859c261420d353b5d3f9e27379a942c1e98ca3e044",
+        "10nn": 0.1760238154852692,
+        "distance_from_anchor": 0.31835060299108897
+      }
+    ]
+  },
+  {
+    "dataset": "NEU-DET",
+    "class": "crazing",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\99ba6b0e275aa6d0a8bfd4a8806eb4c95b0a6b9aaaaa772109739b27dae66c62.jpg",
+        "id": "99ba6b0e275aa6d0a8bfd4a8806eb4c95b0a6b9aaaaa772109739b27dae66c62",
+        "10nn": 0.1749562614560163,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\377cbea3bca2d3b8f658150766665f97f356a9df63c79cd9fe30d2fa7377fb59.jpg",
+        "id": "377cbea3bca2d3b8f658150766665f97f356a9df63c79cd9fe30d2fa7377fb59",
+        "10nn": 0.09790176056739845,
+        "distance_from_anchor": 0.13089028297501049
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\b5ec89476e4f35449b106d990faa031cff1033f7d1be5c5893e8dc61eb8f312b.jpg",
+        "id": "b5ec89476e4f35449b106d990faa031cff1033f7d1be5c5893e8dc61eb8f312b",
+        "10nn": 0.11290537060710988,
+        "distance_from_anchor": 0.275345628742484
+      }
+    ]
+  },
+  {
+    "dataset": "NEU-DET",
+    "class": "rolled-in_scale",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\3198f456e96f9639c4723d9c11f00bcc32fc43a26243a238047ff90860d5c485.jpg",
+        "id": "3198f456e96f9639c4723d9c11f00bcc32fc43a26243a238047ff90860d5c485",
+        "10nn": 0.17413228746331416,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\97dd4d63f117014a55e41a990f3762dffbe3c57d2e5ad8d0375f7041c2957d3d.jpg",
+        "id": "97dd4d63f117014a55e41a990f3762dffbe3c57d2e5ad8d0375f7041c2957d3d",
+        "10nn": 0.15263540331545994,
+        "distance_from_anchor": 0.12474105381661882
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\72c9eca4aa47616e3c383e077165f8d8eb66bb1a95a0595202ddb443c2036b15.jpg",
+        "id": "72c9eca4aa47616e3c383e077165f8d8eb66bb1a95a0595202ddb443c2036b15",
+        "10nn": 0.09524793016269102,
+        "distance_from_anchor": 0.3463031531934213
+      }
+    ]
+  },
+  {
+    "dataset": "NEU-DET",
+    "class": "scratches",
+    "items": [
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\d8e12721f77c006dd03d46756c2ba90292048043e288c506d152640858ddfc25.jpg",
+        "id": "d8e12721f77c006dd03d46756c2ba90292048043e288c506d152640858ddfc25",
+        "10nn": 0.34569342567608113,
+        "distance_from_anchor": 0
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\f9c15a8925ff25b780a4bd957e3ff82e556b783a60438ac3023993b5a5757a23.jpg",
+        "id": "f9c15a8925ff25b780a4bd957e3ff82e556b783a60438ac3023993b5a5757a23",
+        "10nn": 0.23273539578564809,
+        "distance_from_anchor": 0.19982300992918156
+      },
+      {
+        "image": "{WORKSPACE}\\research_extensions\\runpod_local_final_20261027_01\\server_snapshot\\runpod_200e_5seed_blackwell_entropy04\\data\\NEU-DET\\images\\b30c723969c77489dc317aca7901c9f1de2824a65c5ec136c5a6600ae5670ba7.jpg",
+        "id": "b30c723969c77489dc317aca7901c9f1de2824a65c5ec136c5a6600ae5670ba7",
+        "10nn": 0.14975885256513638,
+        "distance_from_anchor": 0.4413872339129459
+      }
+    ]
+  }
+]

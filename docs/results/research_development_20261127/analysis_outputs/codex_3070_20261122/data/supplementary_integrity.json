@@ -1,0 +1,8 @@
+{
+  "new_receipt_and_patch_files_unchanged": true,
+  "original_post_analysis_integrity": true,
+  "receipt_audit_pass": true,
+  "Random_R0_replay_pass": true,
+  "metric_summary_match": true,
+  "all_five_reports_present": true
+}

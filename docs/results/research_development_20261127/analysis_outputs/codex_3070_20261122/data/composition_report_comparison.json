@@ -1,0 +1,962 @@
+[
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "punching_hole",
+    "direct_GT_counts": [
+      69,
+      82,
+      86,
+      81,
+      91
+    ],
+    "old_report_counts": [
+      69,
+      82,
+      86,
+      81,
+      91
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "welding_line",
+    "direct_GT_counts": [
+      114,
+      130,
+      132,
+      123,
+      135
+    ],
+    "old_report_counts": [
+      114,
+      130,
+      132,
+      123,
+      135
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "crescent_gap",
+    "direct_GT_counts": [
+      66,
+      61,
+      69,
+      74,
+      68
+    ],
+    "old_report_counts": [
+      66,
+      61,
+      69,
+      74,
+      68
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "water_spot",
+    "direct_GT_counts": [
+      79,
+      71,
+      70,
+      70,
+      72
+    ],
+    "old_report_counts": [
+      79,
+      71,
+      70,
+      70,
+      72
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "oil_spot",
+    "direct_GT_counts": [
+      69,
+      63,
+      51,
+      55,
+      50
+    ],
+    "old_report_counts": [
+      69,
+      63,
+      51,
+      55,
+      50
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "silk_spot",
+    "direct_GT_counts": [
+      192,
+      176,
+      178,
+      184,
+      190
+    ],
+    "old_report_counts": [
+      192,
+      176,
+      178,
+      184,
+      190
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      43,
+      51,
+      49,
+      47,
+      51
+    ],
+    "old_report_counts": [
+      43,
+      51,
+      49,
+      47,
+      51
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "rolled_pit",
+    "direct_GT_counts": [
+      10,
+      12,
+      14,
+      8,
+      13
+    ],
+    "old_report_counts": [
+      10,
+      12,
+      14,
+      8,
+      13
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "crease",
+    "direct_GT_counts": [
+      11,
+      18,
+      13,
+      20,
+      10
+    ],
+    "old_report_counts": [
+      11,
+      18,
+      13,
+      20,
+      10
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Random",
+    "class": "waist_folding",
+    "direct_GT_counts": [
+      36,
+      36,
+      36,
+      38,
+      30
+    ],
+    "old_report_counts": [
+      36,
+      36,
+      36,
+      38,
+      30
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "punching_hole",
+    "direct_GT_counts": [
+      116,
+      122,
+      115,
+      117,
+      120
+    ],
+    "old_report_counts": [
+      116,
+      122,
+      115,
+      117,
+      120
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "welding_line",
+    "direct_GT_counts": [
+      194,
+      199,
+      195,
+      197,
+      197
+    ],
+    "old_report_counts": [
+      194,
+      199,
+      195,
+      197,
+      197
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "crescent_gap",
+    "direct_GT_counts": [
+      98,
+      102,
+      103,
+      98,
+      104
+    ],
+    "old_report_counts": [
+      98,
+      102,
+      103,
+      98,
+      104
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "water_spot",
+    "direct_GT_counts": [
+      89,
+      90,
+      79,
+      90,
+      87
+    ],
+    "old_report_counts": [
+      89,
+      90,
+      79,
+      90,
+      87
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "oil_spot",
+    "direct_GT_counts": [
+      74,
+      76,
+      79,
+      72,
+      77
+    ],
+    "old_report_counts": [
+      74,
+      76,
+      79,
+      72,
+      77
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "silk_spot",
+    "direct_GT_counts": [
+      94,
+      87,
+      91,
+      90,
+      84
+    ],
+    "old_report_counts": [
+      94,
+      87,
+      91,
+      90,
+      84
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      30,
+      23,
+      28,
+      26,
+      28
+    ],
+    "old_report_counts": [
+      30,
+      23,
+      28,
+      26,
+      28
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "rolled_pit",
+    "direct_GT_counts": [
+      24,
+      22,
+      25,
+      26,
+      25
+    ],
+    "old_report_counts": [
+      24,
+      22,
+      25,
+      26,
+      25
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "crease",
+    "direct_GT_counts": [
+      28,
+      28,
+      26,
+      27,
+      28
+    ],
+    "old_report_counts": [
+      28,
+      28,
+      26,
+      27,
+      28
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "waist_folding",
+    "direct_GT_counts": [
+      20,
+      20,
+      21,
+      23,
+      19
+    ],
+    "old_report_counts": [
+      20,
+      20,
+      21,
+      23,
+      19
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "punching_hole",
+    "direct_GT_counts": [
+      71,
+      80,
+      58,
+      72,
+      74
+    ],
+    "old_report_counts": [
+      71,
+      80,
+      58,
+      72,
+      74
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "welding_line",
+    "direct_GT_counts": [
+      107,
+      127,
+      96,
+      95,
+      110
+    ],
+    "old_report_counts": [
+      107,
+      127,
+      96,
+      95,
+      110
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "crescent_gap",
+    "direct_GT_counts": [
+      58,
+      76,
+      48,
+      54,
+      56
+    ],
+    "old_report_counts": [
+      58,
+      76,
+      48,
+      54,
+      56
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "water_spot",
+    "direct_GT_counts": [
+      98,
+      88,
+      106,
+      119,
+      115
+    ],
+    "old_report_counts": [
+      98,
+      88,
+      106,
+      119,
+      115
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "oil_spot",
+    "direct_GT_counts": [
+      106,
+      91,
+      106,
+      102,
+      98
+    ],
+    "old_report_counts": [
+      106,
+      91,
+      106,
+      102,
+      98
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "silk_spot",
+    "direct_GT_counts": [
+      105,
+      105,
+      122,
+      102,
+      91
+    ],
+    "old_report_counts": [
+      105,
+      105,
+      122,
+      102,
+      91
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      81,
+      79,
+      97,
+      95,
+      91
+    ],
+    "old_report_counts": [
+      81,
+      79,
+      97,
+      95,
+      91
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "rolled_pit",
+    "direct_GT_counts": [
+      21,
+      22,
+      22,
+      14,
+      16
+    ],
+    "old_report_counts": [
+      21,
+      22,
+      22,
+      14,
+      16
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "crease",
+    "direct_GT_counts": [
+      27,
+      20,
+      16,
+      18,
+      22
+    ],
+    "old_report_counts": [
+      27,
+      20,
+      16,
+      18,
+      22
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "GC10-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "waist_folding",
+    "direct_GT_counts": [
+      25,
+      21,
+      17,
+      9,
+      19
+    ],
+    "old_report_counts": [
+      25,
+      21,
+      17,
+      9,
+      19
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "crazing",
+    "direct_GT_counts": [
+      71,
+      81,
+      75,
+      73,
+      78
+    ],
+    "old_report_counts": [
+      71,
+      81,
+      75,
+      73,
+      78
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      96,
+      76,
+      99,
+      98,
+      96
+    ],
+    "old_report_counts": [
+      96,
+      76,
+      99,
+      98,
+      96
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "patches",
+    "direct_GT_counts": [
+      82,
+      86,
+      81,
+      89,
+      73
+    ],
+    "old_report_counts": [
+      82,
+      86,
+      81,
+      89,
+      73
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "pitted_surface",
+    "direct_GT_counts": [
+      70,
+      78,
+      71,
+      78,
+      77
+    ],
+    "old_report_counts": [
+      70,
+      78,
+      71,
+      78,
+      77
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "rolled-in_scale",
+    "direct_GT_counts": [
+      77,
+      79,
+      70,
+      68,
+      77
+    ],
+    "old_report_counts": [
+      77,
+      79,
+      70,
+      68,
+      77
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Random",
+    "class": "scratches",
+    "direct_GT_counts": [
+      76,
+      66,
+      76,
+      71,
+      66
+    ],
+    "old_report_counts": [
+      76,
+      66,
+      76,
+      71,
+      66
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "crazing",
+    "direct_GT_counts": [
+      35,
+      33,
+      37,
+      36,
+      30
+    ],
+    "old_report_counts": [
+      35,
+      33,
+      37,
+      36,
+      30
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      111,
+      110,
+      109,
+      110,
+      109
+    ],
+    "old_report_counts": [
+      111,
+      110,
+      109,
+      110,
+      109
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "patches",
+    "direct_GT_counts": [
+      86,
+      94,
+      94,
+      86,
+      86
+    ],
+    "old_report_counts": [
+      86,
+      94,
+      94,
+      86,
+      86
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "pitted_surface",
+    "direct_GT_counts": [
+      107,
+      101,
+      101,
+      108,
+      106
+    ],
+    "old_report_counts": [
+      107,
+      101,
+      101,
+      108,
+      106
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "rolled-in_scale",
+    "direct_GT_counts": [
+      27,
+      29,
+      29,
+      28,
+      34
+    ],
+    "old_report_counts": [
+      27,
+      29,
+      29,
+      28,
+      34
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "DINOv2_S14_F518_FF",
+    "class": "scratches",
+    "direct_GT_counts": [
+      122,
+      122,
+      118,
+      121,
+      122
+    ],
+    "old_report_counts": [
+      122,
+      122,
+      118,
+      121,
+      122
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "crazing",
+    "direct_GT_counts": [
+      43,
+      64,
+      67,
+      62,
+      72
+    ],
+    "old_report_counts": [
+      43,
+      64,
+      67,
+      62,
+      72
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "inclusion",
+    "direct_GT_counts": [
+      109,
+      92,
+      116,
+      116,
+      73
+    ],
+    "old_report_counts": [
+      109,
+      92,
+      116,
+      116,
+      73
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "patches",
+    "direct_GT_counts": [
+      65,
+      95,
+      76,
+      92,
+      70
+    ],
+    "old_report_counts": [
+      65,
+      95,
+      76,
+      92,
+      70
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "pitted_surface",
+    "direct_GT_counts": [
+      84,
+      65,
+      62,
+      63,
+      85
+    ],
+    "old_report_counts": [
+      84,
+      65,
+      62,
+      63,
+      85
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "rolled-in_scale",
+    "direct_GT_counts": [
+      66,
+      85,
+      87,
+      60,
+      73
+    ],
+    "old_report_counts": [
+      66,
+      85,
+      87,
+      60,
+      73
+    ],
+    "exact_equal": true
+  },
+  {
+    "dataset": "NEU-DET",
+    "method": "Entropy_NCS_MEAN_V2",
+    "class": "scratches",
+    "direct_GT_counts": [
+      115,
+      84,
+      81,
+      97,
+      104
+    ],
+    "old_report_counts": [
+      115,
+      84,
+      81,
+      97,
+      104
+    ],
+    "exact_equal": true
+  }
+]

@@ -1,0 +1,640 @@
+{
+  "sealed_rankings_sha256": "88b76e214da37da56663f7f822e9ac6cfc7248f1cafb51072152a8e05cefb3c5",
+  "cpu_only": true,
+  "summary": {
+    "GC10-DET": {
+      "images": 30,
+      "candidate_area_percent": 38.02295918367347,
+      "uniform_area_percent": 25.615263605442173,
+      "median_delta_points": 12.867665816326529,
+      "improved": 20,
+      "unchanged": 0,
+      "worse": 10,
+      "candidate_coverage_percent": 3.3679554246759147,
+      "uniform_coverage_percent": 1.2951176442035695,
+      "class_mean_delta_points": {
+        "crease": 16.0906568877551,
+        "punching_hole": 26.04237882653061,
+        "waist_folding": -4.909948979591835
+      }
+    },
+    "NEU-DET": {
+      "images": 30,
+      "candidate_area_percent": 23.30357142857143,
+      "uniform_area_percent": 33.29137967687075,
+      "median_delta_points": -14.24968112244898,
+      "improved": 6,
+      "unchanged": 0,
+      "worse": 24,
+      "candidate_coverage_percent": 0.30688662315110854,
+      "uniform_coverage_percent": 0.5872881657209952,
+      "class_mean_delta_points": {
+        "crazing": 0.8243622448979618,
+        "rolled-in_scale": -16.9828443877551,
+        "scratches": -13.804942602040814
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "01a830f434cb571155b4fbe368c5102ce2e0a52a20105028d427e1bc9d61430a",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.13514668367346938,
+      "delta": 0.11485331632653062,
+      "candidate_bbox_coverage": 0.026646726939025214,
+      "uniform_bbox_coverage": 0.014404867106247022
+    },
+    {
+      "id": "09b1d1678c2262eb3a980d36005928d6c0661f91e7924609ce2ce40ca73c0f70",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.10167729591836734,
+      "delta": 0.14832270408163267,
+      "candidate_bbox_coverage": 0.03206806282722514,
+      "uniform_bbox_coverage": 0.013042375654450261
+    },
+    {
+      "id": "09afc5960bd689dde78fc8df681ede58ecbefbfffc7d2bda5a9089d1b1f3225c",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.5803571428571428,
+      "uniform_bbox_patch_area_fraction": 0.25194196428571425,
+      "delta": 0.32841517857142855,
+      "candidate_bbox_coverage": 0.029057700290577002,
+      "uniform_bbox_coverage": 0.012614394737682407
+    },
+    {
+      "id": "17955c690d267aa8369026083fd5e1d35b7dce550655d2a06415e01573b1482a",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.1875,
+      "uniform_bbox_patch_area_fraction": 0.1126530612244898,
+      "delta": 0.0748469387755102,
+      "candidate_bbox_coverage": 0.022118567559434248,
+      "uniform_bbox_coverage": 0.013289196509178454
+    },
+    {
+      "id": "04909c24f1255305afc44c4969b6a93bc766eff2b67e2ca2475e942eed9a069c",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.1003125,
+      "delta": -0.1003125,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.013120620620620622
+    },
+    {
+      "id": "29aa95548e9a47fd5d26095987f7fe66aed637817db718454ae819c8da5a8980",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.2461734693877551,
+      "uniform_bbox_patch_area_fraction": 0.06209821428571429,
+      "delta": 0.1840752551020408,
+      "candidate_bbox_coverage": 0.045985227543483435,
+      "uniform_bbox_coverage": 0.011599952346914463
+    },
+    {
+      "id": "0db3ded7e02bb6125f9ba232567f80f5c191b30a26d95fccaeeed337c3893c84",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.875,
+      "uniform_bbox_patch_area_fraction": 0.09408801020408163,
+      "delta": 0.7809119897959184,
+      "candidate_bbox_coverage": 0.11793020457280384,
+      "uniform_bbox_coverage": 0.01268093518996046
+    },
+    {
+      "id": "0db46bba993e13221049e22d8a91ba5120b184be4c4d127dbc3f5161c09a938e",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.7729591836734694,
+      "uniform_bbox_patch_area_fraction": 0.06900510204081634,
+      "delta": 0.703954081632653,
+      "candidate_bbox_coverage": 0.16662084135276325,
+      "uniform_bbox_coverage": 0.014874896893043717
+    },
+    {
+      "id": "0aaee9007da3c2c5fd23a2c2038d4b97cccafcb64289315ff9ddaf3871016314",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.5267857142857143,
+      "uniform_bbox_patch_area_fraction": 0.7066454081632653,
+      "delta": -0.17985969387755096,
+      "candidate_bbox_coverage": 0.00985021942377409,
+      "uniform_bbox_coverage": 0.013213365769891246
+    },
+    {
+      "id": "16f93bd3ccf8f0f210c93c2bb90f361a0fa2a33d0dd2cab1539d2c58c56d69d6",
+      "dataset": "GC10-DET",
+      "class": "punching_hole",
+      "candidate_bbox_patch_area_fraction": 0.6517857142857142,
+      "uniform_bbox_patch_area_fraction": 0.10275510204081632,
+      "delta": 0.5490306122448979,
+      "candidate_bbox_coverage": 0.07812261122152575,
+      "uniform_bbox_coverage": 0.012316159608622534
+    },
+    {
+      "id": "3163c2e079163471b1f14660dc2dc28a7283565b8078f3c96238743a64cc7578",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.0639094387755102,
+      "delta": 0.1860905612244898,
+      "candidate_bbox_coverage": 0.059187679299411135,
+      "uniform_bbox_coverage": 0.015130605465800993
+    },
+    {
+      "id": "6c42e6b67b3e9b7c7c98c9167ccbf8fe7943e7aca41c44ba8bbc77b84c6a240f",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.06313137755102041,
+      "delta": -0.06313137755102041,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.014280150028851702
+    },
+    {
+      "id": "0d221e9533991c388b2c9ca9552022536e0e4e369bd2357abace4437b98d3156",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.04422831632653061,
+      "delta": 0.20577168367346937,
+      "candidate_bbox_coverage": 0.0791919191919192,
+      "uniform_bbox_coverage": 0.01401010101010101
+    },
+    {
+      "id": "1d517a0d029dc971e3a4053e9f841616966f8d3af0b569b4ec8a622e0d6f8ab6",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.3877551020408163,
+      "uniform_bbox_patch_area_fraction": 0.08745535714285715,
+      "delta": 0.3002997448979592,
+      "candidate_bbox_coverage": 0.052319077532054045,
+      "uniform_bbox_coverage": 0.0118001893124516
+    },
+    {
+      "id": "8ea14f94ad8677ff933b3640826189ff8f29b30d58840e80b467375cd2aed314",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.08033482142857143,
+      "delta": 0.04466517857142857,
+      "candidate_bbox_coverage": 0.0175,
+      "uniform_bbox_coverage": 0.011246875000000002
+    },
+    {
+      "id": "b10681dde00e8388e0e6d238a0626b32d9909ce285c033c26f89973f42bd6894",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.5,
+      "uniform_bbox_patch_area_fraction": 0.1270184948979592,
+      "delta": 0.3729815051020408,
+      "candidate_bbox_coverage": 0.0516366989396035,
+      "uniform_bbox_coverage": 0.013117631561614964
+    },
+    {
+      "id": "207e3808f4b7d3ab3c0186ae1236a356374d93c4d7bafb9d984334013d6b4218",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.3392857142857143,
+      "uniform_bbox_patch_area_fraction": 0.0827359693877551,
+      "delta": 0.25654974489795923,
+      "candidate_bbox_coverage": 0.0471589398103005,
+      "uniform_bbox_coverage": 0.011499867033064442
+    },
+    {
+      "id": "358401ec7892962011de6ba5b6b705a2129ff1748cfa26a28a976fa449ab18e9",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.0867984693877551,
+      "delta": -0.0867984693877551,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.012888257575757577
+    },
+    {
+      "id": "71a69b5b631e82dc3d915c6c82911f216202a978b92624636b664c6cd249450b",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.33035714285714285,
+      "uniform_bbox_patch_area_fraction": 0.10270727040816326,
+      "delta": 0.2276498724489796,
+      "candidate_bbox_coverage": 0.03611266034578919,
+      "uniform_bbox_coverage": 0.011227342442833242
+    },
+    {
+      "id": "82cae64d431037c516fb7d8f80bafaf84b35936cdf07ba3ca26c7229d94d4948",
+      "dataset": "GC10-DET",
+      "class": "crease",
+      "candidate_bbox_patch_area_fraction": 0.375,
+      "uniform_bbox_patch_area_fraction": 0.21001275510204084,
+      "delta": 0.16498724489795916,
+      "candidate_bbox_coverage": 0.022843822843822848,
+      "uniform_bbox_coverage": 0.012793317793317795
+    },
+    {
+      "id": "14cbe73579adf83b8e51984f578b73497e438f168ad293b6eaafe5266390faa1",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.24107142857142855,
+      "uniform_bbox_patch_area_fraction": 0.22512117346938773,
+      "delta": 0.015950255102040817,
+      "candidate_bbox_coverage": 0.014388489208633093,
+      "uniform_bbox_coverage": 0.013436488904114802
+    },
+    {
+      "id": "66ef6b743b7cfe8eecea5eabb9889cb13b4b5dfe823b9a1429f026725fc17c62",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.375,
+      "uniform_bbox_patch_area_fraction": 0.31413265306122445,
+      "delta": 0.060867346938775546,
+      "candidate_bbox_coverage": 0.015588547189819725,
+      "uniform_bbox_coverage": 0.01305832449628844
+    },
+    {
+      "id": "607097e42377c5719405f351f4c9c175956f2eaf787fb70bedbad5b21e53a879",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.4678125,
+      "delta": -0.21781250000000002,
+      "candidate_bbox_coverage": 0.006887584777032013,
+      "uniform_bbox_coverage": 0.012888393014021154
+    },
+    {
+      "id": "853687d1002759e3cabc6fce46488e6ef289737218eceb6cf14f896337ba4a13",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.3125,
+      "uniform_bbox_patch_area_fraction": 0.5683864795918367,
+      "delta": -0.25588647959183675,
+      "candidate_bbox_coverage": 0.00713755080042534,
+      "uniform_bbox_coverage": 0.012982039591557297
+    },
+    {
+      "id": "6598aed0ef10e0fb97d8987077cad0bcba57a458e7dbc0cdce1be9488c22f313",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.5892857142857143,
+      "uniform_bbox_patch_area_fraction": 0.6698660714285714,
+      "delta": -0.08058035714285705,
+      "candidate_bbox_coverage": 0.011244158878504674,
+      "uniform_bbox_coverage": 0.012781712422118379
+    },
+    {
+      "id": "6c1f824c12772ae010f9bbdb967e32e000c498eb73d2133e132f6eecfd00b7fb",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.375,
+      "uniform_bbox_patch_area_fraction": 0.44117984693877543,
+      "delta": -0.06617984693877543,
+      "candidate_bbox_coverage": 0.010831721470019344,
+      "uniform_bbox_coverage": 0.012743299253937555
+    },
+    {
+      "id": "2bbbbacbcb28db201c9b4664df5c2f978549ecabc140f7c7e1df178f2e1d85fc",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.875,
+      "uniform_bbox_patch_area_fraction": 0.5943303571428572,
+      "delta": 0.2806696428571428,
+      "candidate_bbox_coverage": 0.018595825426944972,
+      "uniform_bbox_coverage": 0.012630929791271346
+    },
+    {
+      "id": "58ae77f3a1565bef886d7324628fad8c17328c2f95d2262a305673589bf4a9a1",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 1.0,
+      "uniform_bbox_patch_area_fraction": 0.8575,
+      "delta": 0.14249999999999996,
+      "candidate_bbox_coverage": 0.014893617021276596,
+      "uniform_bbox_coverage": 0.012771276595744683
+    },
+    {
+      "id": "2a23d14bdedd4f226ea4095243ec1fabbc563eb610919ed0b7e8ceb6af42da61",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.3660714285714286,
+      "uniform_bbox_patch_area_fraction": 0.36984375,
+      "delta": -0.0037723214285714235,
+      "candidate_bbox_coverage": 0.013234649881257063,
+      "uniform_bbox_coverage": 0.013371031334301724
+    },
+    {
+      "id": "58008b743fd5d802cad929c5135461501728200188d4373bb0da11409ff09c15",
+      "dataset": "GC10-DET",
+      "class": "waist_folding",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.491750637755102,
+      "delta": -0.366750637755102,
+      "candidate_bbox_coverage": 0.003233523055349336,
+      "uniform_bbox_coverage": 0.012720696197310899
+    },
+    {
+      "id": "031f6fb24f4c6ba96982a21119e154d31ee3e1af7445996ac8ae85edc27088e8",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.1638392857142857,
+      "delta": -0.03883928571428569,
+      "candidate_bbox_coverage": 0.004451510333863275,
+      "uniform_bbox_coverage": 0.0058346581875993635
+    },
+    {
+      "id": "155ca27dfd79c2fe28af8c111bc43bebb8af5996b1bd406d022248775167ac48",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.26841198979591835,
+      "delta": -0.14341198979591835,
+      "candidate_bbox_coverage": 0.0026038207083455113,
+      "uniform_bbox_coverage": 0.005591173579190691
+    },
+    {
+      "id": "05a9e4338053719216a875709992d48c668e3a78ad4fb59980f5d3dd9012e016",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.3125,
+      "uniform_bbox_patch_area_fraction": 0.4396205357142857,
+      "delta": -0.12712053571428572,
+      "candidate_bbox_coverage": 0.004164577295404516,
+      "uniform_bbox_coverage": 0.0058586678452137095
+    },
+    {
+      "id": "0ba3f002d6bf121acc61329fb4030b6bc2d31fd4d725c8f11aab2103adb741a1",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.26620854591836735,
+      "delta": -0.26620854591836735,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.005834300090851912
+    },
+    {
+      "id": "004e9b16ad06cfdcde05e03cf960b0d1cf8273b9742a45400a841bc45961ae52",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.017857142857142856,
+      "uniform_bbox_patch_area_fraction": 0.22704719387755098,
+      "delta": -0.20919005102040814,
+      "candidate_bbox_coverage": 0.0004742145820983995,
+      "uniform_bbox_coverage": 0.0060294690490304
+    },
+    {
+      "id": "105e9099d59088455f4cbbb021c763299a0c606d43706d2e4e6b35944ac039c6",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.375,
+      "uniform_bbox_patch_area_fraction": 0.3165688775510204,
+      "delta": 0.05843112244897958,
+      "candidate_bbox_coverage": 0.0071175238763874936,
+      "uniform_bbox_coverage": 0.006008497451974871
+    },
+    {
+      "id": "0882841222793a6c5009b01c61a42bdbb51c50d819c037a43b77438926894a97",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.18385841836734693,
+      "delta": -0.18385841836734693,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.005940082006057735
+    },
+    {
+      "id": "124a24d73ea065a624c3a431ed2c09a5d7a47048ef0e5e9315d675eb9d1dba86",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.15947066326530612,
+      "delta": -0.15947066326530612,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.005921146104664929
+    },
+    {
+      "id": "12ccd7b5eab169d55652294ae837ad853d8b7b3618550f4f4b1dfabf1a2f7ee9",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.08441326530612243,
+      "delta": -0.08441326530612243,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.005977239884393063
+    },
+    {
+      "id": "1741b204e783897007e06cec710081711c354c222f304bdf730121d433e9c267",
+      "dataset": "NEU-DET",
+      "class": "scratches",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.2264126275510204,
+      "delta": -0.2264126275510204,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.006591073649815272
+    },
+    {
+      "id": "0aceb67312bcb15792c9cd99f29ddd59ecbf93675b62570997b612ace38ff6ef",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.39158163265306123,
+      "delta": -0.14158163265306123,
+      "candidate_bbox_coverage": 0.0037953603655938965,
+      "uniform_bbox_coverage": 0.005944773633863908
+    },
+    {
+      "id": "139d1ab08ee8728f572d8045b7a948daeb712a323a297030a207305050347038",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.09361926020408162,
+      "delta": -0.09361926020408162,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.006174083109017495
+    },
+    {
+      "id": "09a59068efe01e0bc141682a0f19e04562a82acd889dfadc28c3397f239532a0",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.11814413265306122,
+      "delta": -0.11814413265306122,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.0062698842482908
+    },
+    {
+      "id": "4e9484411ed39900ba3b3e6d0538883aa787fa370072576dfe37b3bd2d4a1dde",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.07142857142857142,
+      "uniform_bbox_patch_area_fraction": 0.2632334183673469,
+      "delta": -0.1918048469387755,
+      "candidate_bbox_coverage": 0.0016204172574437916,
+      "uniform_bbox_coverage": 0.005971671634017187
+    },
+    {
+      "id": "0005d724d53f3beddc09f48d35e85ee2feaed63b82ad3f72dd53048846c259b0",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.36859056122448974,
+      "delta": -0.24359056122448974,
+      "candidate_bbox_coverage": 0.001965503409546731,
+      "uniform_bbox_coverage": 0.005795728038507824
+    },
+    {
+      "id": "4d5476ca9c9241039130a9f9104b6b595d8a996428095b9fea56aacdc274603f",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.125,
+      "uniform_bbox_patch_area_fraction": 0.38737563775510203,
+      "delta": -0.26237563775510203,
+      "candidate_bbox_coverage": 0.001854831077883978,
+      "uniform_bbox_coverage": 0.005748130973786315
+    },
+    {
+      "id": "1bdcc9cd73781d33390df7c0369b6d5229b790b9c4af8e63d91c75846b3f3046",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.2142857142857143,
+      "uniform_bbox_patch_area_fraction": 0.30053252551020404,
+      "delta": -0.08624681122448974,
+      "candidate_bbox_coverage": 0.004135333718969613,
+      "uniform_bbox_coverage": 0.005799744003150729
+    },
+    {
+      "id": "982b73ca98ae9b7ed5606d7c818bf47145e8cdd0788c38bd37346219f14a4ba1",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.1878029336734694,
+      "delta": -0.1878029336734694,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.0053963788964430355
+    },
+    {
+      "id": "3198f456e96f9639c4723d9c11f00bcc32fc43a26243a238047ff90860d5c485",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.0,
+      "uniform_bbox_patch_area_fraction": 0.15158801020408164,
+      "delta": -0.15158801020408164,
+      "candidate_bbox_coverage": 0.0,
+      "uniform_bbox_coverage": 0.005784619128741787
+    },
+    {
+      "id": "97dd4d63f117014a55e41a990f3762dffbe3c57d2e5ad8d0375f7041c2957d3d",
+      "dataset": "NEU-DET",
+      "class": "rolled-in_scale",
+      "candidate_bbox_patch_area_fraction": 0.14285714285714285,
+      "uniform_bbox_patch_area_fraction": 0.3643877551020408,
+      "delta": -0.22153061224489795,
+      "candidate_bbox_coverage": 0.0023495353374310348,
+      "uniform_bbox_coverage": 0.005992993349975875
+    },
+    {
+      "id": "06cf58a32f94eadee78bdc65c7ea70e01ba99158f0759a4c4473740ad26a18a1",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.6785714285714286,
+      "uniform_bbox_patch_area_fraction": 0.7695663265306123,
+      "delta": -0.0909948979591837,
+      "candidate_bbox_coverage": 0.0051125825268843045,
+      "uniform_bbox_coverage": 0.005798168311598451
+    },
+    {
+      "id": "18ed37bc109a2fa94d0743f7e7e7b7e3f5d199ce1a0df35dc82d155b358c8ea5",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.2142857142857143,
+      "uniform_bbox_patch_area_fraction": 0.3882206632653062,
+      "delta": -0.17393494897959189,
+      "candidate_bbox_coverage": 0.0031237216912721726,
+      "uniform_bbox_coverage": 0.005659235431928897
+    },
+    {
+      "id": "1ed636779f0ee51e413e4b7b338f643ef89898378d3bb70445cadfbc7a75a2be",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.75,
+      "uniform_bbox_patch_area_fraction": 0.5552774234693877,
+      "delta": 0.1947225765306123,
+      "candidate_bbox_coverage": 0.007812188608553548,
+      "uniform_bbox_coverage": 0.005783909282952687
+    },
+    {
+      "id": "2efcfb725c7c71f04667711b8a14a3624d1654c38cbd9b928a5468b0a5f11493",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.75,
+      "uniform_bbox_patch_area_fraction": 0.7832971938775509,
+      "delta": -0.033297193877550924,
+      "candidate_bbox_coverage": 0.005722572043094472,
+      "uniform_bbox_coverage": 0.005976632830824031
+    },
+    {
+      "id": "1de6c0a8d82cc9412bf04c87352241302eaa37eba654b4e2d076b424dba7b17f",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.7321428571428572,
+      "uniform_bbox_patch_area_fraction": 0.3960267857142857,
+      "delta": 0.33611607142857153,
+      "candidate_bbox_coverage": 0.010572070578701147,
+      "uniform_bbox_coverage": 0.0057185876892474315
+    },
+    {
+      "id": "581c5aa3aa8db8aa3e63b23830bfc4401bb9ee01e1b39505bd71c232eaeb6ac9",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.375,
+      "uniform_bbox_patch_area_fraction": 0.3462404336734694,
+      "delta": 0.028759566326530595,
+      "candidate_bbox_coverage": 0.005865746236644952,
+      "uniform_bbox_coverage": 0.005415889388785251
+    },
+    {
+      "id": "0e3da4186c3c0643a00ebb8405011357fd994f2c14caf8ec0f1ca2a2fc06ac92",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.026785714285714284,
+      "uniform_bbox_patch_area_fraction": 0.19948341836734693,
+      "delta": -0.17269770408163265,
+      "candidate_bbox_coverage": 0.0007787295583490932,
+      "uniform_bbox_coverage": 0.005799495679905068
+    },
+    {
+      "id": "10cb6aa2d0335dea676e5f0197f14d5e30a649e87bde4359aeae946a3feb53c2",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.25,
+      "uniform_bbox_patch_area_fraction": 0.5823022959183674,
+      "delta": -0.33230229591836735,
+      "candidate_bbox_coverage": 0.0025105835185315647,
+      "uniform_bbox_coverage": 0.005847674187742973
+    },
+    {
+      "id": "0f62a81afd6fb6e95bac587616aa87253cf9b2b86896cbaac530ace38d93d135",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 0.33035714285714285,
+      "uniform_bbox_patch_area_fraction": 0.2280612244897959,
+      "delta": 0.10229591836734694,
+      "candidate_bbox_coverage": 0.008435245648032047,
+      "uniform_bbox_coverage": 0.005823250663583515
+    },
+    {
+      "id": "18ee00e5cc7973c1776ace71bd6e7bb54e28aee6727b2138cd4c8f00fdf81e54",
+      "dataset": "NEU-DET",
+      "class": "crazing",
+      "candidate_bbox_patch_area_fraction": 1.0,
+      "uniform_bbox_patch_area_fraction": 0.7762308673469387,
+      "delta": 0.2237691326530613,
+      "candidate_bbox_coverage": 0.007599918572301011,
+      "uniform_bbox_coverage": 0.005899291385143322
+    }
+  ]
+}

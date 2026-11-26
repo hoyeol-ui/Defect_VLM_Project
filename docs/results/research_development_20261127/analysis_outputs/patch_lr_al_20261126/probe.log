@@ -1,0 +1,59 @@
+Creating new Ultralytics Settings v0.0.6 file  
+View Ultralytics Settings with 'yolo settings' or at '{WORKSPACE}\analysis_outputs\patch_lr_al_20261126\config\probe\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 229, in run_module
+  File "<frozen runpy>", line 88, in _run_code
+  File "{WORKSPACE}\analysis_outputs/patch_lr_al_20261126\response_probe.py", line 118, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "{WORKSPACE}\analysis_outputs/patch_lr_al_20261126\response_probe.py", line 116, in main
+    for which in ("control","treated"):paired_update(ds,which,steps,root,pt,lookup)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\analysis_outputs/patch_lr_al_20261126\response_probe.py", line 65, in paired_update
+    loss,parts=model(batch)
+               ^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\nn\tasks.py", line 153, in forward
+    return self.loss(x, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\nn\tasks.py", line 347, in loss
+    return self.criterion(preds, batch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\loss.py", line 1194, in __call__
+    loss_one2many = self.one2many.loss(one2many, batch)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\loss.py", line 481, in loss
+    loss, loss_detach = self.get_assigned_targets_and_loss(preds, batch)[1:]
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\loss.py", line 424, in get_assigned_targets_and_loss
+    _, target_bboxes, target_scores, fg_mask, target_gt_idx = self.assigner(
+                                                              ^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\tal.py", line 98, in forward
+    return self._forward(pd_scores, pd_bboxes, anc_points, gt_labels, gt_bboxes, mask_gt)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\tal.py", line 126, in _forward
+    mask_pos, align_metric, overlaps = self.get_pos_mask(
+                                       ^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\tal.py", line 162, in get_pos_mask
+    mask_in_gts = self.select_candidates_in_gts(anc_points, gt_bboxes, mask_gt)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "{WORKSPACE}\Defect_VLM_Project\.venv\Lib\site-packages\ultralytics\utils\tal.py", line 317, in select_candidates_in_gts
+    bbox_deltas = torch.cat((xy_centers[None] - lt, rb - xy_centers[None]), dim=2).view(bs, n_boxes, n_anchors, -1)
+                             ~~~~~~~~~~~~~~~~~^~~~
+RuntimeError: Expected all tensors to be on the same device, but found at least two devices, cuda:0 and cpu!

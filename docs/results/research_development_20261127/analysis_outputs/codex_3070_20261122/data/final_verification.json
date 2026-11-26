@@ -1,0 +1,23 @@
+{
+  "sources_rehashed": 6353,
+  "changed_sources": [],
+  "git": {
+    "{WORKSPACE}\\Defect_VLM_Project": {
+      "status_unchanged": true,
+      "HEAD_unchanged": true
+    },
+    "{WORKSPACE}\\research_extensions\\github_runpod_170_final_20261027": {
+      "status_unchanged": true,
+      "HEAD_unchanged": true
+    }
+  },
+  "top_level_reports": [
+    "00_요약.md",
+    "01_원본파일_확보현황.md",
+    "02_수치_대조.md",
+    "03_원인분석.md",
+    "04_최소추가검증_제안.md"
+  ],
+  "missing_report_links": [],
+  "no_training_inference_network_or_new_embeddings": true
+}

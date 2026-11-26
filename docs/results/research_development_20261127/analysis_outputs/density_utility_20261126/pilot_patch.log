@@ -1,0 +1,873 @@
+New https://pypi.org/project/ultralytics/8.4.219 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.4.90  Python-3.11.9 torch-2.12.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=False, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=True, cutmix=0.0, data={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\data.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dis=6.0, distill_model=None, dnn=False, dropout=0.0, dynamic=False, embed=None, end2end=None, epochs=8, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=0.7, keras=False, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\yolo26s.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=fit, nbs=64, nms=False, opset=None, optimize=False, optimizer=SGD, overlap_mask=True, patience=200, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\fit, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=2026102501, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+Overriding model.yaml nc=80 with nc=10
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    939604  ultralytics.nn.modules.head.Detect           [10, 1, True, [128, 256, 512]]
+YOLO26s summary: 260 layers, 9,955,604 parameters, 9,955,604 gradients, 22.5 GFLOPs
+
+Transferred 696/708 items from pretrained weights
+[34m[1mtrain: [0mFast image access  (ping: 0.10.0 ms, read: 1476.9230.6 MB/s, size: 385.7 KB)
+
+[K[34m[1mtrain: [0mScanning {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\train\labels... 170 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 170/170 1.9Kit/s 0.1s
+[34m[1mtrain: [0mNew cache created: {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\train\labels.cache
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 1441.8459.2 MB/s, size: 406.3 KB)
+
+[K[34m[1mval: [0mScanning {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\valid\labels.cache... 344 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 344/344  0.0s
+[34m[1moptimizer:[0m SGD(lr=0.01, momentum=0.937) with parameter groups 114 weight(decay=0.0), 126 weight(decay=0.0005), 126 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to [1m{WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\fit[0m
+Starting training for 8 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        1/8      4.13G      1.983      19.31    0.02615         23        640: 0% ──────────── 0/22  1.2s
+[K        1/8      4.21G       2.07      18.64    0.02368         27        640: 4% ╸─────────── 1/22 1.5s/it 1.6s<30.6s
+[K        1/8      4.21G      2.267      18.74    0.02503         30        640: 9% ━─────────── 2/22 1.2it/s 2.0s<16.7s
+[K        1/8      4.21G      2.322      19.02    0.02617         25        640: 13% ━╸────────── 3/22 1.6it/s 2.4s<12.0s
+[K        1/8      4.21G      2.329      19.93    0.02512         19        640: 18% ━━────────── 4/22 1.9it/s 2.8s<9.5s
+[K        1/8      4.21G      2.332      19.84    0.02468         23        640: 22% ━━╸───────── 5/22 2.0it/s 3.2s<8.5s
+[K        1/8      4.21G       2.39      19.83    0.02524         24        640: 27% ━━━───────── 6/22 2.1it/s 3.7s<7.6s
+[K        1/8      4.21G      2.407      19.51    0.02587         23        640: 31% ━━━╸──────── 7/22 2.2it/s 4.1s<6.7s
+[K        1/8      4.21G      2.432      18.93    0.02523         28        640: 36% ━━━━──────── 8/22 2.3it/s 4.4s<6.0s
+[K        1/8      4.21G      2.457      18.51    0.02494         28        640: 40% ━━━━╸─────── 9/22 2.4it/s 4.9s<5.5s
+[K        1/8      4.21G      2.466      18.58    0.02535         19        640: 45% ━━━━━─────── 10/22 2.5it/s 5.2s<4.8s
+[K        1/8      4.21G      2.466      18.06    0.02473         33        640: 50% ━━━━━━────── 11/22 2.5it/s 5.6s<4.5s
+[K        1/8      4.21G      2.462      17.67     0.0245         27        640: 54% ━━━━━━╸───── 12/22 2.5it/s 6.0s<4.0s
+[K        1/8      4.23G      2.456      17.19    0.02402         33        640: 59% ━━━━━━━───── 13/22 2.5it/s 6.4s<3.6s
+[K        1/8      4.23G       2.48      16.94    0.02427         26        640: 63% ━━━━━━━╸──── 14/22 2.6it/s 6.8s<3.1s
+[K        1/8      4.23G      2.467      16.66    0.02446         26        640: 68% ━━━━━━━━──── 15/22 2.5it/s 7.2s<2.7s
+[K        1/8      4.23G      2.458      16.43    0.02435         23        640: 72% ━━━━━━━━╸─── 16/22 2.6it/s 7.6s<2.3s
+[K        1/8      4.23G      2.465      16.24    0.02501         22        640: 77% ━━━━━━━━━─── 17/22 2.5it/s 8.0s<2.0s
+[K        1/8      4.23G      2.474      15.94    0.02477         33        640: 81% ━━━━━━━━━╸── 18/22 2.6it/s 8.4s<1.6s
+[K        1/8      4.23G      2.496      15.68    0.02494         30        640: 86% ━━━━━━━━━━── 19/22 2.5it/s 8.8s<1.2s
+[K        1/8      4.23G      2.516      15.38     0.0249         38        640: 90% ━━━━━━━━━━╸─ 20/22 2.6it/s 9.1s<0.8s
+[K        1/8       4.3G       2.51      15.21    0.02449          6        640: 95% ━━━━━━━━━━━─ 21/22 2.7it/s 9.5s<0.4s
+[K        1/8       4.3G       2.51      15.21    0.02449          6        640: 100% ━━━━━━━━━━━━ 22/22 2.3it/s 9.5s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.0it/s 0.3s<20.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.0it/s 0.5s<10.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.6it/s 0.8s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.1it/s 1.0s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.4it/s 1.3s<5.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.6it/s 1.5s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.7it/s 1.7s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.8it/s 2.0s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.9it/s 2.3s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.7it/s 2.5s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.8it/s 2.8s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.7it/s 3.1s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.7it/s 3.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.7it/s 3.6s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.7it/s 3.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.7it/s 4.2s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.7it/s 4.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.8it/s 4.7s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.8it/s 4.9s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.9it/s 5.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.9it/s 5.4s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 3.9it/s 5.7s
+                   all        344        545    0.00112     0.0528    0.00112   0.000668
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        2/8      4.18G      2.682       9.98    0.03251         27        640: 0% ──────────── 0/22  0.5s
+[K        2/8       4.2G      2.742      10.25    0.02783         25        640: 4% ╸─────────── 1/22 1.2s/it 0.8s<24.2s
+[K        2/8       4.2G      2.728      10.18    0.02507         28        640: 9% ━─────────── 2/22 1.4it/s 1.2s<14.3s
+[K        2/8       4.2G      2.698       9.55    0.02529         38        640: 13% ━╸────────── 3/22 1.9it/s 1.5s<10.0s
+[K        2/8       4.2G      2.672      9.264    0.02432         32        640: 18% ━━────────── 4/22 2.1it/s 1.9s<8.4s
+[K        2/8       4.2G      2.628       9.49    0.02515         22        640: 22% ━━╸───────── 5/22 2.3it/s 2.3s<7.5s
+[K        2/8       4.2G       2.57      9.261    0.02415         29        640: 27% ━━━───────── 6/22 2.4it/s 2.6s<6.7s
+[K        2/8       4.2G      2.621      9.199    0.02438         29        640: 31% ━━━╸──────── 7/22 2.6it/s 3.0s<5.8s
+[K        2/8       4.2G      2.566      9.111    0.02403         25        640: 36% ━━━━──────── 8/22 2.5it/s 3.4s<5.5s
+[K        2/8       4.2G      2.508      9.112    0.02349         18        640: 40% ━━━━╸─────── 9/22 2.6it/s 3.7s<5.0s
+[K        2/8       4.2G       2.52      9.052    0.02351         25        640: 45% ━━━━━─────── 10/22 2.6it/s 4.1s<4.6s
+[K        2/8       4.2G      2.493      8.991    0.02337         23        640: 50% ━━━━━━────── 11/22 2.6it/s 4.5s<4.2s
+[K        2/8       4.2G      2.488      8.793    0.02283         43        640: 54% ━━━━━━╸───── 12/22 2.7it/s 4.9s<3.7s
+[K        2/8      4.21G      2.461       8.62    0.02238         39        640: 59% ━━━━━━━───── 13/22 2.7it/s 5.2s<3.3s
+[K        2/8      4.21G      2.483      8.496    0.02261         41        640: 63% ━━━━━━━╸──── 14/22 2.7it/s 5.6s<2.9s
+[K        2/8      4.21G      2.467      8.394     0.0227         31        640: 68% ━━━━━━━━──── 15/22 2.7it/s 6.0s<2.6s
+[K        2/8      4.21G      2.458      8.343    0.02263         21        640: 72% ━━━━━━━━╸─── 16/22 2.7it/s 6.3s<2.3s
+[K        2/8      4.24G      2.447      8.292     0.0225         22        640: 77% ━━━━━━━━━─── 17/22 2.7it/s 6.7s<1.9s
+[K        2/8      4.24G      2.452      8.188    0.02227         40        640: 81% ━━━━━━━━━╸── 18/22 2.7it/s 7.1s<1.5s
+[K        2/8      4.24G      2.435      8.103     0.0225         27        640: 86% ━━━━━━━━━━── 19/22 2.6it/s 7.5s<1.1s
+[K        2/8      4.24G      2.431      7.994    0.02242         37        640: 90% ━━━━━━━━━━╸─ 20/22 2.7it/s 7.9s<0.8s
+[K        2/8      4.31G      2.399      7.922    0.02181          5        640: 95% ━━━━━━━━━━━─ 21/22 3.3it/s 8.1s<0.3s
+[K        2/8      4.31G      2.399      7.922    0.02181          5        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.1s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.2it/s 0.3s<17.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 1.9it/s 0.5s<10.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.5it/s 0.8s<7.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.0it/s 1.0s<6.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.2it/s 1.3s<5.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.4it/s 1.6s<4.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.6it/s 1.8s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.7it/s 2.1s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.7it/s 2.3s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.7it/s 2.6s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.7it/s 2.9s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.6it/s 3.2s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.7it/s 3.4s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.7it/s 3.7s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.9it/s 3.9s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.9it/s 4.2s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.8it/s 4.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.8it/s 4.7s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.8it/s 5.0s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.9it/s 5.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.9it/s 5.5s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 3.9it/s 5.6s
+                   all        344        545    0.00104      0.123     0.0016   0.000489
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        3/8      4.23G      2.419      5.544    0.01734         54        640: 0% ──────────── 0/22  0.4s
+[K        3/8      4.23G       2.12      6.185    0.01871         22        640: 4% ╸─────────── 1/22 1.3s/it 0.8s<27.4s
+[K        3/8      4.23G      2.211       6.11    0.02171         27        640: 9% ━─────────── 2/22 1.5it/s 1.1s<13.7s
+[K        3/8      4.23G      2.148      6.037    0.02026         26        640: 13% ━╸────────── 3/22 1.9it/s 1.5s<10.1s
+[K        3/8      4.23G      2.219      5.965    0.02054         41        640: 18% ━━────────── 4/22 2.2it/s 1.8s<8.3s
+[K        3/8      4.24G      2.207      5.919    0.02001         37        640: 22% ━━╸───────── 5/22 2.3it/s 2.2s<7.5s
+[K        3/8      4.24G      2.203      5.966    0.02113         24        640: 27% ━━━───────── 6/22 2.4it/s 2.6s<6.7s
+[K        3/8      4.24G      2.279      6.067    0.02258         20        640: 31% ━━━╸──────── 7/22 2.5it/s 3.0s<5.9s
+[K        3/8      4.24G      2.253      5.981    0.02175         39        640: 36% ━━━━──────── 8/22 2.6it/s 3.3s<5.4s
+[K        3/8      4.24G      2.274      5.959    0.02183         30        640: 40% ━━━━╸─────── 9/22 2.7it/s 3.7s<4.9s
+[K        3/8      4.24G      2.287      5.938    0.02163         33        640: 45% ━━━━━─────── 10/22 2.6it/s 4.1s<4.6s
+[K        3/8      4.24G      2.289      5.893    0.02161         32        640: 50% ━━━━━━────── 11/22 2.6it/s 4.5s<4.2s
+[K        3/8      4.24G       2.29      5.854    0.02136         35        640: 54% ━━━━━━╸───── 12/22 2.6it/s 4.8s<3.8s
+[K        3/8      4.24G      2.298      5.826    0.02123         35        640: 59% ━━━━━━━───── 13/22 2.6it/s 5.2s<3.4s
+[K        3/8      4.24G      2.284      5.852      0.021         20        640: 63% ━━━━━━━╸──── 14/22 2.7it/s 5.6s<3.0s
+[K        3/8      4.24G      2.291      5.836    0.02104         29        640: 68% ━━━━━━━━──── 15/22 2.6it/s 6.0s<2.7s
+[K        3/8      4.24G      2.286      5.814    0.02065         31        640: 72% ━━━━━━━━╸─── 16/22 2.6it/s 6.3s<2.3s
+[K        3/8      4.24G      2.285      5.797    0.02096         22        640: 77% ━━━━━━━━━─── 17/22 2.6it/s 6.7s<1.9s
+[K        3/8      4.24G      2.272      5.784    0.02044         24        640: 81% ━━━━━━━━━╸── 18/22 2.6it/s 7.1s<1.5s
+[K        3/8      4.24G      2.248      5.803    0.02029         17        640: 86% ━━━━━━━━━━── 19/22 2.7it/s 7.5s<1.1s
+[K        3/8      4.24G      2.244      5.767    0.02022         33        640: 90% ━━━━━━━━━━╸─ 20/22 2.6it/s 7.9s<0.8s
+[K        3/8      4.27G      2.202      5.756    0.01968          4        640: 95% ━━━━━━━━━━━─ 21/22 3.3it/s 8.1s<0.3s
+[K        3/8      4.27G      2.202      5.756    0.01968          4        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.1s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.2it/s 0.3s<17.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.1it/s 0.5s<9.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.5it/s 0.8s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.0it/s 1.0s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.1it/s 1.3s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.4it/s 1.6s<4.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.6it/s 1.8s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.7it/s 2.1s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.6it/s 2.3s<3.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.7it/s 2.6s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.7it/s 2.9s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.8it/s 3.1s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.8it/s 3.4s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.8it/s 3.6s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.9it/s 3.9s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.9it/s 4.1s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.8it/s 4.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.7it/s 4.7s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.8it/s 5.0s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.9it/s 5.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.9it/s 5.5s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 3.9it/s 5.6s
+                   all        344        545    0.00299      0.264    0.00334    0.00107
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        4/8      4.22G      1.969       4.87    0.01355         40        640: 0% ──────────── 0/22  0.4s
+[K        4/8      4.25G      1.879      5.051    0.01586         24        640: 4% ╸─────────── 1/22 1.2s/it 0.8s<24.2s
+[K        4/8      4.25G      1.997      5.267    0.01711         17        640: 9% ━─────────── 2/22 1.5it/s 1.1s<13.5s
+[K        4/8      4.25G      1.955      5.155    0.01628         37        640: 13% ━╸────────── 3/22 1.9it/s 1.5s<10.2s
+[K        4/8      4.25G      1.993      5.234    0.01631         23        640: 18% ━━────────── 4/22 2.1it/s 1.8s<8.6s
+[K        4/8      4.25G      2.043      5.231    0.01738         21        640: 22% ━━╸───────── 5/22 2.3it/s 2.2s<7.3s
+[K        4/8      4.25G      2.071      5.209    0.01835         26        640: 27% ━━━───────── 6/22 2.5it/s 2.5s<6.4s
+[K        4/8      4.25G      2.099      5.232    0.01874         23        640: 31% ━━━╸──────── 7/22 2.5it/s 2.9s<5.9s
+[K        4/8      4.25G      2.098      5.282    0.01898         16        640: 36% ━━━━──────── 8/22 2.6it/s 3.3s<5.4s
+[K        4/8      4.25G      2.142      5.293    0.01878         25        640: 40% ━━━━╸─────── 9/22 2.6it/s 3.7s<5.0s
+[K        4/8      4.25G      2.115      5.272     0.0188         24        640: 45% ━━━━━─────── 10/22 2.6it/s 4.1s<4.6s
+[K        4/8      4.25G      2.126      5.225    0.01861         23        640: 50% ━━━━━━────── 11/22 2.6it/s 4.4s<4.2s
+[K        4/8      4.25G      2.134      5.194    0.01863         22        640: 54% ━━━━━━╸───── 12/22 2.6it/s 4.8s<3.8s
+[K        4/8      4.25G       2.15      5.154    0.01861         41        640: 59% ━━━━━━━───── 13/22 2.6it/s 5.2s<3.4s
+[K        4/8      4.25G      2.149       5.16    0.01844         28        640: 63% ━━━━━━━╸──── 14/22 2.6it/s 5.6s<3.0s
+[K        4/8      4.25G      2.129      5.117     0.0184         34        640: 68% ━━━━━━━━──── 15/22 2.7it/s 5.9s<2.6s
+[K        4/8      4.25G      2.134      5.092    0.01797         33        640: 72% ━━━━━━━━╸─── 16/22 2.7it/s 6.3s<2.2s
+[K        4/8      4.25G      2.136      5.093    0.01826         24        640: 77% ━━━━━━━━━─── 17/22 2.6it/s 6.7s<1.9s
+[K        4/8      4.25G      2.155      5.122    0.01804         20        640: 81% ━━━━━━━━━╸── 18/22 2.6it/s 7.1s<1.5s
+[K        4/8      4.25G       2.16      5.096    0.01816         31        640: 86% ━━━━━━━━━━── 19/22 2.6it/s 7.4s<1.1s
+[K        4/8      4.25G      2.153      5.072    0.01834         22        640: 90% ━━━━━━━━━━╸─ 20/22 2.7it/s 7.8s<0.7s
+[K        4/8       4.3G      2.167      5.056    0.01901          8        640: 95% ━━━━━━━━━━━─ 21/22 3.3it/s 8.0s<0.3s
+[K        4/8       4.3G      2.167      5.056    0.01901          8        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.2it/s 0.3s<18.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.0it/s 0.5s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.6it/s 0.8s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.1it/s 1.0s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.4it/s 1.2s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.6it/s 1.5s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.7it/s 1.7s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.8it/s 2.0s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.9it/s 2.2s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.9it/s 2.5s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.8it/s 2.8s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.8it/s 3.0s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.8it/s 3.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.8it/s 3.6s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.8it/s 3.8s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.8it/s 4.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.8it/s 4.3s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.8it/s 4.6s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.7it/s 4.9s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.8it/s 5.1s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.8it/s 5.4s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 4.0it/s 5.6s
+                   all        344        545      0.774     0.0115     0.0852      0.039
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        5/8      4.21G      2.219       4.68    0.01889         27        640: 0% ──────────── 0/22  0.4s
+[K        5/8      4.23G      2.117      4.846    0.01972         19        640: 4% ╸─────────── 1/22 1.1s/it 0.8s<24.0s
+[K        5/8      4.23G       2.24      4.753    0.01898         31        640: 9% ━─────────── 2/22 1.4it/s 1.2s<14.3s
+[K        5/8      4.23G      2.259      4.757    0.01929         28        640: 13% ━╸────────── 3/22 1.8it/s 1.5s<10.7s
+[K        5/8      4.23G      2.157      4.649    0.01806         21        640: 18% ━━────────── 4/22 2.1it/s 1.9s<8.6s
+[K        5/8      4.23G      2.149      4.675    0.01765         24        640: 22% ━━╸───────── 5/22 2.3it/s 2.3s<7.5s
+[K        5/8      4.23G      2.101      4.579    0.01745         32        640: 27% ━━━───────── 6/22 2.4it/s 2.6s<6.6s
+[K        5/8      4.23G      2.077      4.542    0.01712         28        640: 31% ━━━╸──────── 7/22 2.6it/s 3.0s<5.9s
+[K        5/8      4.23G      2.049      4.568    0.01709         22        640: 36% ━━━━──────── 8/22 2.6it/s 3.3s<5.4s
+[K        5/8      4.23G      2.028      4.578    0.01689         30        640: 40% ━━━━╸─────── 9/22 2.7it/s 3.7s<4.9s
+[K        5/8      4.23G      2.025      4.566    0.01694         30        640: 45% ━━━━━─────── 10/22 2.7it/s 4.1s<4.5s
+[K        5/8      4.23G      2.027      4.569    0.01698         27        640: 50% ━━━━━━────── 11/22 2.7it/s 4.4s<4.1s
+[K        5/8      4.23G      2.024      4.547    0.01666         39        640: 54% ━━━━━━╸───── 12/22 2.7it/s 4.8s<3.7s
+[K        5/8      4.23G      2.034      4.517    0.01647         19        640: 59% ━━━━━━━───── 13/22 2.7it/s 5.1s<3.3s
+[K        5/8      4.23G      2.037      4.478    0.01655         24        640: 63% ━━━━━━━╸──── 14/22 2.7it/s 5.5s<2.9s
+[K        5/8      4.23G      2.045      4.457    0.01635         28        640: 68% ━━━━━━━━──── 15/22 2.8it/s 5.9s<2.5s
+[K        5/8      4.23G      2.051      4.459    0.01671         18        640: 72% ━━━━━━━━╸─── 16/22 2.8it/s 6.2s<2.2s
+[K        5/8      4.23G      2.041      4.435    0.01656         25        640: 77% ━━━━━━━━━─── 17/22 2.8it/s 6.6s<1.8s
+[K        5/8      4.23G       2.02      4.452    0.01638         21        640: 81% ━━━━━━━━━╸── 18/22 2.7it/s 7.0s<1.5s
+[K        5/8      4.23G      2.019      4.412    0.01652         34        640: 86% ━━━━━━━━━━── 19/22 2.8it/s 7.3s<1.1s
+[K        5/8      4.23G      2.007      4.388    0.01637         23        640: 90% ━━━━━━━━━━╸─ 20/22 2.8it/s 7.7s<0.7s
+[K        5/8      4.28G      2.002      4.362    0.01609         10        640: 95% ━━━━━━━━━━━─ 21/22 3.5it/s 7.9s<0.3s
+[K        5/8      4.28G      2.002      4.362    0.01609         10        640: 100% ━━━━━━━━━━━━ 22/22 2.8it/s 7.9s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.3it/s 0.2s<16.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.1it/s 0.5s<9.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.7it/s 0.7s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.1it/s 1.0s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.4it/s 1.2s<5.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.6it/s 1.5s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.7it/s 1.7s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.7it/s 2.0s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.9it/s 2.2s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.9it/s 2.5s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.8it/s 2.8s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.8it/s 3.0s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.7it/s 3.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.7it/s 3.6s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.7it/s 3.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.7it/s 4.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.7it/s 4.4s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.7it/s 4.7s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.8it/s 4.9s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.8it/s 5.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.8it/s 5.4s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 3.9it/s 5.6s
+                   all        344        545      0.672     0.0926      0.107      0.058
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        6/8      4.21G      2.232      3.986    0.02149         23        640: 0% ──────────── 0/22  0.5s
+[K        6/8      4.23G      2.136      4.065    0.01966         25        640: 4% ╸─────────── 1/22 1.2s/it 0.8s<25.1s
+[K        6/8      4.23G      2.082      4.048    0.01766         23        640: 9% ━─────────── 2/22 1.4it/s 1.2s<14.7s
+[K        6/8      4.23G      2.075      4.025     0.0174         24        640: 13% ━╸────────── 3/22 1.8it/s 1.6s<10.6s
+[K        6/8      4.23G      2.093      4.043    0.01856         21        640: 18% ━━────────── 4/22 2.0it/s 2.0s<8.9s
+[K        6/8      4.23G      2.132      4.068    0.01798         36        640: 22% ━━╸───────── 5/22 2.2it/s 2.4s<7.8s
+[K        6/8      4.23G      2.118      4.046    0.01766         36        640: 27% ━━━───────── 6/22 2.3it/s 2.7s<6.8s
+[K        6/8      4.23G       2.14      4.023    0.01814         29        640: 31% ━━━╸──────── 7/22 2.5it/s 3.1s<6.1s
+[K        6/8      4.23G      2.176      3.996    0.01752         28        640: 36% ━━━━──────── 8/22 2.5it/s 3.5s<5.5s
+[K        6/8      4.23G      2.171      4.001    0.01785         33        640: 40% ━━━━╸─────── 9/22 2.5it/s 3.8s<5.1s
+[K        6/8      4.23G      2.163      3.986     0.0176         33        640: 45% ━━━━━─────── 10/22 2.6it/s 4.2s<4.6s
+[K        6/8      4.23G      2.127      3.979    0.01755         21        640: 50% ━━━━━━────── 11/22 2.7it/s 4.6s<4.1s
+[K        6/8      4.23G      2.114      3.936    0.01719         36        640: 54% ━━━━━━╸───── 12/22 2.6it/s 5.0s<3.9s
+[K        6/8      4.23G      2.098      3.923    0.01687         24        640: 59% ━━━━━━━───── 13/22 2.6it/s 5.3s<3.4s
+[K        6/8      4.23G      2.103      3.954    0.01771         15        640: 63% ━━━━━━━╸──── 14/22 2.7it/s 5.7s<3.0s
+[K        6/8      4.23G      2.104       3.95    0.01788         27        640: 68% ━━━━━━━━──── 15/22 2.7it/s 6.1s<2.6s
+[K        6/8      4.23G      2.097        3.9    0.01753         33        640: 72% ━━━━━━━━╸─── 16/22 2.7it/s 6.4s<2.2s
+[K        6/8      4.23G      2.076      3.873    0.01723         31        640: 77% ━━━━━━━━━─── 17/22 2.8it/s 6.8s<1.8s
+[K        6/8      4.23G      2.075      3.893    0.01709         26        640: 81% ━━━━━━━━━╸── 18/22 2.8it/s 7.1s<1.4s
+[K        6/8      4.23G      2.075       3.89    0.01699         27        640: 86% ━━━━━━━━━━── 19/22 2.8it/s 7.5s<1.1s
+[K        6/8      4.23G      2.073      3.905     0.0172         14        640: 90% ━━━━━━━━━━╸─ 20/22 2.7it/s 7.9s<0.7s
+[K        6/8      4.26G      2.053       3.88    0.01713          7        640: 95% ━━━━━━━━━━━─ 21/22 3.7it/s 8.1s<0.3s
+[K        6/8      4.26G      2.053       3.88    0.01713          7        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.1s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.2it/s 0.2s<16.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.1it/s 0.5s<9.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.6it/s 0.7s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.1it/s 1.0s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.3it/s 1.3s<5.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.5it/s 1.5s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.6it/s 1.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.7it/s 2.0s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.8it/s 2.3s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.8it/s 2.5s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.8it/s 2.8s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.8it/s 3.0s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.7it/s 3.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.7it/s 3.6s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.7it/s 3.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.7it/s 4.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.7it/s 4.4s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.7it/s 4.7s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.7it/s 5.0s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.8it/s 5.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.8it/s 5.5s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 3.9it/s 5.6s
+                   all        344        545      0.566       0.12      0.129     0.0707
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        7/8      4.21G      2.344      3.946    0.01815         36        640: 0% ──────────── 0/22  0.5s
+[K        7/8      4.22G      2.103      3.628    0.01831         22        640: 4% ╸─────────── 1/22 1.2s/it 0.8s<24.5s
+[K        7/8      4.22G      2.091      3.711    0.01619         35        640: 9% ━─────────── 2/22 1.4it/s 1.2s<14.2s
+[K        7/8      4.22G      2.062      3.767    0.01618         26        640: 13% ━╸────────── 3/22 1.8it/s 1.5s<10.6s
+[K        7/8      4.22G      2.034      3.853    0.01748         13        640: 18% ━━────────── 4/22 2.1it/s 1.9s<8.6s
+[K        7/8      4.25G      2.044      3.821    0.01791         26        640: 22% ━━╸───────── 5/22 2.3it/s 2.3s<7.5s
+[K        7/8      4.25G      2.033      3.771    0.01708         32        640: 27% ━━━───────── 6/22 2.3it/s 2.7s<6.9s
+[K        7/8      4.25G      1.997      3.756    0.01628         17        640: 31% ━━━╸──────── 7/22 2.4it/s 3.1s<6.3s
+[K        7/8      4.25G       1.99      3.776    0.01618         30        640: 36% ━━━━──────── 8/22 2.4it/s 3.5s<5.7s
+[K        7/8      4.25G      1.998      3.767    0.01599         29        640: 40% ━━━━╸─────── 9/22 2.5it/s 3.8s<5.1s
+[K        7/8      4.25G      2.023      3.777    0.01592         30        640: 45% ━━━━━─────── 10/22 2.6it/s 4.2s<4.6s
+[K        7/8      4.25G          2      3.741    0.01537         34        640: 50% ━━━━━━────── 11/22 2.6it/s 4.6s<4.2s
+[K        7/8      4.25G      2.023      3.771    0.01598         18        640: 54% ━━━━━━╸───── 12/22 2.6it/s 4.9s<3.8s
+[K        7/8      4.25G       2.02      3.801    0.01595         18        640: 59% ━━━━━━━───── 13/22 2.7it/s 5.3s<3.4s
+[K        7/8      4.25G      2.014       3.81    0.01604         28        640: 63% ━━━━━━━╸──── 14/22 2.6it/s 5.7s<3.1s
+[K        7/8      4.25G      2.021      3.839    0.01589         26        640: 68% ━━━━━━━━──── 15/22 2.6it/s 6.1s<2.7s
+[K        7/8      4.25G      2.058      3.847    0.01617         29        640: 72% ━━━━━━━━╸─── 16/22 2.6it/s 6.5s<2.3s
+[K        7/8      4.25G      2.074      3.865    0.01629         26        640: 77% ━━━━━━━━━─── 17/22 2.6it/s 6.9s<1.9s
+[K        7/8      4.25G      2.091      3.889    0.01662         24        640: 81% ━━━━━━━━━╸── 18/22 2.6it/s 7.3s<1.5s
+[K        7/8      4.25G      2.091       3.89    0.01677         25        640: 86% ━━━━━━━━━━── 19/22 2.6it/s 7.6s<1.1s
+[K        7/8      4.25G      2.077      3.861    0.01672         35        640: 90% ━━━━━━━━━━╸─ 20/22 2.7it/s 8.0s<0.7s
+[K        7/8       4.3G      2.043      3.893    0.01652          2        640: 95% ━━━━━━━━━━━─ 21/22 3.6it/s 8.2s<0.3s
+[K        7/8       4.3G      2.043      3.893    0.01652          2        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.2s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.2it/s 0.2s<17.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.0it/s 0.5s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.6it/s 0.8s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.0it/s 1.0s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.3it/s 1.3s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.5it/s 1.5s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.7it/s 1.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.7it/s 2.0s<3.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.8it/s 2.3s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.9it/s 2.5s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.8it/s 2.8s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 3.8it/s 3.1s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.8it/s 3.3s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.7it/s 3.6s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.8it/s 3.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.8it/s 4.1s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 3.9it/s 4.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 3.9it/s 4.6s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.9it/s 4.9s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.9it/s 5.1s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 4.0it/s 5.4s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 4.0it/s 5.5s
+                   all        344        545      0.568      0.151      0.148     0.0783
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        8/8      4.21G       1.91      3.715    0.01561         22        640: 0% ──────────── 0/22  0.5s
+[K        8/8      4.21G      1.904       4.02    0.01505         15        640: 4% ╸─────────── 1/22 1.2s/it 0.8s<24.7s
+[K        8/8      4.21G      2.116      3.918    0.01648         26        640: 9% ━─────────── 2/22 1.5it/s 1.2s<13.3s
+[K        8/8      4.23G      2.146      4.041    0.01815         23        640: 13% ━╸────────── 3/22 1.8it/s 1.5s<10.3s
+[K        8/8      4.23G      2.069      3.933    0.01686         25        640: 18% ━━────────── 4/22 2.1it/s 1.9s<8.7s
+[K        8/8      4.23G      2.018       3.96    0.01683         22        640: 22% ━━╸───────── 5/22 2.3it/s 2.3s<7.4s
+[K        8/8      4.23G      2.012      3.923    0.01684         26        640: 27% ━━━───────── 6/22 2.4it/s 2.7s<6.8s
+[K        8/8      4.23G      2.016      3.939     0.0175         16        640: 31% ━━━╸──────── 7/22 2.4it/s 3.1s<6.2s
+[K        8/8      4.23G      2.026      3.925    0.01756         26        640: 36% ━━━━──────── 8/22 2.4it/s 3.5s<5.8s
+[K        8/8      4.23G      1.984      3.892    0.01751         21        640: 40% ━━━━╸─────── 9/22 2.5it/s 3.8s<5.1s
+[K        8/8      4.23G      1.996      3.885    0.01719         31        640: 45% ━━━━━─────── 10/22 2.6it/s 4.2s<4.6s
+[K        8/8      4.23G      1.982      3.844    0.01692         30        640: 50% ━━━━━━────── 11/22 2.6it/s 4.6s<4.2s
+[K        8/8      4.23G      1.987      3.865    0.01648         34        640: 54% ━━━━━━╸───── 12/22 2.7it/s 4.9s<3.7s
+[K        8/8      4.23G      1.993      3.851    0.01671         34        640: 59% ━━━━━━━───── 13/22 2.7it/s 5.3s<3.3s
+[K        8/8      4.23G      2.036      3.851    0.01707         32        640: 63% ━━━━━━━╸──── 14/22 2.7it/s 5.7s<3.0s
+[K        8/8      4.23G      2.041      3.842    0.01704         22        640: 68% ━━━━━━━━──── 15/22 2.7it/s 6.0s<2.6s
+[K        8/8      4.23G      2.006      3.821    0.01668         34        640: 72% ━━━━━━━━╸─── 16/22 2.6it/s 6.5s<2.3s
+[K        8/8      4.23G      1.999      3.817    0.01658         25        640: 77% ━━━━━━━━━─── 17/22 2.6it/s 6.8s<1.9s
+[K        8/8      4.23G      1.991      3.796    0.01654         32        640: 81% ━━━━━━━━━╸── 18/22 2.6it/s 7.2s<1.5s
+[K        8/8      4.23G      1.997      3.788    0.01667         29        640: 86% ━━━━━━━━━━── 19/22 2.7it/s 7.6s<1.1s
+[K        8/8      4.23G      1.999      3.763    0.01678         29        640: 90% ━━━━━━━━━━╸─ 20/22 2.6it/s 8.0s<0.8s
+[K        8/8      4.28G      1.972      3.725     0.0171          5        640: 95% ━━━━━━━━━━━─ 21/22 3.3it/s 8.2s<0.3s
+[K        8/8      4.28G      1.972      3.725     0.0171          5        640: 100% ━━━━━━━━━━━━ 22/22 2.7it/s 8.2s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.1it/s 0.3s<19.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 1.8it/s 0.6s<11.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.5it/s 0.8s<7.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.0it/s 1.1s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.3it/s 1.3s<5.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.5it/s 1.5s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.7it/s 1.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.8it/s 2.0s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.9it/s 2.3s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 3.9it/s 2.5s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.9it/s 2.8s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 4.0it/s 3.0s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 3.9it/s 3.3s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 3.9it/s 3.6s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 3.9it/s 3.8s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 3.9it/s 4.1s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 4.0it/s 4.3s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 4.0it/s 4.6s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 3.9it/s 4.8s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 3.9it/s 5.1s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 3.9it/s 5.4s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 4.0it/s 5.5s
+                   all        344        545      0.627      0.189      0.177     0.0913
+
+8 epochs completed in 0.032 hours.
+Optimizer stripped from {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\fit\weights\last.pt, 20.3MB
+Optimizer stripped from {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\fit\weights\best.pt, 20.3MB
+
+Validating {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\GC10-DET\PatchFF_10\fit\weights\best.pt...
+Ultralytics 8.4.90  Python-3.11.9 torch-2.12.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+YOLO26s summary (fused): 122 layers, 9,469,050 parameters, 0 gradients, 20.5 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 1/22 1.4it/s 0.2s<15.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 2/22 2.3it/s 0.4s<8.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 3/22 2.8it/s 0.7s<6.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 4/22 3.2it/s 0.9s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 5/22 3.5it/s 1.2s<4.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 6/22 3.7it/s 1.4s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 7/22 3.8it/s 1.7s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 8/22 3.8it/s 1.9s<3.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 9/22 3.9it/s 2.2s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 10/22 4.0it/s 2.4s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 11/22 3.9it/s 2.7s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 12/22 4.0it/s 2.9s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 13/22 4.0it/s 3.2s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 14/22 4.0it/s 3.4s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 15/22 4.0it/s 3.7s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 16/22 4.0it/s 3.9s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 17/22 4.0it/s 4.2s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 18/22 4.0it/s 4.4s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 19/22 4.0it/s 4.7s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 20/22 4.0it/s 4.9s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 21/22 4.0it/s 5.2s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 22/22 4.2it/s 5.3s
+                   all        344        545      0.623      0.187      0.177     0.0914
+Speed: 0.2ms preprocess, 4.3ms inference, 0.0ms loss, 0.2ms postprocess per image
+COMPLETED GC10-DET PatchFF 10
+New https://pypi.org/project/ultralytics/8.4.219 available  Update with 'pip install -U ultralytics'
+Ultralytics 8.4.90  Python-3.11.9 torch-2.12.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=False, angle=1.0, augment=False, auto_augment=randaugment, batch=8, bgr=0.0, box=7.5, cache=False, cfg=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=True, cutmix=0.0, data={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\data.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dis=6.0, distill_model=None, dnn=False, dropout=0.0, dynamic=False, embed=None, end2end=None, epochs=8, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=0.7, keras=False, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\yolo26s.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=fit, nbs=64, nms=False, opset=None, optimize=False, optimizer=SGD, overlap_mask=True, patience=200, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir={WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\fit, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=2026102501, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+Overriding model.yaml nc=80 with nc=6
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  3                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  4                  -1  1    103360  ultralytics.nn.modules.block.C3k2            [128, 256, 1, False, 0.25]    
+  5                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  6                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1380352  ultralytics.nn.modules.block.C3k2            [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  1    990976  ultralytics.nn.modules.block.C2PSA           [512, 512, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    477184  ultralytics.nn.modules.block.C3k2            [768, 256, 1, True]           
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1    136192  ultralytics.nn.modules.block.C3k2            [512, 128, 1, True]           
+ 17                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 20                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1843712  ultralytics.nn.modules.block.C3k2            [768, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1    936508  ultralytics.nn.modules.head.Detect           [6, 1, True, [128, 256, 512]] 
+YOLO26s summary: 260 layers, 9,952,508 parameters, 9,952,508 gradients, 22.5 GFLOPs
+
+Transferred 696/708 items from pretrained weights
+[34m[1mtrain: [0mFast image access  (ping: 0.10.0 ms, read: 54.726.6 MB/s, size: 13.1 KB)
+
+[K[34m[1mtrain: [0mScanning {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\train\labels... 136 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 136/136 2.3Kit/s 0.1s
+[34m[1mtrain: [0mNew cache created: {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\train\labels.cache
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 97.138.9 MB/s, size: 16.9 KB)
+
+[K[34m[1mval: [0mScanning {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\valid\labels.cache... 270 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 270/270  0.0s
+[34m[1moptimizer:[0m SGD(lr=0.01, momentum=0.937) with parameter groups 114 weight(decay=0.0), 126 weight(decay=0.0005), 126 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to [1m{WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\fit[0m
+Starting training for 8 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        1/8      4.16G      2.037      12.03    0.03503         42        640: 0% ──────────── 0/17  0.6s
+[K        1/8      4.19G      2.107      12.22    0.03111         42        640: 5% ╸─────────── 1/17 1.2s/it 1.0s<18.8s
+[K        1/8      4.19G      2.164      12.96    0.03429         37        640: 11% ━─────────── 2/17 1.4it/s 1.3s<10.6s
+[K        1/8      4.19G      2.295      13.37    0.03666         37        640: 17% ━━────────── 3/17 1.8it/s 1.7s<7.7s
+[K        1/8      4.19G      2.315       13.2    0.03623         46        640: 23% ━━╸───────── 4/17 2.1it/s 2.1s<6.3s
+[K        1/8      4.19G      2.374      13.18     0.0365         42        640: 29% ━━━╸──────── 5/17 2.3it/s 2.4s<5.2s
+[K        1/8      4.19G      2.347      13.41    0.03707         31        640: 35% ━━━━──────── 6/17 2.5it/s 2.8s<4.5s
+[K        1/8      4.19G      2.316      13.69    0.03662         27        640: 41% ━━━━╸─────── 7/17 2.6it/s 3.1s<3.9s
+[K        1/8      4.19G       2.27      13.51     0.0361         35        640: 47% ━━━━━╸────── 8/17 2.8it/s 3.4s<3.3s
+[K        1/8      4.22G      2.279      13.21    0.03497         54        640: 52% ━━━━━━────── 9/17 2.8it/s 3.8s<2.9s
+[K        1/8      4.22G      2.269      12.99    0.03462         41        640: 58% ━━━━━━━───── 10/17 2.9it/s 4.1s<2.4s
+[K        1/8      4.22G      2.261      12.82    0.03427         41        640: 64% ━━━━━━━╸──── 11/17 2.9it/s 4.4s<2.1s
+[K        1/8      4.22G      2.243      12.78    0.03483         31        640: 70% ━━━━━━━━──── 12/17 2.9it/s 4.8s<1.7s
+[K        1/8      4.22G      2.225      12.62    0.03414         38        640: 76% ━━━━━━━━━─── 13/17 2.9it/s 5.1s<1.4s
+[K        1/8      4.22G      2.193      12.46    0.03408         33        640: 82% ━━━━━━━━━╸── 14/17 3.0it/s 5.4s<1.0s
+[K        1/8      4.22G      2.169      12.23    0.03346         43        640: 88% ━━━━━━━━━━╸─ 15/17 2.9it/s 5.8s<0.7s
+[K        1/8      4.22G      2.165      12.06    0.03343         37        640: 94% ━━━━━━━━━━━─ 16/17 3.0it/s 6.1s<0.3s
+[K        1/8      4.22G      2.165      12.06    0.03343         37        640: 100% ━━━━━━━━━━━━ 17/17 2.8it/s 6.1s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.4it/s 0.2s<11.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.6it/s 0.4s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.4it/s 0.6s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 3.9it/s 0.8s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.3it/s 1.0s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.5it/s 1.2s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.7it/s 1.4s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 5.0it/s 1.6s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.0it/s 1.8s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.1it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.1it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.2it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.2it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.0it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.2it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.2it/s 3.3s
+                   all        270        627      0.044     0.0227     0.0095    0.00429
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        2/8      4.19G      2.077      9.074    0.03074         39        640: 0% ──────────── 0/17  0.4s
+[K        2/8      4.19G      1.991      10.96    0.03151         20        640: 5% ╸─────────── 1/17 1.0s/it 0.7s<16.8s
+[K        2/8      4.19G      1.898      10.04    0.03089         37        640: 11% ━─────────── 2/17 1.5it/s 1.0s<9.9s
+[K        2/8      4.19G      1.866      9.531    0.03077         36        640: 17% ━━────────── 3/17 2.0it/s 1.3s<6.9s
+[K        2/8      4.19G      1.797      9.165    0.03042         34        640: 23% ━━╸───────── 4/17 2.2it/s 1.7s<5.8s
+[K        2/8      4.19G      1.824      9.017     0.0327         29        640: 29% ━━━╸──────── 5/17 2.5it/s 2.0s<4.8s
+[K        2/8      4.19G      1.799      8.794    0.03222         32        640: 35% ━━━━──────── 6/17 2.7it/s 2.3s<4.0s
+[K        2/8      4.21G      1.823      8.566    0.03195         39        640: 41% ━━━━╸─────── 7/17 2.8it/s 2.7s<3.6s
+[K        2/8      4.21G      1.829      8.573    0.03206         24        640: 47% ━━━━━╸────── 8/17 3.0it/s 3.0s<3.0s
+[K        2/8      4.21G      1.883      8.396    0.03214         39        640: 52% ━━━━━━────── 9/17 3.0it/s 3.3s<2.7s
+[K        2/8      4.21G      1.896      8.164    0.03162         51        640: 58% ━━━━━━━───── 10/17 2.9it/s 3.7s<2.4s
+[K        2/8      4.21G       1.93      8.211    0.03283         23        640: 64% ━━━━━━━╸──── 11/17 3.0it/s 4.0s<2.0s
+[K        2/8      4.21G       1.93      8.042    0.03206         45        640: 70% ━━━━━━━━──── 12/17 3.1it/s 4.3s<1.6s
+[K        2/8      4.21G      1.943      7.992    0.03218         30        640: 76% ━━━━━━━━━─── 13/17 3.0it/s 4.6s<1.3s
+[K        2/8      4.21G      1.958      7.817    0.03184         53        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.9s<1.0s
+[K        2/8      4.21G      1.947      7.689    0.03162         39        640: 88% ━━━━━━━━━━╸─ 15/17 3.1it/s 5.2s<0.6s
+[K        2/8      4.21G      1.938      7.651    0.03177         25        640: 94% ━━━━━━━━━━━─ 16/17 3.1it/s 5.6s<0.3s
+[K        2/8      4.21G      1.938      7.651    0.03177         25        640: 100% ━━━━━━━━━━━━ 17/17 3.0it/s 5.6s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.4it/s 0.2s<11.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.6it/s 0.4s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.5it/s 0.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 4.0it/s 0.8s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.5it/s 0.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.7it/s 1.1s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.9it/s 1.3s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 4.9it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.0it/s 1.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.1it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.1it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.1it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.1it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.1it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 4.9it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.1it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.2it/s 3.3s
+                   all        270        627    0.00382      0.256    0.00144   0.000444
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        3/8      4.16G      2.034       5.48    0.03516         38        640: 0% ──────────── 0/17  0.3s
+[K        3/8      4.18G      1.842      5.832    0.03132         29        640: 5% ╸─────────── 1/17 1.0it/s 0.6s<16.0s
+[K        3/8      4.18G      1.864      5.572    0.02986         48        640: 11% ━─────────── 2/17 1.7it/s 0.9s<9.1s
+[K        3/8       4.2G      1.968      5.868    0.03148         28        640: 17% ━━────────── 3/17 2.0it/s 1.3s<6.9s
+[K        3/8       4.2G      1.911      5.867    0.03225         26        640: 23% ━━╸───────── 4/17 2.3it/s 1.6s<5.6s
+[K        3/8       4.2G      1.945      5.713    0.03185         51        640: 29% ━━━╸──────── 5/17 2.6it/s 1.9s<4.6s
+[K        3/8       4.2G      1.967      5.694    0.03173         35        640: 35% ━━━━──────── 6/17 2.8it/s 2.2s<3.9s
+[K        3/8       4.2G       1.99      5.627    0.03161         43        640: 41% ━━━━╸─────── 7/17 2.8it/s 2.6s<3.5s
+[K        3/8       4.2G      1.973      5.568    0.03104         44        640: 47% ━━━━━╸────── 8/17 2.9it/s 2.9s<3.1s
+[K        3/8       4.2G      1.975      5.567    0.03203         29        640: 52% ━━━━━━────── 9/17 3.0it/s 3.2s<2.7s
+[K        3/8       4.2G      1.973      5.473    0.03156         47        640: 58% ━━━━━━━───── 10/17 3.1it/s 3.5s<2.3s
+[K        3/8       4.2G      1.984      5.439    0.03217         38        640: 64% ━━━━━━━╸──── 11/17 3.0it/s 3.9s<2.0s
+[K        3/8       4.2G      1.975      5.378    0.03178         41        640: 70% ━━━━━━━━──── 12/17 3.1it/s 4.2s<1.6s
+[K        3/8       4.2G      1.982       5.37    0.03219         32        640: 76% ━━━━━━━━━─── 13/17 3.1it/s 4.5s<1.3s
+[K        3/8       4.2G      1.977      5.339    0.03186         38        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.8s<1.0s
+[K        3/8       4.2G      1.982      5.306    0.03147         41        640: 88% ━━━━━━━━━━╸─ 15/17 3.1it/s 5.1s<0.7s
+[K        3/8       4.2G      1.965      5.252    0.03103         52        640: 94% ━━━━━━━━━━━─ 16/17 3.1it/s 5.4s<0.3s
+[K        3/8       4.2G      1.965      5.252    0.03103         52        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.4s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.5it/s 0.2s<10.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.7it/s 0.4s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.5it/s 0.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 4.0it/s 0.8s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.4it/s 0.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.7it/s 1.1s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.9it/s 1.3s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 5.0it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.1it/s 1.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.1it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.2it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.2it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.2it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.1it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.1it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.3it/s 3.2s
+                   all        270        627      0.572     0.0231     0.0285     0.0131
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        4/8      4.19G      1.876      4.571    0.02643         43        640: 0% ──────────── 0/17  0.3s
+[K        4/8      4.21G      1.913       4.48    0.02542         53        640: 5% ╸─────────── 1/17 1.0s/it 0.6s<16.7s
+[K        4/8      4.21G      1.881      4.585    0.02736         33        640: 11% ━─────────── 2/17 1.6it/s 1.0s<9.5s
+[K        4/8      4.21G      1.887      4.658    0.02743         32        640: 17% ━━────────── 3/17 1.9it/s 1.3s<7.2s
+[K        4/8      4.21G      1.896      4.692    0.02758         35        640: 23% ━━╸───────── 4/17 2.2it/s 1.7s<5.8s
+[K        4/8      4.21G      1.835       4.72    0.02701         27        640: 29% ━━━╸──────── 5/17 2.5it/s 2.0s<4.8s
+[K        4/8      4.21G      1.795      4.688    0.02749         29        640: 35% ━━━━──────── 6/17 2.8it/s 2.3s<4.0s
+[K        4/8      4.21G      1.804      4.716    0.02829         29        640: 41% ━━━━╸─────── 7/17 2.9it/s 2.6s<3.4s
+[K        4/8      4.21G       1.84      4.709    0.03009         32        640: 47% ━━━━━╸────── 8/17 2.9it/s 3.0s<3.1s
+[K        4/8      4.21G      1.839      4.715    0.03093         29        640: 52% ━━━━━━────── 9/17 3.0it/s 3.3s<2.7s
+[K        4/8      4.21G      1.836      4.718    0.03078         32        640: 58% ━━━━━━━───── 10/17 3.0it/s 3.6s<2.3s
+[K        4/8      4.21G      1.834      4.693    0.03072         45        640: 64% ━━━━━━━╸──── 11/17 3.1it/s 3.9s<1.9s
+[K        4/8      4.21G       1.82      4.724    0.03107         21        640: 70% ━━━━━━━━──── 12/17 3.1it/s 4.2s<1.6s
+[K        4/8      4.21G      1.815      4.694    0.03069         36        640: 76% ━━━━━━━━━─── 13/17 3.0it/s 4.6s<1.3s
+[K        4/8      4.21G      1.802      4.671    0.03065         33        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.9s<1.0s
+[K        4/8      4.21G      1.787      4.666    0.03008         27        640: 88% ━━━━━━━━━━╸─ 15/17 3.1it/s 5.2s<0.6s
+[K        4/8      4.21G      1.784       4.66    0.02998         29        640: 94% ━━━━━━━━━━━─ 16/17 3.2it/s 5.5s<0.3s
+[K        4/8      4.21G      1.784       4.66    0.02998         29        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.5s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.5it/s 0.2s<10.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.7it/s 0.4s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.6it/s 0.6s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 4.1it/s 0.7s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.4it/s 0.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.8it/s 1.1s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 5.0it/s 1.3s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 5.1it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.2it/s 1.7s<1.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.2it/s 1.9s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.3it/s 2.0s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.3it/s 2.2s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.4it/s 2.4s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.4it/s 2.6s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.5it/s 2.8s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.4it/s 3.0s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.4it/s 3.1s
+                   all        270        627      0.567    0.00815     0.0221    0.00785
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        5/8      4.19G      1.668      4.205     0.0254         40        640: 0% ──────────── 0/17  0.3s
+[K        5/8       4.2G      1.779        4.2    0.02634         48        640: 5% ╸─────────── 1/17 1.0s/it 0.6s<16.5s
+[K        5/8       4.2G      1.833      4.123    0.02763         41        640: 11% ━─────────── 2/17 1.6it/s 1.0s<9.6s
+[K        5/8       4.2G      1.794      4.138    0.02813         31        640: 17% ━━────────── 3/17 2.1it/s 1.3s<6.7s
+[K        5/8       4.2G      1.914      4.212    0.03064         26        640: 23% ━━╸───────── 4/17 2.4it/s 1.6s<5.4s
+[K        5/8      4.22G      1.962       4.25     0.0312         39        640: 29% ━━━╸──────── 5/17 2.6it/s 1.9s<4.7s
+[K        5/8      4.22G      1.982      4.216    0.03104         42        640: 35% ━━━━──────── 6/17 2.7it/s 2.2s<4.0s
+[K        5/8      4.22G      1.975       4.23    0.03072         36        640: 41% ━━━━╸─────── 7/17 2.9it/s 2.5s<3.5s
+[K        5/8      4.22G       1.96      4.227    0.03036         33        640: 47% ━━━━━╸────── 8/17 2.9it/s 2.9s<3.1s
+[K        5/8      4.22G      1.968      4.212    0.03022         32        640: 52% ━━━━━━────── 9/17 2.9it/s 3.2s<2.8s
+[K        5/8      4.22G      1.955      4.215    0.02996         43        640: 58% ━━━━━━━───── 10/17 3.0it/s 3.6s<2.4s
+[K        5/8      4.22G      1.944      4.226    0.02947         32        640: 64% ━━━━━━━╸──── 11/17 3.0it/s 3.9s<2.0s
+[K        5/8      4.22G      1.921      4.202    0.02909         38        640: 70% ━━━━━━━━──── 12/17 3.0it/s 4.2s<1.7s
+[K        5/8      4.22G       1.92      4.183    0.02902         32        640: 76% ━━━━━━━━━─── 13/17 3.0it/s 4.5s<1.3s
+[K        5/8      4.22G      1.913      4.201    0.02957         28        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.9s<1.0s
+[K        5/8      4.22G      1.916      4.198    0.02953         35        640: 88% ━━━━━━━━━━╸─ 15/17 3.0it/s 5.2s<0.7s
+[K        5/8      4.22G       1.92      4.204    0.02955         31        640: 94% ━━━━━━━━━━━─ 16/17 3.0it/s 5.6s<0.3s
+[K        5/8      4.22G       1.92      4.204    0.02955         31        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.6s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.6it/s 0.2s<10.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.7it/s 0.4s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.4it/s 0.6s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 3.9it/s 0.8s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.2it/s 1.0s<2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.4it/s 1.2s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.7it/s 1.4s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 4.8it/s 1.6s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 4.9it/s 1.8s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.0it/s 2.0s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.1it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.3it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.2it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.3it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.3it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.3it/s 3.2s
+                   all        270        627      0.498     0.0796     0.0791     0.0327
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        6/8      4.19G       2.12      4.249    0.03104         37        640: 0% ──────────── 0/17  0.3s
+[K        6/8      4.21G      2.018      4.048    0.03082         29        640: 5% ╸─────────── 1/17 1.1s/it 0.6s<17.3s
+[K        6/8      4.21G       1.98      4.018    0.02922         44        640: 11% ━─────────── 2/17 1.6it/s 1.0s<9.4s
+[K        6/8      4.21G      1.979       4.08    0.02839         45        640: 17% ━━────────── 3/17 2.1it/s 1.3s<6.8s
+[K        6/8      4.21G      2.011       4.06    0.02958         44        640: 23% ━━╸───────── 4/17 2.4it/s 1.6s<5.4s
+[K        6/8      4.21G      1.969       4.07    0.02893         37        640: 29% ━━━╸──────── 5/17 2.5it/s 2.0s<4.8s
+[K        6/8      4.21G      1.933      4.031    0.02922         31        640: 35% ━━━━──────── 6/17 2.7it/s 2.3s<4.0s
+[K        6/8      4.21G      1.931      4.013    0.02881         32        640: 41% ━━━━╸─────── 7/17 2.9it/s 2.6s<3.4s
+[K        6/8      4.21G      1.939      4.027    0.02921         39        640: 47% ━━━━━╸────── 8/17 3.0it/s 2.9s<3.0s
+[K        6/8      4.21G      1.932      4.071    0.02862         33        640: 52% ━━━━━━────── 9/17 3.1it/s 3.2s<2.6s
+[K        6/8      4.21G      1.951      4.066    0.02854         39        640: 58% ━━━━━━━───── 10/17 3.1it/s 3.5s<2.2s
+[K        6/8      4.21G      1.959      4.058    0.02861         46        640: 64% ━━━━━━━╸──── 11/17 3.2it/s 3.8s<1.9s
+[K        6/8      4.21G      1.938       4.05    0.02797         40        640: 70% ━━━━━━━━──── 12/17 3.1it/s 4.1s<1.6s
+[K        6/8      4.21G       1.96       4.06    0.02829         39        640: 76% ━━━━━━━━━─── 13/17 3.1it/s 4.5s<1.3s
+[K        6/8      4.21G      1.952      4.055    0.02827         39        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.8s<1.0s
+[K        6/8      4.21G      1.955      4.047     0.0286         38        640: 88% ━━━━━━━━━━╸─ 15/17 3.2it/s 5.1s<0.6s
+[K        6/8      4.21G      1.956       4.04     0.0288         31        640: 94% ━━━━━━━━━━━─ 16/17 3.2it/s 5.4s<0.3s
+[K        6/8      4.21G      1.956       4.04     0.0288         31        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.4s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.6it/s 0.2s<10.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.6it/s 0.4s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.3it/s 0.6s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 3.9it/s 0.8s<3.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.4it/s 1.0s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.7it/s 1.2s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.8it/s 1.4s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 4.9it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.1it/s 1.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.2it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.2it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.2it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.3it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.2it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.2it/s 3.1s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.2it/s 3.2s
+                   all        270        627      0.433     0.0578      0.046     0.0207
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        7/8      4.19G      1.905      3.862    0.02917         41        640: 0% ──────────── 0/17  0.3s
+[K        7/8      4.21G      1.828      3.901    0.02527         39        640: 5% ╸─────────── 1/17 1.0it/s 0.6s<16.0s
+[K        7/8      4.21G      1.877      3.896    0.02364         62        640: 11% ━─────────── 2/17 1.6it/s 1.0s<9.4s
+[K        7/8      4.21G      1.813       3.91    0.02436         25        640: 17% ━━────────── 3/17 2.0it/s 1.3s<6.9s
+[K        7/8      4.21G      1.879      3.975    0.02631         26        640: 23% ━━╸───────── 4/17 2.3it/s 1.6s<5.6s
+[K        7/8      4.21G      1.887      3.948    0.02666         39        640: 29% ━━━╸──────── 5/17 2.6it/s 2.0s<4.7s
+[K        7/8      4.21G        1.9      3.933    0.02653         51        640: 35% ━━━━──────── 6/17 2.8it/s 2.3s<3.9s
+[K        7/8      4.21G      1.914      3.913    0.02737         36        640: 41% ━━━━╸─────── 7/17 2.9it/s 2.6s<3.5s
+[K        7/8      4.21G        1.9      3.896    0.02702         31        640: 47% ━━━━━╸────── 8/17 3.0it/s 2.9s<3.0s
+[K        7/8      4.21G      1.884      3.879    0.02671         30        640: 52% ━━━━━━────── 9/17 3.0it/s 3.2s<2.6s
+[K        7/8      4.21G      1.911       3.93     0.0283         27        640: 58% ━━━━━━━───── 10/17 3.1it/s 3.5s<2.3s
+[K        7/8      4.21G      1.917      3.941    0.02886         29        640: 64% ━━━━━━━╸──── 11/17 3.1it/s 3.8s<1.9s
+[K        7/8      4.21G      1.886      3.944    0.02865         28        640: 70% ━━━━━━━━──── 12/17 3.0it/s 4.2s<1.6s
+[K        7/8      4.21G      1.895       3.95    0.02882         33        640: 76% ━━━━━━━━━─── 13/17 3.1it/s 4.5s<1.3s
+[K        7/8      4.21G      1.913      3.956    0.02916         38        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.8s<1.0s
+[K        7/8      4.21G      1.916       3.95    0.02983         31        640: 88% ━━━━━━━━━━╸─ 15/17 3.2it/s 5.1s<0.6s
+[K        7/8      4.21G      1.917      3.946    0.02983         36        640: 94% ━━━━━━━━━━━─ 16/17 3.2it/s 5.4s<0.3s
+[K        7/8      4.21G      1.917      3.946    0.02983         36        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.4s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.6it/s 0.2s<10.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.7it/s 0.4s<5.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.6it/s 0.6s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 4.1it/s 0.7s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.5it/s 0.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.7it/s 1.1s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.9it/s 1.3s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 5.0it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.1it/s 1.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.1it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.1it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.3it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.1it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.2it/s 2.9s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.2it/s 3.0s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.3it/s 3.2s
+                   all        270        627      0.486     0.0684     0.0655     0.0283
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        8/8      4.19G      1.975      3.962    0.03254         33        640: 0% ──────────── 0/17  0.3s
+[K        8/8      4.21G      1.911      3.913     0.0271         40        640: 5% ╸─────────── 1/17 1.0s/it 0.6s<16.8s
+[K        8/8      4.21G      1.837      3.831    0.02662         34        640: 11% ━─────────── 2/17 1.6it/s 0.9s<9.1s
+[K        8/8      4.21G       1.86      3.905     0.0263         32        640: 17% ━━────────── 3/17 2.0it/s 1.3s<6.9s
+[K        8/8      4.21G      1.829      3.885    0.02583         42        640: 23% ━━╸───────── 4/17 2.4it/s 1.6s<5.5s
+[K        8/8      4.21G      1.897      3.866    0.02713         34        640: 29% ━━━╸──────── 5/17 2.6it/s 1.9s<4.7s
+[K        8/8      4.21G      1.853      3.896    0.02695         30        640: 35% ━━━━──────── 6/17 2.8it/s 2.2s<3.9s
+[K        8/8      4.21G      1.881      3.902     0.0276         53        640: 41% ━━━━╸─────── 7/17 3.0it/s 2.5s<3.4s
+[K        8/8      4.21G      1.857        3.9     0.0281         32        640: 47% ━━━━━╸────── 8/17 3.0it/s 2.8s<3.0s
+[K        8/8      4.21G      1.861      3.878    0.02774         52        640: 52% ━━━━━━────── 9/17 3.1it/s 3.2s<2.6s
+[K        8/8      4.21G      1.854      3.871    0.02722         41        640: 58% ━━━━━━━───── 10/17 3.1it/s 3.5s<2.2s
+[K        8/8      4.21G      1.866      3.855    0.02748         36        640: 64% ━━━━━━━╸──── 11/17 3.0it/s 3.8s<2.0s
+[K        8/8      4.21G      1.861      3.826    0.02738         33        640: 70% ━━━━━━━━──── 12/17 3.0it/s 4.2s<1.6s
+[K        8/8      4.21G      1.851      3.831    0.02798         22        640: 76% ━━━━━━━━━─── 13/17 3.1it/s 4.5s<1.3s
+[K        8/8      4.21G      1.867      3.822    0.02802         48        640: 82% ━━━━━━━━━╸── 14/17 3.1it/s 4.8s<1.0s
+[K        8/8      4.21G      1.868      3.829    0.02807         39        640: 88% ━━━━━━━━━━╸─ 15/17 3.1it/s 5.1s<0.6s
+[K        8/8      4.21G      1.854      3.833    0.02799         36        640: 94% ━━━━━━━━━━━─ 16/17 3.1it/s 5.4s<0.3s
+[K        8/8      4.21G      1.854      3.833    0.02799         36        640: 100% ━━━━━━━━━━━━ 17/17 3.1it/s 5.4s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 1.5it/s 0.2s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 2.7it/s 0.4s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 3.5it/s 0.6s<4.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 4.0it/s 0.8s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 4.4it/s 0.9s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 4.6it/s 1.1s<2.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 4.9it/s 1.3s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 5.0it/s 1.5s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 5.1it/s 1.7s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 5.1it/s 1.9s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 5.2it/s 2.1s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 5.2it/s 2.3s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 5.2it/s 2.5s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 5.2it/s 2.7s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 5.3it/s 2.8s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 5.2it/s 3.0s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 5.3it/s 3.2s
+                   all        270        627      0.553      0.101     0.0956     0.0427
+
+8 epochs completed in 0.021 hours.
+Optimizer stripped from {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\fit\weights\last.pt, 20.3MB
+Optimizer stripped from {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\fit\weights\best.pt, 20.3MB
+
+Validating {WORKSPACE}\analysis_outputs\density_utility_20261126\pilot\NEU-DET\PatchFF_10\fit\weights\best.pt...
+Ultralytics 8.4.90  Python-3.11.9 torch-2.12.1+cu126 CUDA:0 (NVIDIA GeForce RTX 3070, 8192MiB)
+YOLO26s summary (fused): 122 layers, 9,467,502 parameters, 0 gradients, 20.5 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 1/17 2.1it/s 0.1s<7.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 2/17 3.3it/s 0.3s<4.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 3/17 4.3it/s 0.5s<3.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 4/17 5.1it/s 0.6s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━╸──────── 5/17 5.5it/s 0.8s<2.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 6/17 5.9it/s 0.9s<1.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 7/17 6.2it/s 1.0s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 8/17 6.5it/s 1.2s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 9/17 6.3it/s 1.4s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 10/17 6.3it/s 1.5s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 11/17 6.3it/s 1.7s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 12/17 6.3it/s 1.8s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 13/17 6.2it/s 2.0s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 14/17 6.4it/s 2.2s<0.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 15/17 6.6it/s 2.3s<0.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 16/17 6.8it/s 2.4s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 17/17 6.6it/s 2.6s
+                   all        270        627      0.549      0.101     0.0954     0.0427
+Speed: 0.2ms preprocess, 4.6ms inference, 0.0ms loss, 0.2ms postprocess per image
+COMPLETED NEU-DET PatchFF 10

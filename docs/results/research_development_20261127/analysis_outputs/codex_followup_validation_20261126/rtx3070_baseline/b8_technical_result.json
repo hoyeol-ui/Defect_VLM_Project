@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "error": null,
+  "scope": "technical 2-epoch YOLO26s GC10-DET benchmark on common R0; Valid only",
+  "torch": "2.12.1+cu126",
+  "ultralytics": "8.4.90",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "batch": 8,
+  "amp": false,
+  "epochs_completed": 2,
+  "epoch_with_validation_seconds": [
+    15.083,
+    13.966
+  ],
+  "wall_seconds": 37.95521519999966,
+  "cuda_peak_allocated_MiB": 4195.6005859375,
+  "cuda_peak_reserved_MiB": 4334.0
+}

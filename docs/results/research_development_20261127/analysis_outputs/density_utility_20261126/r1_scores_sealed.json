@@ -1,0 +1,232 @@
+{
+ "GC10-DET_1": {
+  "Random": {
+   "pool": 0.012733086088743458,
+   "error": 0.010574060454306908,
+   "matched_error": 0.0025371934363443995,
+   "n_miss": 58,
+   "matched_mass": 25
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.016105722455961473,
+   "error": 0.010195863995768498,
+   "matched_error": 0.011905905133549787,
+   "n_miss": 58,
+   "matched_mass": 25
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.012744100839350984,
+   "error": 0.008956352251112335,
+   "matched_error": 0.0002954374529013615,
+   "n_miss": 58,
+   "matched_mass": 25
+  }
+ },
+ "GC10-DET_2": {
+  "Random": {
+   "pool": 0.012777869713364347,
+   "error": 0.00273265566861169,
+   "matched_error": 0.0013185199482232226,
+   "n_miss": 51,
+   "matched_mass": 14
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.016897070458207153,
+   "error": 0.0023215029832673153,
+   "matched_error": -0.003065705376272403,
+   "n_miss": 51,
+   "matched_mass": 14
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.013338932141277128,
+   "error": 0.0021289099819800225,
+   "matched_error": 0.0008532553685745797,
+   "n_miss": 51,
+   "matched_mass": 14
+  }
+ },
+ "GC10-DET_3": {
+  "Random": {
+   "pool": 0.014444727414522358,
+   "error": 0.005376510185039473,
+   "matched_error": -0.0010515956602308125,
+   "n_miss": 56,
+   "matched_mass": 22
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.015634739859852028,
+   "error": 0.002012858978475971,
+   "matched_error": 0.00011498307497535705,
+   "n_miss": 56,
+   "matched_mass": 22
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.013149809038902923,
+   "error": 0.004770571283578583,
+   "matched_error": 0.0013636615743203157,
+   "n_miss": 56,
+   "matched_mass": 22
+  }
+ },
+ "GC10-DET_4": {
+  "Random": {
+   "pool": 0.012238905164756732,
+   "error": 0.006338022421452786,
+   "matched_error": -0.0026037883093460923,
+   "n_miss": 60,
+   "matched_mass": 19
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.016272204367979957,
+   "error": 0.002944404675181898,
+   "matched_error": -0.004523497088074669,
+   "n_miss": 60,
+   "matched_mass": 19
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.010883280582853419,
+   "error": 0.004714881011157838,
+   "matched_error": 0.0006583996201124873,
+   "n_miss": 60,
+   "matched_mass": 19
+  }
+ },
+ "GC10-DET_5": {
+  "Random": {
+   "pool": 0.013912350197246239,
+   "error": 0.008229905769621508,
+   "matched_error": 0.0001094609874011473,
+   "n_miss": 54,
+   "matched_mass": 15
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.01763471973495041,
+   "error": 0.0012962723143364577,
+   "matched_error": -0.0006253305752183876,
+   "n_miss": 54,
+   "matched_mass": 15
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.01197902268751356,
+   "error": 0.005119971306628995,
+   "matched_error": 0.0005716587900466423,
+   "n_miss": 54,
+   "matched_mass": 15
+  }
+ },
+ "NEU-DET_1": {
+  "Random": {
+   "pool": 0.013139139131900368,
+   "error": 0.008590528564061136,
+   "matched_error": -0.002616825896590237,
+   "n_miss": 65,
+   "matched_mass": 40
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.018151648405445676,
+   "error": 0.009561756997727175,
+   "matched_error": 0.0062800822228871594,
+   "n_miss": 65,
+   "matched_mass": 40
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.0151166409847572,
+   "error": 0.0046262826696494876,
+   "matched_error": 0.0033349429669551787,
+   "n_miss": 65,
+   "matched_mass": 40
+  }
+ },
+ "NEU-DET_2": {
+  "Random": {
+   "pool": 0.013416899102884228,
+   "error": 0.0035833092051278004,
+   "matched_error": 0.0014917709259208098,
+   "n_miss": 53,
+   "matched_mass": 38
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.01957245618744678,
+   "error": 0.0030995585375033115,
+   "matched_error": 0.0012345294273530623,
+   "n_miss": 53,
+   "matched_mass": 38
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.014449327456402952,
+   "error": 0.011437704346676462,
+   "matched_error": 0.006322278365009146,
+   "n_miss": 53,
+   "matched_mass": 38
+  }
+ },
+ "NEU-DET_3": {
+  "Random": {
+   "pool": 0.0170645792778684,
+   "error": 0.009668493193710478,
+   "matched_error": 0.006647871591411477,
+   "n_miss": 62,
+   "matched_mass": 35
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.020735510028967775,
+   "error": 5.7387092938162684e-05,
+   "matched_error": -0.001725240135512085,
+   "n_miss": 62,
+   "matched_mass": 35
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.011102842812402276,
+   "error": 0.007741886778623734,
+   "matched_error": 0.0023118395124299466,
+   "n_miss": 62,
+   "matched_mass": 35
+  }
+ },
+ "NEU-DET_4": {
+  "Random": {
+   "pool": 0.013382485095616965,
+   "error": 0.0067854935726045585,
+   "matched_error": -0.0010141133687861785,
+   "n_miss": 58,
+   "matched_mass": 37
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.021020048679970697,
+   "error": 0.014136335836707543,
+   "matched_error": 0.011085392888986693,
+   "n_miss": 58,
+   "matched_mass": 37
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.013178408652178576,
+   "error": 0.017573945147809623,
+   "matched_error": 0.011988942465890426,
+   "n_miss": 58,
+   "matched_mass": 37
+  }
+ },
+ "NEU-DET_5": {
+  "Random": {
+   "pool": 0.017038664086076696,
+   "error": 0.01265916164590323,
+   "matched_error": 0.00470376895889254,
+   "n_miss": 58,
+   "matched_mass": 41
+  },
+  "DINOv2_S14_F518_FF": {
+   "pool": 0.02304101701548273,
+   "error": 0.012404830249011357,
+   "matched_error": 0.012756083086447012,
+   "n_miss": 58,
+   "matched_mass": 41
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "pool": 0.015558247248782048,
+   "error": 0.005431921062833622,
+   "matched_error": -0.0013778644157621178,
+   "n_miss": 58,
+   "matched_mass": 41
+  }
+ }
+}

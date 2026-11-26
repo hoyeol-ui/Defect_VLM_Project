@@ -1,0 +1,1907 @@
+{
+  "summary": {
+    "GC10-DET": {
+      "n": 12,
+      "mean_contrasts": {
+        "area_50_minus_10": 0.07056206391315568,
+        "edge_hard_minus_feather": 0.025711575717512248,
+        "donor_coherent_minus_shuffled": -0.0308709855305964
+      },
+      "positive_by_image": {
+        "area_50_minus_10": 10,
+        "edge_hard_minus_feather": 9,
+        "donor_coherent_minus_shuffled": 5
+      }
+    },
+    "NEU-DET": {
+      "n": 12,
+      "mean_contrasts": {
+        "area_50_minus_10": 0.0785492305058475,
+        "edge_hard_minus_feather": 0.013080260671634555,
+        "donor_coherent_minus_shuffled": -0.027574145338055554
+      },
+      "positive_by_image": {
+        "area_50_minus_10": 12,
+        "edge_hard_minus_feather": 10,
+        "donor_coherent_minus_shuffled": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "f1d0d758f27f4d416f6c60faadc1461f22f0cae7991ff92f13020abdec9fa316",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.09327614080873714,
+          "support_pixels": 10988,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 21.76265016381507
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.1817557710087232,
+          "support_pixels": 10988,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 20.609756097560975
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.03985692313295475,
+          "support_pixels": 10988,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 22.230160174736074
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.23037033681633923,
+          "support_pixels": 10988,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 21.038223516563523
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.33872945412999333,
+          "support_pixels": 54941,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 13.951038386632934
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.4199310505054781,
+          "support_pixels": 54941,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 13.870242623905645
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.3079018887009741,
+          "support_pixels": 54941,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 13.80844906354089
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.4780843283042858,
+          "support_pixels": 54941,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 13.78409566626017
+        }
+      ]
+    },
+    {
+      "id": "a41114fcf0b9411f7745b049266400f3101cffd2caced073c2bb87e50de54d54",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.17182994589532607,
+          "support_pixels": 7047,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 12.23996026678019
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.08631781149652817,
+          "support_pixels": 7047,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 12.237405988363843
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.13822670805854775,
+          "support_pixels": 7047,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 12.466723428409253
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.13893219654008748,
+          "support_pixels": 7047,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 12.202923229743153
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.21000151851227244,
+          "support_pixels": 35237,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 10.510088827085166
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.14979063218611088,
+          "support_pixels": 35237,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 10.517467434798649
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.08009324157348452,
+          "support_pixels": 35237,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 10.511990237534409
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.12210846720543445,
+          "support_pixels": 35237,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 10.492295030791498
+        }
+      ]
+    },
+    {
+      "id": "d3b115d01f2f28726c9823121d50b0b7a032be3fa49e2ae4df95afb333922599",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.07527673392218515,
+          "support_pixels": 9694,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 8.906952754280999
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.07749495565872855,
+          "support_pixels": 9694,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 8.896637095110378
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.04339893889999491,
+          "support_pixels": 9694,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 9.179595626160511
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.13238817525160407,
+          "support_pixels": 9694,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 8.990303280379615
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.28755116599729946,
+          "support_pixels": 48468,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 8.284001815630932
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.21441852354801805,
+          "support_pixels": 48468,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 8.42811752083849
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.22626012192793743,
+          "support_pixels": 48468,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 8.232111908888339
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.20009876912958102,
+          "support_pixels": 48468,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 8.383201287447388
+        }
+      ]
+    },
+    {
+      "id": "8757b7c43df3478f2d7ce053f2cd4e2aeffed90cc8cf524f0060344ec6f7c14a",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.10656602022473471,
+          "support_pixels": 12082,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.5668763449759973
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.24869056630570585,
+          "support_pixels": 12082,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.5469293163383546
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.03399229031874218,
+          "support_pixels": 12082,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.5298791590796226
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.2340897068582224,
+          "support_pixels": 12082,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.5292170170501573
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.1695139092332032,
+          "support_pixels": 60410,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.6761794404899852
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.3891116387382554,
+          "support_pixels": 60410,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.6881642112233073
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0602710025944414,
+          "support_pixels": 60410,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 2.6904982618771727
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.32207229841409724,
+          "support_pixels": 60410,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 2.70476742261215
+        }
+      ]
+    },
+    {
+      "id": "9e8f5dec7bcc127d941a27d5234e82f8df020305ec2d6d5b949848f968f30b95",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0028720001081562474,
+          "support_pixels": 12895,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.569988367584335
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.0032640732074641354,
+          "support_pixels": 12895,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.5426909654905
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.002584385733972905,
+          "support_pixels": 12895,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 1.5205118262892594
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.004450293497927693,
+          "support_pixels": 12895,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 1.495696006203955
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.04005418659256099,
+          "support_pixels": 64474,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.299050780159444
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.046610747513890716,
+          "support_pixels": 64474,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.3143282563513976
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.02878826222530151,
+          "support_pixels": 64474,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 2.31366132084251
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.03577509016450642,
+          "support_pixels": 64474,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 2.329915935105624
+        }
+      ]
+    },
+    {
+      "id": "a6d5b0986fc31384cee8fb1368e8b82d1823cfb34b4a34b55cb3fd749135a0a6",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0017559083608094106,
+          "support_pixels": 10688,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 1.0651197604790419
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.0015876961206968687,
+          "support_pixels": 10688,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 1.0704528443113772
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0014620438296816252,
+          "support_pixels": 10688,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 0.9621070359281437
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.0014035678586994393,
+          "support_pixels": 10688,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 0.968562874251497
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.008591774991915435,
+          "support_pixels": 53439,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.426261718969292
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.00873492040254431,
+          "support_pixels": 53439,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.4360672916783623
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.010251681577626903,
+          "support_pixels": 53439,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 1.3992963940193492
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.010053336133772683,
+          "support_pixels": 53439,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 1.4030764048728457
+        }
+      ]
+    },
+    {
+      "id": "fdd6097c2705fbaca203df293849b4fe308149560501c5f4aa04fd1b5a024cfb",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.18719686123283563,
+          "support_pixels": 10317,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.559174178540274
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.20548484711531645,
+          "support_pixels": 10317,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.383154017640787
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.10825849323829007,
+          "support_pixels": 10317,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.461374430551517
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.070242759479197,
+          "support_pixels": 10317,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.288262091693322
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.32253913117539934,
+          "support_pixels": 51587,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.503750945005525
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.3136840134763059,
+          "support_pixels": 51587,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.424215403105434
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.1963985066894306,
+          "support_pixels": 51587,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 6.246496210285537
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.1770369378171024,
+          "support_pixels": 51587,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 6.152344582937562
+        }
+      ]
+    },
+    {
+      "id": "aa24019bd7f0781dbb898bd694b93142dbc111e224b2a5cf9bcd932cd71e5234",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.26521507396367205,
+          "support_pixels": 12895,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 24.568359829391238
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.27676191104631775,
+          "support_pixels": 12895,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 24.106785575804576
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.25076590815718247,
+          "support_pixels": 12895,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 24.078712679333076
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.30225221087658627,
+          "support_pixels": 12895,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 24.1452500969368
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.2973813345704919,
+          "support_pixels": 64474,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 26.793001830195116
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.46015903990569806,
+          "support_pixels": 64474,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 26.714923845270963
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.2540255729722587,
+          "support_pixels": 64474,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 26.937230511524024
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.4914272896228935,
+          "support_pixels": 64474,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 26.635186276638645
+        }
+      ]
+    },
+    {
+      "id": "7ca92011f2953146661695c3af5892a1f1fe8c153a02378e0e13609be55c926b",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.17734866927829307,
+          "support_pixels": 11782,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 5.221609234425395
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.16864453299039572,
+          "support_pixels": 11782,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 5.218383975555933
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.08011820177249673,
+          "support_pixels": 11782,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 5.264216601595654
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.08508273735288618,
+          "support_pixels": 11782,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 5.276693260906468
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.12118175765519301,
+          "support_pixels": 58912,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.9119024986420423
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.14451364506594755,
+          "support_pixels": 58912,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.9042979359044
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0974251862823915,
+          "support_pixels": 58912,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 3.956528381314503
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.09753331107786822,
+          "support_pixels": 58912,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 3.9437805540467137
+        }
+      ]
+    },
+    {
+      "id": "1718e961a20d41327fdbe0c5ddf556943a01e192d65c2201ea1eac91a5437edc",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0032556673746151343,
+          "support_pixels": 6233,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.297930370608054
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.0027280876658065667,
+          "support_pixels": 6233,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.184662281405423
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0025409486755316735,
+          "support_pixels": 6233,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.1907588641103803
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.002168808413323564,
+          "support_pixels": 6233,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.0887213219958287
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.02412726530416498,
+          "support_pixels": 31163,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.4477425151622114
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.02882915572738831,
+          "support_pixels": 31163,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.460385713827295
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.01787947281127833,
+          "support_pixels": 31163,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.34534544170972
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.019951723143044386,
+          "support_pixels": 31163,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.3752847928633316
+        }
+      ]
+    },
+    {
+      "id": "405e26897bf41744cc58175f88511c36186c532e7f8d939349c2de32cb5558b1",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.1558603623240875,
+          "support_pixels": 10719,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 3.411978729359082
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.10407069080971465,
+          "support_pixels": 10719,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 3.4240134340890007
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.13805440681851033,
+          "support_pixels": 10719,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.4563858568896353
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.10507621862630268,
+          "support_pixels": 10719,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.4539602574867057
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.09467903396554922,
+          "support_pixels": 53594,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.361495689816024
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.02851609484681239,
+          "support_pixels": 53594,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.354591931932679
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.10840489506653683,
+          "support_pixels": 53594,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 2.3873754524760233
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.039374078782774546,
+          "support_pixels": 53594,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 2.373567936709333
+        }
+      ]
+    },
+    {
+      "id": "1d15fd84413be95592d3c7621f7e26a85ef5cf91a935aee78ce72230dd73f513",
+      "dataset": "GC10-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.05476873429876994,
+          "support_pixels": 10784,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.1891691394658754
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.0392452305475266,
+          "support_pixels": 10784,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.2907084569732938
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.014300661158078931,
+          "support_pixels": 10784,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 1.1087722551928783
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.008475540658053449,
+          "support_pixels": 10784,
+          "mix_mean": 0.39999999999999986,
+          "mean_abs_pixel_change": 1.221439169139466
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.1680454924937802,
+          "support_pixels": 53920,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 4.340374629080118
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.19236432662097092,
+          "support_pixels": 53920,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 4.417136498516321
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.19346875034009126,
+          "support_pixels": 53920,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 4.040040801186944
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.19299579590347515,
+          "support_pixels": 53920,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 4.110719584569733
+        }
+      ]
+    },
+    {
+      "id": "35ff20db3c3265a8f3e38121c5affb20f19f71ce52871e3bd02a406ee6c4f87a",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0013929938949249765,
+          "support_pixels": 22290,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.7282189322566173
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.008373628813390654,
+          "support_pixels": 22290,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.718842530282638
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.001345606023470669,
+          "support_pixels": 22290,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.7078510542844325
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.008634125558723005,
+          "support_pixels": 22290,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 1.704082548227905
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.09061391669384444,
+          "support_pixels": 111452,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.6621594946703513
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.12947739972399464,
+          "support_pixels": 111452,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.68294871334745
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0948237527262068,
+          "support_pixels": 111452,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.6204733876467
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.14973587890201068,
+          "support_pixels": 111452,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.6361482970247283
+        }
+      ]
+    },
+    {
+      "id": "4fd4603022b2fbd9cf12b0eb552bb39c93805af99db9cf03af26f2ab7382549f",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0029707113841718202,
+          "support_pixels": 15675,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 3.2843381180223283
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.00841582116734052,
+          "support_pixels": 15675,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 3.279489633173844
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0029033129892079845,
+          "support_pixels": 15675,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 3.271196172248804
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.007119741921248979,
+          "support_pixels": 15675,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 3.2903987240829347
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.0398659799557346,
+          "support_pixels": 78373,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 3.02249499189772
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.0750591155427851,
+          "support_pixels": 78373,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 3.036555956770827
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0386573670283481,
+          "support_pixels": 78373,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.987827440572646
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.06711591214299217,
+          "support_pixels": 78373,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.996350784071045
+        }
+      ]
+    },
+    {
+      "id": "a3106f1455406031394e635c0c93a8669fb44d8b857e61c9679652b4d31ef958",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.010236975515192759,
+          "support_pixels": 20566,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.6989691724205
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.041274643645281106,
+          "support_pixels": 20566,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.6772828940970532
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.009834849893358921,
+          "support_pixels": 20566,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.6934746669259946
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.042195193264841,
+          "support_pixels": 20566,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.6706214139842457
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.03145374035920123,
+          "support_pixels": 102830,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 3.1169989302732666
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.06133506168615177,
+          "support_pixels": 102830,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 3.102275600505689
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.03151727779103197,
+          "support_pixels": 102830,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 3.09451521929398
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.05593463093360862,
+          "support_pixels": 102830,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 3.079850238257318
+        }
+      ]
+    },
+    {
+      "id": "0a6ab9251a71def6e7ed6dc7cc2cc85fb5ecbe05302252197c0e6fb43b72914e",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.006961566939250874,
+          "support_pixels": 9952,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 6.326366559485531
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.013409759795004694,
+          "support_pixels": 9952,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 6.540896302250804
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.005310144842663456,
+          "support_pixels": 9952,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 6.205486334405145
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.01174565762898605,
+          "support_pixels": 9952,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 6.495176848874598
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.10448797355563477,
+          "support_pixels": 49760,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 9.752652733118971
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.10898423163174986,
+          "support_pixels": 49760,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 9.751507234726688
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.08280719243873746,
+          "support_pixels": 49760,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 9.661434887459807
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.08863781833743645,
+          "support_pixels": 49760,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 9.662399517684888
+        }
+      ]
+    },
+    {
+      "id": "5c8ff99ee9312ed18c499898ac3f027731925264f50b5f0acfadfd1e719a2fd6",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.018389307157967494,
+          "support_pixels": 22917,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.3671946589867785
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.022658546881575314,
+          "support_pixels": 22917,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.378801762883449
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.010054820814625165,
+          "support_pixels": 22917,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.328140681590086
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.00992744777286203,
+          "support_pixels": 22917,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.3232098442204476
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.15406152534640627,
+          "support_pixels": 114586,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.3593720000698166
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.18998602356587035,
+          "support_pixels": 114586,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.3468137468800725
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.07682115182864124,
+          "support_pixels": 114586,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.273052554413279
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.10265980927264629,
+          "support_pixels": 114586,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 3.2563838514303667
+        }
+      ]
+    },
+    {
+      "id": "8fa504b8d46c8a74d9f58c795af09b141e0d471289d9239c43d979bd6ad2e7b4",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.021204606458583575,
+          "support_pixels": 13168,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 4.789413730255164
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.053513339268413396,
+          "support_pixels": 13168,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 4.9305133657351154
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.01018528592705914,
+          "support_pixels": 13168,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 4.753797083839611
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.042531345864800896,
+          "support_pixels": 13168,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 4.94160085054678
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.06457170100487519,
+          "support_pixels": 65840,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 4.403022478736331
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.09304143440483159,
+          "support_pixels": 65840,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 4.4728584447144595
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.06048395869800105,
+          "support_pixels": 65840,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 4.406318347509113
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.0760004513078949,
+          "support_pixels": 65840,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 4.506530984204131
+        }
+      ]
+    },
+    {
+      "id": "e1062dc667b8c0d8021d784abc4a23665476300889276abbac267cec6f0824b0",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.004755836981219619,
+          "support_pixels": 20941,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.185139200611241
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.03855101042155351,
+          "support_pixels": 20941,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 4.055202712382408
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.006278673681492375,
+          "support_pixels": 20941,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 4.107731244926221
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.034964972008170614,
+          "support_pixels": 20941,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 3.982522324626331
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.03968743297145427,
+          "support_pixels": 104703,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.033666657115842
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.09877133138420857,
+          "support_pixels": 104703,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 4.991652579200214
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.02281489351249366,
+          "support_pixels": 104703,
+          "mix_mean": 0.4000000000000002,
+          "mean_abs_pixel_change": 4.953391975397076
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.07706740201036222,
+          "support_pixels": 104703,
+          "mix_mean": 0.4000000000000002,
+          "mean_abs_pixel_change": 4.9159336408698895
+        }
+      ]
+    },
+    {
+      "id": "d223aa957d727dea1d6ad1d6543c63e7da6e401ce5eee4bcec8e2a90b5f63b99",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.004215257898882996,
+          "support_pixels": 19411,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.421771160682088
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.05060140089489307,
+          "support_pixels": 19411,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.415589098964505
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.004747523379605378,
+          "support_pixels": 19411,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 6.488125289784143
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.03082869445444736,
+          "support_pixels": 19411,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 6.43176549379218
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.05245798423676895,
+          "support_pixels": 97056,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.887137322782723
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.1289657870665939,
+          "support_pixels": 97056,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.885251813386087
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.03702403875820215,
+          "support_pixels": 97056,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 5.873650263765249
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.08692048103400296,
+          "support_pixels": 97056,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 5.845470656116056
+        }
+      ]
+    },
+    {
+      "id": "e6fa254850d97a26ea83d91178ade2a72cd064a2e15ca23342b0f9b2f98d4c4f",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.017860523171787435,
+          "support_pixels": 19833,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.7295416729692936
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.02212889835667675,
+          "support_pixels": 19833,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 1.7278777794584783
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.00926741325196101,
+          "support_pixels": 19833,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 1.6621791962890133
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.011318633003717826,
+          "support_pixels": 19833,
+          "mix_mean": 0.40000000000000013,
+          "mean_abs_pixel_change": 1.653910149750416
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.1218519726306746,
+          "support_pixels": 99165,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.155458074925629
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.1423685540888816,
+          "support_pixels": 99165,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.1579589572934
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.26713276321789137,
+          "support_pixels": 99165,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.0939242676347503
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.25760638235582656,
+          "support_pixels": 99165,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 2.0980285382947614
+        }
+      ]
+    },
+    {
+      "id": "7808f00a2ddbedbf41873e4ffa0965cfeb6ef0eb154df7ab9cf05157567c5e48",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.012087499173236038,
+          "support_pixels": 18476,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.8614418705347475
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.01748759232906827,
+          "support_pixels": 18476,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.82577397705131
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.005779935053257024,
+          "support_pixels": 18476,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.672494046330375
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.011787424658136092,
+          "support_pixels": 18476,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 5.621833730244641
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.06733921300414836,
+          "support_pixels": 92382,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 6.768407265484618
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.10616455673413094,
+          "support_pixels": 92382,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 6.783951419107618
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.07181227596262652,
+          "support_pixels": 92382,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.772130934597649
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.07134946538427234,
+          "support_pixels": 92382,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 6.800707930116256
+        }
+      ]
+    },
+    {
+      "id": "5a53575fb49a10549643e6414d235150ebb5b7930b7c04229d35f8c90dd5c30e",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.011803191125255852,
+          "support_pixels": 18456,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 9.485208062418726
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.04195881631404208,
+          "support_pixels": 18456,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 9.52042696142176
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.007620327664221049,
+          "support_pixels": 18456,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 9.540149544863459
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.039727832135855734,
+          "support_pixels": 18456,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 9.529638058084092
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.08337965385327695,
+          "support_pixels": 92281,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 8.895319729955245
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.07348221397018995,
+          "support_pixels": 92281,
+          "mix_mean": 0.3999999999999999,
+          "mean_abs_pixel_change": 8.944300560245338
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.05377861596014144,
+          "support_pixels": 92281,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 8.858844182442756
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.05511133614458952,
+          "support_pixels": 92281,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 8.902049175886694
+        }
+      ]
+    },
+    {
+      "id": "b6d658798fb3f792f34f025d4aa5bcbb42d9b924ae3a5680fce0fe8b0565e485",
+      "dataset": "NEU-DET",
+      "cells": [
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.044061562641543484,
+          "support_pixels": 23492,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.0982462114762472
+        },
+        {
+          "area": 0.1,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.06652608575341534,
+          "support_pixels": 23492,
+          "mix_mean": 0.39999999999999997,
+          "mean_abs_pixel_change": 2.107355695555934
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.006192257171681481,
+          "support_pixels": 23492,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.0452068789375106
+        },
+        {
+          "area": 0.1,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.042541324509994816,
+          "support_pixels": 23492,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.0576366422611954
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "coherent",
+          "cosine_change": 0.16189271648569692,
+          "support_pixels": 117460,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.3476672909926783
+        },
+        {
+          "area": 0.5,
+          "edge": "hard",
+          "texture": "shuffled",
+          "cosine_change": 0.35265081183685265,
+          "support_pixels": 117460,
+          "mix_mean": 0.4000000000000001,
+          "mean_abs_pixel_change": 2.3380299676485614
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "coherent",
+          "cosine_change": 0.0522868824294076,
+          "support_pixels": 117460,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.3557466371530733
+        },
+        {
+          "area": 0.5,
+          "edge": "feather",
+          "texture": "shuffled",
+          "cosine_change": 0.13399511382641038,
+          "support_pixels": 117460,
+          "mix_mean": 0.4,
+          "mean_abs_pixel_change": 2.344653499063511
+        }
+      ]
+    }
+  ],
+  "cpu_only": true,
+  "scope": "Fixed small independent Valid subset. Texture manipulation modifies spatial layout of the donor pixels, not natural-material identity. Area changes spatial support as well.",
+  "manifest_sha": "67a6a092db75e2dfb1c6a755a5ad68c03963137153aa918a45b5d0aa1e1aea9e"
+}

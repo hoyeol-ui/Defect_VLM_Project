@@ -1,0 +1,1382 @@
+{
+ "GC10-DET_1": {
+  "SHARED_R0": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 1
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 10
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 5
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 7
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 12
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 8
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Random": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 5
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 8
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 8
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 14
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 21
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 9
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 2
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 1
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 7
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 7
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 14
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 22
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 7
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 1
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 15
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 8
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 17
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 17
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 7
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  }
+ },
+ "GC10-DET_2": {
+  "SHARED_R0": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 8
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 1
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 8
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 9
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 14
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 17
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 10
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  },
+  "Random": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 3
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 1
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 4
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 7
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 12
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 17
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 8
+   },
+   "crease": {
+    "total": 11,
+    "miss": 8
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 1
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 7
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 0
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 11
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 15
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 6
+   },
+   "crease": {
+    "total": 11,
+    "miss": 8
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 1
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 8
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 0
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 8
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 15
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 15
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 8
+   },
+   "crease": {
+    "total": 11,
+    "miss": 7
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  }
+ },
+ "GC10-DET_3": {
+  "SHARED_R0": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 5
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 9
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 11
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 14
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 7
+   },
+   "crease": {
+    "total": 11,
+    "miss": 11
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Random": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 3
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 7
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 8
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 9
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 18
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 15
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 11
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 4
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 13
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 10
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 16
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 7
+   },
+   "crease": {
+    "total": 11,
+    "miss": 10
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 21
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 12
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 11
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 10
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 13
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 18
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 10
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  }
+ },
+ "GC10-DET_4": {
+  "SHARED_R0": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 9
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 10
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 12
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 8
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Random": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 0
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 9
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 9
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 16
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 20
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 7
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 3
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 4
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 0
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 10
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 12
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 20
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 9
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 2
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 2
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 3
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 8
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 7
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 17
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 20
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 11
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  }
+ },
+ "GC10-DET_5": {
+  "SHARED_R0": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 3
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 2
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 10
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 15
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 21
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 10
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  },
+  "Random": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 2
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 5
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 9
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 15
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 7
+   },
+   "crease": {
+    "total": 11,
+    "miss": 9
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 4
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 1
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 0
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 4
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 11
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 14
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 19
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 7
+   },
+   "crease": {
+    "total": 11,
+    "miss": 7
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 1
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "punching_hole": {
+    "total": 31,
+    "miss": 2
+   },
+   "welding_line": {
+    "total": 53,
+    "miss": 2
+   },
+   "crescent_gap": {
+    "total": 27,
+    "miss": 5
+   },
+   "water_spot": {
+    "total": 17,
+    "miss": 9
+   },
+   "oil_spot": {
+    "total": 12,
+    "miss": 8
+   },
+   "silk_spot": {
+    "total": 22,
+    "miss": 18
+   },
+   "inclusion": {
+    "total": 22,
+    "miss": 18
+   },
+   "rolled_pit": {
+    "total": 9,
+    "miss": 9
+   },
+   "crease": {
+    "total": 11,
+    "miss": 8
+   },
+   "waist_folding": {
+    "total": 4,
+    "miss": 3
+   }
+  }
+ },
+ "NEU-DET_1": {
+  "SHARED_R0": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 8
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 31
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 1
+   }
+  },
+  "Random": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 4
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 32
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 1
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "crazing": {
+    "total": 5,
+    "miss": 4
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 7
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 32
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "crazing": {
+    "total": 5,
+    "miss": 4
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 6
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 31
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  }
+ },
+ "NEU-DET_2": {
+  "SHARED_R0": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 4
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 30
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 2
+   }
+  },
+  "Random": {
+   "crazing": {
+    "total": 5,
+    "miss": 1
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 0
+   },
+   "patches": {
+    "total": 28,
+    "miss": 5
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 30
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "crazing": {
+    "total": 5,
+    "miss": 2
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 1
+   },
+   "patches": {
+    "total": 28,
+    "miss": 4
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 31
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "crazing": {
+    "total": 5,
+    "miss": 5
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 4
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 28
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 1
+   }
+  }
+ },
+ "NEU-DET_3": {
+  "SHARED_R0": {
+   "crazing": {
+    "total": 5,
+    "miss": 5
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 4
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 36
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "Random": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 6
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 35
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "crazing": {
+    "total": 5,
+    "miss": 2
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 8
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 33
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 3
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 27
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  }
+ },
+ "NEU-DET_4": {
+  "SHARED_R0": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 7
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 33
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 1
+   }
+  },
+  "Random": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 8
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 33
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 2
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 5
+   },
+   "patches": {
+    "total": 28,
+    "miss": 3
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 37
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 2
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "crazing": {
+    "total": 5,
+    "miss": 2
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 5
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 32
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  }
+ },
+ "NEU-DET_5": {
+  "SHARED_R0": {
+   "crazing": {
+    "total": 5,
+    "miss": 3
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 7
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 25
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 2
+   }
+  },
+  "Random": {
+   "crazing": {
+    "total": 5,
+    "miss": 2
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 3
+   },
+   "patches": {
+    "total": 28,
+    "miss": 5
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 32
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 1
+   }
+  },
+  "DINOv2_S14_F518_FF": {
+   "crazing": {
+    "total": 5,
+    "miss": 2
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 6
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 30
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  },
+  "Entropy_NCS_MEAN_V2": {
+   "crazing": {
+    "total": 5,
+    "miss": 5
+   },
+   "inclusion": {
+    "total": 8,
+    "miss": 2
+   },
+   "patches": {
+    "total": 28,
+    "miss": 7
+   },
+   "pitted_surface": {
+    "total": 0,
+    "miss": 0
+   },
+   "rolled-in_scale": {
+    "total": 46,
+    "miss": 32
+   },
+   "scratches": {
+    "total": 3,
+    "miss": 0
+   }
+  }
+ }
+}
